@@ -23,11 +23,11 @@
   "pushed_at": "2026-11-09T00:15:20Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mozilla-ai.png",
-  "radar_score": 70.34,
-  "impact": 93.04,
+  "radar_score": 70.33,
+  "impact": 93.03,
   "velocity": 55.66,
   "health": 54.55,
-  "global_percentile": 24.71,
+  "global_percentile": 25.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Distribute and run LLMs with a single file.",
@@ -42,5 +42,5 @@
   "forks_30d": 9,
   "days_since_last_push": 19,
   "freshness_score": 0.8269591339433623,
-  "snapshot_count": 59
+  "snapshot_count": 60
 }

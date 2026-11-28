@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:11:27 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -21,7 +21,7 @@
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
       <description>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-11-28T12:38:39Z</pubDate>
+      <pubDate>2026-11-28T14:55:19Z</pubDate>
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
     </item>
     <item>
@@ -29,7 +29,7 @@
       <link>https://github.com/NanmiCoder/cc-haha</link>
       <description>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-11-27T17:10:58Z</pubDate>
+      <pubDate>2026-11-28T16:02:45Z</pubDate>
       <guid>https://github.com/NanmiCoder/cc-haha</guid>
     </item>
     <item>
@@ -37,7 +37,7 @@
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-11-28T02:30:31Z</pubDate>
+      <pubDate>2026-11-28T14:11:49Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
@@ -57,6 +57,14 @@
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
+      <title>Kuberwastaken/claurst</title>
+      <link>https://github.com/Kuberwastaken/claurst</link>
+      <description>Agentic Coding for Builders who Ship</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-11-22T17:14:01Z</pubDate>
+      <guid>https://github.com/Kuberwastaken/claurst</guid>
+    </item>
+    <item>
       <title>nanocoai/nanoclaw</title>
       <link>https://github.com/nanocoai/nanoclaw</link>
       <description>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to </description>
@@ -69,24 +77,24 @@
       <link>https://github.com/erkamyaman/rust-anything</link>
       <description>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-11-28T09:07:37Z</pubDate>
+      <pubDate>2026-11-28T17:06:38Z</pubDate>
       <guid>https://github.com/erkamyaman/rust-anything</guid>
-    </item>
-    <item>
-      <title>JuneYaooo/rea-video</title>
-      <link>https://github.com/JuneYaooo/rea-video</link>
-      <description>Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-11-28T01:46:42Z</pubDate>
-      <guid>https://github.com/JuneYaooo/rea-video</guid>
     </item>
     <item>
       <title>tangency-labs/solidcraft</title>
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-11-28T12:52:59Z</pubDate>
+      <pubDate>2026-11-28T17:52:12Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
+    </item>
+    <item>
+      <title>wangzan101/Mika</title>
+      <link>https://github.com/wangzan101/Mika</link>
+      <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
+      <category>Local AI</category>
+      <pubDate>2026-11-28T16:52:16Z</pubDate>
+      <guid>https://github.com/wangzan101/Mika</guid>
     </item>
     <item>
       <title>aden-hive/hive</title>
@@ -101,8 +109,16 @@
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-11-28T12:46:53Z</pubDate>
+      <pubDate>2026-11-28T18:01:15Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
+    </item>
+    <item>
+      <title>Fei-Craft/DS-Bot</title>
+      <link>https://github.com/Fei-Craft/DS-Bot</link>
+      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-11-28T18:06:39Z</pubDate>
+      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
       <title>Gathin23/cleanyourtv</title>
@@ -117,7 +133,7 @@
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-11-27T22:54:30Z</pubDate>
+      <pubDate>2026-11-28T16:50:11Z</pubDate>
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
@@ -125,7 +141,7 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything with agents, from app behavior down to native binaries.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-11-28T11:01:28Z</pubDate>
+      <pubDate>2026-11-28T15:52:28Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -133,7 +149,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-11-28T05:37:15Z</pubDate>
+      <pubDate>2026-11-28T18:03:03Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
     <item>
@@ -141,32 +157,16 @@
       <link>https://github.com/Wei-Shaw/sub2api</link>
       <description>Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。</description>
       <category>Uncategorized</category>
-      <pubDate>2026-11-28T08:23:23Z</pubDate>
+      <pubDate>2026-11-28T17:20:16Z</pubDate>
       <guid>https://github.com/Wei-Shaw/sub2api</guid>
     </item>
     <item>
-      <title>pingdotgg/t3code</title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-11-28T12:48:39Z</pubDate>
-      <guid>https://github.com/pingdotgg/t3code</guid>
-    </item>
-    <item>
-      <title>paperclipai/paperclip</title>
-      <link>https://github.com/paperclipai/paperclip</link>
-      <description>The open-source app everyone uses to manage agents at work</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-11-28T12:46:33Z</pubDate>
-      <guid>https://github.com/paperclipai/paperclip</guid>
-    </item>
-    <item>
-      <title>Edge0-AI/Edge0</title>
-      <link>https://github.com/Edge0-AI/Edge0</link>
-      <description>Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-11-28T09:26:14Z</pubDate>
-      <guid>https://github.com/Edge0-AI/Edge0</guid>
+      <title>mdiri-ai/SoduWork</title>
+      <link>https://github.com/mdiri-ai/SoduWork</link>
+      <description>The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.</description>
+      <category>Local AI</category>
+      <pubDate>2026-11-28T13:56:02Z</pubDate>
+      <guid>https://github.com/mdiri-ai/SoduWork</guid>
     </item>
   </channel>
 </rss>
