@@ -10,7 +10,7 @@
     "system-prompts"
   ],
   "stars": 13250,
-  "forks": 2042,
+  "forks": 2043,
   "open_issues": 5,
   "watchers": 128,
   "created_at": "2025-11-18T21:26:33Z",
@@ -21,7 +21,7 @@
   "impact": 90.28,
   "velocity": 57.9,
   "health": 56.89,
-  "global_percentile": 27.14,
+  "global_percentile": 28.86,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "All parts of Claude Code's system prompt, 27 builtin tool descriptions, sub agent prompts (Plan/Explore/Task), utility prompts (CLAUDE.md, compact,  statusline, magic docs, WebFetch, Bash cmd, security review, agent creation).  Updated for each Claude Code version.",
@@ -32,9 +32,9 @@
   "star_growth_rate_7d": 5.857142857142857,
   "star_growth_rate_30d": 6.95,
   "star_growth_acceleration": 0.842754367934224,
-  "forks_7d": 0,
-  "forks_30d": 1,
+  "forks_7d": 1,
+  "forks_30d": 2,
   "days_since_last_push": 4,
   "freshness_score": 0.9607894391523232,
-  "snapshot_count": 57
+  "snapshot_count": 58
 }
