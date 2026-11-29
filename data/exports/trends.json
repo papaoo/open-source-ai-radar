@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:09:07.909489+00:00",
+  "generated_at": "2026-11-29T13:25:31.028183+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -7,17 +7,17 @@
   "anomalies_count": 0,
   "top_rising": [
     {
-      "id": 55390,
+      "id": 56101,
       "repo_full_name": "ZhuLinsen/daily_stock_analysis",
-      "timestamp": "2026-11-29T02:55:41.550635+00:00",
+      "timestamp": "2026-11-29T13:25:30.206112+00:00",
       "impact": 98.41,
       "velocity": 83.77,
       "health": 55.75,
       "radar_score": 82.62,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 75253,
-      "forks": 59002,
+      "stars": 75282,
+      "forks": 59020,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "LLM Frameworks",
@@ -25,16 +25,34 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 55633,
-      "repo_full_name": "NanmiCoder/cc-haha",
-      "timestamp": "2026-11-29T02:55:41.550635+00:00",
-      "impact": 90.92,
-      "velocity": 82.67,
-      "health": 58.15,
-      "radar_score": 79.84,
-      "global_percentile": 97.14,
+      "id": 56417,
+      "repo_full_name": "claude-code-best/claude-code",
+      "timestamp": "2026-11-29T13:25:30.206112+00:00",
+      "impact": 94.56,
+      "velocity": 83.27,
+      "health": 54.41,
+      "radar_score": 80.57,
+      "global_percentile": 98.71,
       "category_percentile": 0.0,
-      "stars": 15615,
+      "stars": 23514,
+      "forks": 16450,
+      "language": "TypeScript",
+      "url": "https://github.com/claude-code-best/claude-code",
+      "category": "AI Coding Tools",
+      "sub_category": "",
+      "trend_type": "rising_stars"
+    },
+    {
+      "id": 56557,
+      "repo_full_name": "NanmiCoder/cc-haha",
+      "timestamp": "2026-11-29T13:25:30.206112+00:00",
+      "impact": 90.93,
+      "velocity": 82.59,
+      "health": 58.15,
+      "radar_score": 79.82,
+      "global_percentile": 96.86,
+      "category_percentile": 0.0,
+      "stars": 15620,
       "forks": 8614,
       "language": "TypeScript",
       "url": "https://github.com/NanmiCoder/cc-haha",
@@ -43,17 +61,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 55660,
+      "id": 56617,
       "repo_full_name": "kingcharleslzy-ai/dsh-purge",
-      "timestamp": "2026-11-29T02:55:41.550635+00:00",
-      "impact": 87.05,
-      "velocity": 81.24,
+      "timestamp": "2026-11-29T13:25:30.206112+00:00",
+      "impact": 87.1,
+      "velocity": 81.19,
       "health": 61.15,
-      "radar_score": 78.54,
-      "global_percentile": 91.0,
+      "radar_score": 78.55,
+      "global_percentile": 90.57,
       "category_percentile": 0.0,
-      "stars": 13610,
-      "forks": 4985,
+      "stars": 13663,
+      "forks": 4990,
       "language": "JavaScript",
       "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
       "category": "LLM Frameworks",
@@ -61,39 +79,21 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 55570,
+      "id": 56399,
       "repo_full_name": "BaaRai/ARTEX",
-      "timestamp": "2026-11-29T02:55:41.550635+00:00",
-      "impact": 94.57,
-      "velocity": 80.91,
+      "timestamp": "2026-11-29T13:25:30.206112+00:00",
+      "impact": 94.71,
+      "velocity": 80.7,
       "health": 61.15,
-      "radar_score": 81.43,
+      "radar_score": 81.42,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 25026,
-      "forks": 9201,
+      "stars": 25196,
+      "forks": 9239,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
       "sub_category": "",
-      "trend_type": "rising_stars"
-    },
-    {
-      "id": 55598,
-      "repo_full_name": "rocketride-org/rocketride-server",
-      "timestamp": "2026-11-29T02:55:41.550635+00:00",
-      "impact": 86.84,
-      "velocity": 80.09,
-      "health": 60.78,
-      "radar_score": 77.96,
-      "global_percentile": 88.43,
-      "category_percentile": 0.0,
-      "stars": 19959,
-      "forks": 8638,
-      "language": "Python",
-      "url": "https://github.com/rocketride-org/rocketride-server",
-      "category": "AI Agents",
-      "sub_category": "coding agent",
       "trend_type": "rising_stars"
     }
   ],
@@ -101,11 +101,11 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1750
+      "count": 1754
     },
     {
       "category": "AI Coding Tools",
-      "count": 1140
+      "count": 1142
     },
     {
       "category": "LLM Frameworks",
@@ -113,11 +113,11 @@
     },
     {
       "category": "AI Agents",
-      "count": 657
+      "count": 659
     },
     {
       "category": "MCP",
-      "count": 655
+      "count": 656
     },
     {
       "category": "Local AI",
@@ -125,7 +125,7 @@
     },
     {
       "category": "RAG",
-      "count": 459
+      "count": 460
     },
     {
       "category": "AI Infrastructure",

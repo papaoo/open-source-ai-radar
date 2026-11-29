@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "A powerful terminal client for AI agents. Connect to local or remote Agent Host Protocol servers, interact with persistent sessions through a TUI, automate workflows with CLI commands, or integrate agents into your own tools through MCP.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }
