@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:40:20.054990+00:00",
+  "generated_at": "2026-11-29T22:33:46.089513+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -7,17 +7,17 @@
   "anomalies_count": 0,
   "top_rising": [
     {
-      "id": 56801,
+      "id": 57502,
       "repo_full_name": "ZhuLinsen/daily_stock_analysis",
-      "timestamp": "2026-11-29T18:46:34.498414+00:00",
+      "timestamp": "2026-11-29T22:33:44.784410+00:00",
       "impact": 98.41,
-      "velocity": 83.7,
+      "velocity": 83.69,
       "health": 55.75,
       "radar_score": 82.59,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 75341,
-      "forks": 59053,
+      "stars": 75343,
+      "forks": 59055,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "LLM Frameworks",
@@ -25,14 +25,14 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 57080,
+      "id": 57804,
       "repo_full_name": "claude-code-best/claude-code",
-      "timestamp": "2026-11-29T18:46:34.498414+00:00",
-      "impact": 94.56,
+      "timestamp": "2026-11-29T22:33:44.784410+00:00",
+      "impact": 94.57,
       "velocity": 83.27,
       "health": 54.41,
-      "radar_score": 80.57,
-      "global_percentile": 98.71,
+      "radar_score": 80.58,
+      "global_percentile": 98.86,
       "category_percentile": 0.0,
       "stars": 23516,
       "forks": 16449,
@@ -43,14 +43,14 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 57191,
+      "id": 57932,
       "repo_full_name": "NanmiCoder/cc-haha",
-      "timestamp": "2026-11-29T18:46:34.498414+00:00",
-      "impact": 90.93,
+      "timestamp": "2026-11-29T22:33:44.784410+00:00",
+      "impact": 90.95,
       "velocity": 82.57,
       "health": 58.15,
-      "radar_score": 79.81,
-      "global_percentile": 96.71,
+      "radar_score": 79.82,
+      "global_percentile": 96.86,
       "category_percentile": 0.0,
       "stars": 15633,
       "forks": 8616,
@@ -61,16 +61,16 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 57237,
+      "id": 57983,
       "repo_full_name": "kingcharleslzy-ai/dsh-purge",
-      "timestamp": "2026-11-29T18:46:34.498414+00:00",
-      "impact": 87.1,
+      "timestamp": "2026-11-29T22:33:44.784410+00:00",
+      "impact": 87.13,
       "velocity": 81.16,
       "health": 61.15,
-      "radar_score": 78.54,
-      "global_percentile": 90.57,
+      "radar_score": 78.55,
+      "global_percentile": 90.71,
       "category_percentile": 0.0,
-      "stars": 13746,
+      "stars": 13748,
       "forks": 5003,
       "language": "JavaScript",
       "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
@@ -79,17 +79,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 57065,
+      "id": 57781,
       "repo_full_name": "BaaRai/ARTEX",
-      "timestamp": "2026-11-29T18:46:34.498414+00:00",
-      "impact": 94.81,
-      "velocity": 80.67,
+      "timestamp": "2026-11-29T22:33:44.784410+00:00",
+      "impact": 94.82,
+      "velocity": 80.61,
       "health": 61.15,
-      "radar_score": 81.44,
+      "radar_score": 81.43,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 25648,
-      "forks": 9359,
+      "stars": 25696,
+      "forks": 9376,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
@@ -101,19 +101,19 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1754
+      "count": 1759
     },
     {
       "category": "AI Coding Tools",
-      "count": 1142
+      "count": 1145
     },
     {
       "category": "LLM Frameworks",
-      "count": 793
+      "count": 795
     },
     {
       "category": "AI Agents",
-      "count": 659
+      "count": 662
     },
     {
       "category": "MCP",
@@ -121,7 +121,7 @@
     },
     {
       "category": "Local AI",
-      "count": 558
+      "count": 559
     },
     {
       "category": "RAG",
@@ -133,7 +133,7 @@
     },
     {
       "category": "Generative AI",
-      "count": 56
+      "count": 57
     },
     {
       "category": "Multimodal AI",

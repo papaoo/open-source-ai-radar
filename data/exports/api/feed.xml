@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:40:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:34:03 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -49,22 +49,6 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
-      <title>rocketride-org/rocketride-server</title>
-      <link>https://github.com/rocketride-org/rocketride-server</link>
-      <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
-      <category>AI Agents</category>
-      <pubDate>2026-11-27T19:57:47Z</pubDate>
-      <guid>https://github.com/rocketride-org/rocketride-server</guid>
-    </item>
-    <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-11-22T17:14:01Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
-    </item>
-    <item>
       <title>nanocoai/nanoclaw</title>
       <link>https://github.com/nanocoai/nanoclaw</link>
       <description>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to </description>
@@ -73,11 +57,19 @@
       <guid>https://github.com/nanocoai/nanoclaw</guid>
     </item>
     <item>
+      <title>rocketride-org/rocketride-server</title>
+      <link>https://github.com/rocketride-org/rocketride-server</link>
+      <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
+      <category>AI Agents</category>
+      <pubDate>2026-11-27T19:57:47Z</pubDate>
+      <guid>https://github.com/rocketride-org/rocketride-server</guid>
+    </item>
+    <item>
       <title>erkamyaman/rust-anything</title>
       <link>https://github.com/erkamyaman/rust-anything</link>
       <description>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-11-29T21:10:30Z</pubDate>
+      <pubDate>2026-11-29T21:40:38Z</pubDate>
       <guid>https://github.com/erkamyaman/rust-anything</guid>
     </item>
     <item>
@@ -85,7 +77,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-11-29T21:36:51Z</pubDate>
+      <pubDate>2026-11-29T22:27:03Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -97,28 +89,12 @@
       <guid>https://github.com/aden-hive/hive</guid>
     </item>
     <item>
-      <title>wangzan101/Mika</title>
-      <link>https://github.com/wangzan101/Mika</link>
-      <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
-      <category>Local AI</category>
-      <pubDate>2026-11-29T17:54:21Z</pubDate>
-      <guid>https://github.com/wangzan101/Mika</guid>
-    </item>
-    <item>
       <title>yetone/magpie</title>
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
       <pubDate>2026-11-29T20:35:55Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-11-29T21:27:05Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
       <title>Gathin23/cleanyourtv</title>
@@ -141,7 +117,7 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything with agents, from app behavior down to native binaries.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-11-29T21:10:55Z</pubDate>
+      <pubDate>2026-11-29T21:55:29Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -167,6 +143,30 @@
       <category>Uncategorized</category>
       <pubDate>2026-11-29T13:33:28Z</pubDate>
       <guid>https://github.com/google/elephant-goldfish-model</guid>
+    </item>
+    <item>
+      <title>pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-11-29T22:12:27Z</pubDate>
+      <guid>https://github.com/pingdotgg/t3code</guid>
+    </item>
+    <item>
+      <title>sansan0/TrendRadar</title>
+      <link>https://github.com/sansan0/TrendRadar</link>
+      <description>⭐AI-driven public opinion &amp; trend monitor with multi-platform aggregation, RSS, web search, MCP &amp; smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报</description>
+      <category>MCP</category>
+      <pubDate>2026-11-29T13:23:53Z</pubDate>
+      <guid>https://github.com/sansan0/TrendRadar</guid>
+    </item>
+    <item>
+      <title>Edge0-AI/Edge0</title>
+      <link>https://github.com/Edge0-AI/Edge0</link>
+      <description>Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-11-28T13:11:28Z</pubDate>
+      <guid>https://github.com/Edge0-AI/Edge0</guid>
     </item>
   </channel>
 </rss>

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Local Apple Silicon pipeline that watches saved Instagram reels with MLX VLMs, Apple Vision OCR, and mlx-whisper, turning them into structured JSON and a searchable playbook.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }
