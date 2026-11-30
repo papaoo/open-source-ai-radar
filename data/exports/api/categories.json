@@ -1,8 +1,19 @@
 {
   "api_version": "1.0",
-  "generated_at": "2026-11-30T20:42:40.310914+00:00",
+  "generated_at": "2026-11-30T23:23:52.157083+00:00",
   "total": 11,
   "categories": [
+    {
+      "category": "AI Infrastructure",
+      "tracked": 63,
+      "new": 0,
+      "avg_stars": 3472.0,
+      "velocity": 65.2,
+      "health": 61.7,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "mudler/LocalAI"
+    },
     {
       "category": "Evaluation & Benchmarks",
       "tracked": 36,
@@ -15,34 +26,34 @@
       "top_project": "langfuse/langfuse"
     },
     {
-      "category": "AI Infrastructure",
-      "tracked": 63,
-      "new": 0,
-      "avg_stars": 3471.0,
-      "velocity": 63.6,
-      "health": 61.2,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "mudler/LocalAI"
-    },
-    {
       "category": "AI Coding Tools",
       "tracked": 1150,
       "new": 0,
-      "avg_stars": 7481.0,
-      "velocity": 63.4,
-      "health": 57.4,
+      "avg_stars": 7487.0,
+      "velocity": 63.3,
+      "health": 57.1,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "jwasham/coding-interview-university"
     },
     {
+      "category": "Generative AI",
+      "tracked": 57,
+      "new": 0,
+      "avg_stars": 4556.0,
+      "velocity": 63.3,
+      "health": 59.1,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "Comfy-Org/ComfyUI"
+    },
+    {
       "category": "AI Agents",
       "tracked": 663,
       "new": 0,
-      "avg_stars": 8079.0,
-      "velocity": 62.7,
-      "health": 58.6,
+      "avg_stars": 8083.0,
+      "velocity": 62.8,
+      "health": 58.9,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "obra/superpowers"
@@ -51,23 +62,12 @@
       "category": "MCP",
       "tracked": 658,
       "new": 0,
-      "avg_stars": 3495.0,
-      "velocity": 61.8,
-      "health": 58.9,
+      "avg_stars": 3496.0,
+      "velocity": 62.0,
+      "health": 59.8,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "punkpeye/awesome-mcp-servers"
-    },
-    {
-      "category": "Local AI",
-      "tracked": 561,
-      "new": 0,
-      "avg_stars": 4097.0,
-      "velocity": 60.1,
-      "health": 59.5,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "ollama/ollama"
     },
     {
       "category": "Multimodal AI",
@@ -81,48 +81,48 @@
       "top_project": "huggingface/transformers"
     },
     {
-      "category": "Generative AI",
-      "tracked": 57,
-      "new": 0,
-      "avg_stars": 4555.0,
-      "velocity": 59.7,
-      "health": 57.8,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "Comfy-Org/ComfyUI"
-    },
-    {
       "category": "RAG",
       "tracked": 460,
       "new": 0,
       "avg_stars": 3441.0,
-      "velocity": 59.5,
-      "health": 55.3,
+      "velocity": 60.1,
+      "health": 56.7,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "langgenius/dify"
     },
     {
-      "category": "AI Safety & Alignment",
-      "tracked": 21,
+      "category": "Local AI",
+      "tracked": 561,
       "new": 0,
-      "avg_stars": 4139.0,
-      "velocity": 58.9,
-      "health": 62.0,
+      "avg_stars": 4098.0,
+      "velocity": 59.9,
+      "health": 59.8,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "promptfoo/promptfoo"
+      "top_project": "ollama/ollama"
     },
     {
       "category": "LLM Frameworks",
       "tracked": 797,
       "new": 0,
-      "avg_stars": 5647.0,
-      "velocity": 58.3,
-      "health": 53.1,
+      "avg_stars": 5649.0,
+      "velocity": 58.6,
+      "health": 52.9,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "deepseek-ai/deepseek-harness"
+    },
+    {
+      "category": "AI Safety & Alignment",
+      "tracked": 21,
+      "new": 0,
+      "avg_stars": 4140.0,
+      "velocity": 53.1,
+      "health": 58.5,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "promptfoo/promptfoo"
     }
   ]
 }
