@@ -24,7 +24,7 @@
   "impact": 96.17,
   "velocity": 59.8,
   "health": 63.75,
-  "global_percentile": 63.29,
+  "global_percentile": 71.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Run Kubernetes locally",
@@ -39,5 +39,5 @@
   "forks_30d": 23,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 57
+  "snapshot_count": 58
 }
