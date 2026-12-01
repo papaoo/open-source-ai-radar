@@ -1,7 +1,7 @@
 {
   "full_name": "KaelLee335/enterprise-support-agent-v2",
   "url": "https://github.com/KaelLee335/enterprise-support-agent-v2",
-  "description": "面向电商售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain/LangGraph、Chroma RAG、Vue 与 Langfuse。涵盖租户权限、人工审批、MockShop/物流集成与评估。",
+  "description": "面向电商售后场景的 Python Agent 全栈演示：FastAPI、SQLite、LangChain/LangGraph、PostgreSQL、pgvector、Chroma、RAG、Vue 与 Langfuse。涵盖租户权限、人工审批、MockShop/物流集成与评估。",
   "language": "Python",
   "license": "MIT",
   "topics": [],
@@ -10,7 +10,7 @@
   "open_issues": 0,
   "watchers": 0,
   "created_at": "2026-11-16T02:40:22Z",
-  "pushed_at": "2026-11-25T06:38:04Z",
+  "pushed_at": "2026-12-01T14:41:32Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/KaelLee335.png",
   "radar_score": 0,
