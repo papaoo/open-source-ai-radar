@@ -4,7 +4,11 @@
   "description": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai",
+    "ai-tools",
+    "on-premise"
+  ],
   "stars": 57670,
   "forks": 7630,
   "open_issues": 3,
@@ -13,11 +17,11 @@
   "pushed_at": "2026-12-01T03:51:42Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/zylon-ai.png",
-  "radar_score": 74.66,
+  "radar_score": 74.67,
   "impact": 97.79,
-  "velocity": 59.89,
+  "velocity": 59.9,
   "health": 58.35,
-  "global_percentile": 57.14,
+  "global_percentile": 56.86,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
@@ -32,5 +36,5 @@
   "forks_30d": 3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 64
+  "snapshot_count": 65
 }

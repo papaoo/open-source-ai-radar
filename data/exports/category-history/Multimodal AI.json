@@ -2,21 +2,6 @@
   "category": "Multimodal AI",
   "history": [
     {
-      "id": 488,
-      "category": "Multimodal AI",
-      "timestamp": "2026-11-15T20:51:40.483483+00:00",
-      "total_tracked": 48,
-      "new_this_period": 0,
-      "avg_stars": 8524.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 61.1,
-      "avg_health": 61.8,
-      "total_stars": 409176,
-      "top_project": "huggingface/transformers",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 502,
       "category": "Multimodal AI",
       "timestamp": "2026-11-16T01:40:36.675135+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 60.1,
       "avg_health": 59.3,
       "total_stars": 413298,
+      "top_project": "huggingface/transformers",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 1569,
+      "category": "Multimodal AI",
+      "timestamp": "2026-12-01T06:30:29.820547+00:00",
+      "total_tracked": 51,
+      "new_this_period": 0,
+      "avg_stars": 8104.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 60.1,
+      "avg_health": 59.2,
+      "total_stars": 413312,
       "top_project": "huggingface/transformers",
       "trend": "declining",
       "momentum_score": 0.0
