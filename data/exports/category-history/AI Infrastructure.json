@@ -2,21 +2,6 @@
   "category": "AI Infrastructure",
   "history": [
     {
-      "id": 518,
-      "category": "AI Infrastructure",
-      "timestamp": "2026-11-16T12:44:46.038060+00:00",
-      "total_tracked": 56,
-      "new_this_period": 0,
-      "avg_stars": 3756.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 64.7,
-      "avg_health": 62.4,
-      "total_stars": 210318,
-      "top_project": "mudler/LocalAI",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 529,
       "category": "AI Infrastructure",
       "timestamp": "2026-11-16T20:16:43.782036+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 64.8,
       "avg_health": 61.6,
       "total_stars": 219703,
+      "top_project": "mudler/LocalAI",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 1600,
+      "category": "AI Infrastructure",
+      "timestamp": "2026-12-01T22:34:26.261339+00:00",
+      "total_tracked": 65,
+      "new_this_period": 0,
+      "avg_stars": 3380.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 63.0,
+      "avg_health": 61.1,
+      "total_stars": 219725,
       "top_project": "mudler/LocalAI",
       "trend": "declining",
       "momentum_score": 0.0
