@@ -27,17 +27,17 @@
   ],
   "stars": 40796,
   "forks": 6321,
-  "open_issues": 5588,
+  "open_issues": 5592,
   "watchers": 1221,
   "created_at": "2015-09-06T04:01:52Z",
-  "pushed_at": "2026-12-01T06:16:20Z",
+  "pushed_at": "2026-12-01T10:02:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/pingcap.png",
   "radar_score": 75.35,
   "impact": 97.33,
   "velocity": 61.1,
   "health": 60.15,
-  "global_percentile": 63.14,
+  "global_percentile": 64.57,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
@@ -52,5 +52,5 @@
   "forks_30d": 30,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 84
+  "snapshot_count": 85
 }

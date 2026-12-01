@@ -20,10 +20,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/ConardLi.png",
   "radar_score": 62.71,
-  "impact": 89.08,
+  "impact": 89.07,
   "velocity": 51.09,
   "health": 36.77,
-  "global_percentile": 3.0,
+  "global_percentile": 4.43,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval",
@@ -38,5 +38,5 @@
   "forks_30d": 13,
   "days_since_last_push": 213,
   "freshness_score": 0.11883729385240965,
-  "snapshot_count": 51
+  "snapshot_count": 52
 }

@@ -32,11 +32,11 @@
   "pushed_at": "2026-11-23T17:04:03Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/bentoml.png",
-  "radar_score": 65.9,
+  "radar_score": 65.91,
   "impact": 87.49,
-  "velocity": 48.41,
+  "velocity": 48.42,
   "health": 55.86,
-  "global_percentile": 10.14,
+  "global_percentile": 11.14,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud.",
@@ -51,5 +51,5 @@
   "forks_30d": 5,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 40
+  "snapshot_count": 41
 }
