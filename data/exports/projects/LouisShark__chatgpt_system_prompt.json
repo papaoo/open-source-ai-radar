@@ -4,7 +4,11 @@
   "description": "A collection of GPT system prompts and various prompt injection/leaking knowledge.",
   "language": "HTML",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "gpt",
+    "prompt",
+    "prompt-engineering"
+  ],
   "stars": 10874,
   "forks": 1451,
   "open_issues": 1,
@@ -13,11 +17,11 @@
   "pushed_at": "2026-11-09T12:49:08Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/LouisShark.png",
-  "radar_score": 62.79,
-  "impact": 88.65,
-  "velocity": 41.42,
-  "health": 51.32,
-  "global_percentile": 3.86,
+  "radar_score": 62.72,
+  "impact": 88.66,
+  "velocity": 41.4,
+  "health": 51.06,
+  "global_percentile": 4.29,
   "category": "AI Safety & Alignment",
   "sub_category": "",
   "summary": "A collection of GPT system prompts and various prompt injection/leaking knowledge.",
@@ -30,7 +34,7 @@
   "star_growth_acceleration": 0.8839285714285715,
   "forks_7d": -5,
   "forks_30d": -3,
-  "days_since_last_push": 22,
-  "freshness_score": 0.8025187979624785,
-  "snapshot_count": 42
+  "days_since_last_push": 23,
+  "freshness_score": 0.794533602503334,
+  "snapshot_count": 43
 }

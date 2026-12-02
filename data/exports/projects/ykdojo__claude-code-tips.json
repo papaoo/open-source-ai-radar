@@ -4,7 +4,20 @@
   "description": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for everyday dev workflows.",
   "language": "HTML",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "agentic",
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-workflow",
+    "ai",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "tips-and-tricks",
+    "cli",
+    "developer-tools",
+    "productivity"
+  ],
   "stars": 10416,
   "forks": 835,
   "open_issues": 4,
@@ -14,10 +27,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/ykdojo.png",
   "radar_score": 61.03,
-  "impact": 86.22,
-  "velocity": 47.72,
+  "impact": 86.21,
+  "velocity": 47.73,
   "health": 39.36,
-  "global_percentile": 2.29,
+  "global_percentile": 3.0,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for everyday dev workflows.",
@@ -32,5 +45,5 @@
   "forks_30d": 10,
   "days_since_last_push": 68,
   "freshness_score": 0.5066169923655895,
-  "snapshot_count": 36
+  "snapshot_count": 37
 }
