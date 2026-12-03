@@ -19,10 +19,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/mlc-ai.png",
   "radar_score": 72.22,
-  "impact": 93.23,
+  "impact": 93.22,
   "velocity": 57.21,
   "health": 59.63,
-  "global_percentile": 34.43,
+  "global_percentile": 38.0,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Universal LLM Deployment Engine with ML Compilation",
@@ -37,5 +37,5 @@
   "forks_30d": 21,
   "days_since_last_push": 12,
   "freshness_score": 0.8869204367171575,
-  "snapshot_count": 72
+  "snapshot_count": 73
 }
