@@ -2,13 +2,6 @@
   "full_name": "VoltAgent/awesome-design-md",
   "snapshots": [
     {
-      "timestamp": "2026-11-09T12:38:43.682307+00:00",
-      "stars": 126246,
-      "forks": 13968,
-      "open_issues": 310,
-      "contributors": 6
-    },
-    {
       "timestamp": "2026-11-09T20:31:22.680347+00:00",
       "stars": 126311,
       "forks": 13979,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-03T03:32:30.349657+00:00",
       "stars": 131481,
       "forks": 14452,
+      "open_issues": 303,
+      "contributors": 6
+    },
+    {
+      "timestamp": "2026-12-03T12:22:31.163256+00:00",
+      "stars": 131838,
+      "forks": 14492,
       "open_issues": 303,
       "contributors": 6
     }
@@ -1259,6 +1259,13 @@
     {
       "timestamp": "2026-12-03T03:44:45.390955+00:00",
       "radar_score": 80.19,
+      "impact": 99.14,
+      "velocity": 70.29,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-03T12:34:59.995156+00:00",
+      "radar_score": 80.2,
       "impact": 99.14,
       "velocity": 70.29,
       "health": 63.75
@@ -2073,6 +2080,15 @@
       "stars_90d": 5235,
       "star_growth_rate_7d": 361.14285714285717,
       "star_growth_rate_30d": 227.6086956521739,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-03T12:22:31.163256+00:00",
+      "stars_7d": 2814,
+      "stars_30d": 5592,
+      "stars_90d": 5592,
+      "star_growth_rate_7d": 402.0,
+      "star_growth_rate_30d": 243.1304347826087,
       "freshness_score": 1.0
     }
   ]

@@ -2,13 +2,6 @@
   "full_name": "rustdesk/rustdesk",
   "snapshots": [
     {
-      "timestamp": "2026-11-10T03:54:13.998839+00:00",
-      "stars": 128819,
-      "forks": 20492,
-      "open_issues": 126,
-      "contributors": 471
-    },
-    {
       "timestamp": "2026-11-10T12:19:28.729850+00:00",
       "stars": 128871,
       "forks": 20505,
@@ -629,6 +622,13 @@
       "stars": 132842,
       "forks": 21621,
       "open_issues": 134,
+      "contributors": 489
+    },
+    {
+      "timestamp": "2026-12-03T12:22:30.020769+00:00",
+      "stars": 132958,
+      "forks": 21632,
+      "open_issues": 133,
       "contributors": 489
     }
   ],
@@ -1282,6 +1282,13 @@
       "radar_score": 79.38,
       "impact": 99.37,
       "velocity": 67.69,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-03T12:34:59.995156+00:00",
+      "radar_score": 79.37,
+      "impact": 99.37,
+      "velocity": 67.67,
       "health": 63.75
     }
   ],
@@ -2121,6 +2128,15 @@
       "stars_90d": 4050,
       "star_growth_rate_7d": 216.42857142857142,
       "star_growth_rate_30d": 176.08695652173913,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-03T12:22:30.020769+00:00",
+      "stars_7d": 1534,
+      "stars_30d": 4139,
+      "stars_90d": 4139,
+      "star_growth_rate_7d": 219.14285714285714,
+      "star_growth_rate_30d": 179.95652173913044,
       "freshness_score": 1.0
     }
   ]

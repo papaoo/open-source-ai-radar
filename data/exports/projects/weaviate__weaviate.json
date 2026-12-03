@@ -31,14 +31,14 @@
   "open_issues": 522,
   "watchers": 137,
   "created_at": "2016-03-30T15:03:17Z",
-  "pushed_at": "2026-12-03T02:05:07Z",
+  "pushed_at": "2026-12-03T12:23:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/weaviate.png",
   "radar_score": 70.09,
-  "impact": 90.89,
+  "impact": 90.9,
   "velocity": 52.99,
   "health": 60.75,
-  "global_percentile": 23.57,
+  "global_percentile": 23.29,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​.",
@@ -53,5 +53,5 @@
   "forks_30d": 9,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 86
+  "snapshot_count": 87
 }
