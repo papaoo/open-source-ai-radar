@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:15:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:45:01 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -33,19 +33,11 @@
       <guid>https://github.com/NanmiCoder/cc-haha</guid>
     </item>
     <item>
-      <title>aden-hive/hive</title>
-      <link>https://github.com/aden-hive/hive</link>
-      <description>Multi-Agent Harness for Production AI</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-11-29T22:54:31Z</pubDate>
-      <guid>https://github.com/aden-hive/hive</guid>
-    </item>
-    <item>
       <title>BaaRai/ARTEX</title>
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-02T23:54:33Z</pubDate>
+      <pubDate>2026-12-03T01:28:46Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -53,7 +45,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-03T00:02:20Z</pubDate>
+      <pubDate>2026-12-03T03:39:51Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -73,22 +65,6 @@
       <guid>https://github.com/nanocoai/nanoclaw</guid>
     </item>
     <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-11-22T17:14:01Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
-    </item>
-    <item>
-      <title>tangency-labs/solidcraft</title>
-      <link>https://github.com/tangency-labs/solidcraft</link>
-      <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
-      <category>MCP</category>
-      <pubDate>2026-12-03T00:07:27Z</pubDate>
-      <guid>https://github.com/tangency-labs/solidcraft</guid>
-    </item>
-    <item>
       <title>erkamyaman/rust-anything</title>
       <link>https://github.com/erkamyaman/rust-anything</link>
       <description>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</description>
@@ -97,28 +73,20 @@
       <guid>https://github.com/erkamyaman/rust-anything</guid>
     </item>
     <item>
-      <title>wangzan101/Mika</title>
-      <link>https://github.com/wangzan101/Mika</link>
-      <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
-      <category>Local AI</category>
-      <pubDate>2026-12-02T10:14:26Z</pubDate>
-      <guid>https://github.com/wangzan101/Mika</guid>
+      <title>tangency-labs/solidcraft</title>
+      <link>https://github.com/tangency-labs/solidcraft</link>
+      <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
+      <category>MCP</category>
+      <pubDate>2026-12-03T03:36:28Z</pubDate>
+      <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
       <title>yetone/magpie</title>
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-02T23:51:34Z</pubDate>
+      <pubDate>2026-12-03T03:31:57Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-03T00:01:31Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
       <title>Gathin23/cleanyourtv</title>
@@ -137,19 +105,11 @@
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
-      <title>rddmwmddr/android-ad-cleaner</title>
-      <link>https://github.com/rddmwmddr/android-ad-cleaner</link>
-      <description>关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-01T08:42:04Z</pubDate>
-      <guid>https://github.com/rddmwmddr/android-ad-cleaner</guid>
-    </item>
-    <item>
       <title>morluto/rea</title>
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything with agents, from app behavior down to native binaries.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-03T00:05:45Z</pubDate>
+      <pubDate>2026-12-03T03:30:17Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -157,7 +117,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-03T00:02:36Z</pubDate>
+      <pubDate>2026-12-03T03:34:02Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
     <item>
@@ -167,6 +127,46 @@
       <category>Uncategorized</category>
       <pubDate>2026-12-02T12:01:38Z</pubDate>
       <guid>https://github.com/Wei-Shaw/sub2api</guid>
+    </item>
+    <item>
+      <title>google/elephant-goldfish-model</title>
+      <link>https://github.com/google/elephant-goldfish-model</link>
+      <description>Open-source plugin for designing and reviewing software with agents</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-03T01:00:05Z</pubDate>
+      <guid>https://github.com/google/elephant-goldfish-model</guid>
+    </item>
+    <item>
+      <title>pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-03T03:27:18Z</pubDate>
+      <guid>https://github.com/pingdotgg/t3code</guid>
+    </item>
+    <item>
+      <title>paperclipai/paperclip</title>
+      <link>https://github.com/paperclipai/paperclip</link>
+      <description>The open-source app everyone uses to manage agents at work</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-03T03:23:20Z</pubDate>
+      <guid>https://github.com/paperclipai/paperclip</guid>
+    </item>
+    <item>
+      <title>omnigent-ai/omnigent</title>
+      <link>https://github.com/omnigent-ai/omnigent</link>
+      <description>Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and c</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-03T03:43:54Z</pubDate>
+      <guid>https://github.com/omnigent-ai/omnigent</guid>
+    </item>
+    <item>
+      <title>career-ops-hq/career-ops</title>
+      <link>https://github.com/career-ops-hq/career-ops</link>
+      <description>Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-03T01:34:44Z</pubDate>
+      <guid>https://github.com/career-ops-hq/career-ops</guid>
     </item>
   </channel>
 </rss>
