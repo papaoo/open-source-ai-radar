@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:21:02.675188+00:00",
+  "generated_at": "2026-12-03T00:15:33.376143+00:00",
   "overall_status": "warning",
   "checks": [
     {
@@ -7,34 +7,34 @@
       "status": "healthy",
       "last_snapshot": "2026-12-02T17:20:43.394767+00:00",
       "last_score": "2026-12-02T17:20:43.899638+00:00",
-      "last_discovery": "2026-12-02T12:15:44.918813+00:00",
+      "last_discovery": "2026-12-03T00:15:17.964421+00:00",
       "issues": []
     },
     {
       "name": "Snapshot Coverage",
       "status": "warning",
-      "total_repos": 6383,
+      "total_repos": 6399,
       "snapshotted": 1166,
-      "coverage_pct": 18.3,
+      "coverage_pct": 18.2,
       "issues": [
-        "Only 18.3% of repos have snapshots"
+        "Only 18.2% of repos have snapshots"
       ]
     },
     {
       "name": "Scoring Coverage",
       "status": "warning",
-      "total_repos": 6383,
+      "total_repos": 6399,
       "scored": 700,
-      "coverage_pct": 11.0,
+      "coverage_pct": 10.9,
       "issues": [
-        "Only 11.0% of repos have scores"
+        "Only 10.9% of repos have scores"
       ]
     },
     {
       "name": "Category Coverage",
       "status": "healthy",
-      "total_repos": 6383,
-      "classified": 6383,
+      "total_repos": 6399,
+      "classified": 6399,
       "coverage_pct": 100.0,
       "issues": []
     },
@@ -42,23 +42,23 @@
       "name": "Database Health",
       "status": "healthy",
       "table_sizes": {
-        "repositories": 6383,
+        "repositories": 6399,
         "snapshots": 64397,
         "scores": 64400,
         "growth_metrics": 64397,
-        "ai_analysis": 6383
+        "ai_analysis": 6399
       },
       "issues": []
     },
     {
       "name": "Processing Stats",
       "status": "warning",
-      "total_repos": 6383,
+      "total_repos": 6399,
       "processed": 1166,
-      "unprocessed": 5217,
+      "unprocessed": 5233,
       "last_run": "2026-12-02T17:20:44.334541+00:00",
       "issues": [
-        "Only 18.3% of repos have processing signatures"
+        "Only 18.2% of repos have processing signatures"
       ]
     }
   ]
