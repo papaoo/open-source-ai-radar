@@ -4,7 +4,20 @@
   "description": "✨ AI Spreadsheet for Business",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "airtable",
+    "airtable-alternative",
+    "database",
+    "no-code",
+    "postgres",
+    "postgresql",
+    "low-code",
+    "spreadsheet",
+    "app-builder",
+    "internal-tool",
+    "ai-agent",
+    "sandbox"
+  ],
   "stars": 22054,
   "forks": 1370,
   "open_issues": 107,
@@ -13,11 +26,11 @@
   "pushed_at": "2026-12-04T11:31:29Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/teableio.png",
-  "radar_score": 72.42,
-  "impact": 90.75,
+  "radar_score": 72.43,
+  "impact": 90.77,
   "velocity": 59.8,
   "health": 60.75,
-  "global_percentile": 37.29,
+  "global_percentile": 36.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "✨ AI Spreadsheet for Business",
@@ -32,5 +45,5 @@
   "forks_30d": 9,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 77
+  "snapshot_count": 78
 }

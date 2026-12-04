@@ -4,7 +4,14 @@
   "description": "An open-source, tool-augmented conversational language model from Fudan University",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "chatgpt",
+    "deep-learning",
+    "dialogue-systems",
+    "large-language-models",
+    "natural-language-processing",
+    "text-generation"
+  ],
   "stars": 12396,
   "forks": 1127,
   "open_issues": 236,
@@ -13,11 +20,11 @@
   "pushed_at": "2026-09-06T06:19:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OpenMOSS.png",
-  "radar_score": 63.23,
-  "impact": 88.94,
+  "radar_score": 63.25,
+  "impact": 88.98,
   "velocity": 46.63,
   "health": 45.33,
-  "global_percentile": 3.43,
+  "global_percentile": 4.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "An open-source, tool-augmented conversational language model from Fudan University",
@@ -32,5 +39,5 @@
   "forks_30d": -3,
   "days_since_last_push": 89,
   "freshness_score": 0.4106557527523455,
-  "snapshot_count": 43
+  "snapshot_count": 44
 }
