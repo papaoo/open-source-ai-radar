@@ -2,13 +2,6 @@
   "full_name": "HKUDS/DeepTutor",
   "snapshots": [
     {
-      "timestamp": "2026-11-11T01:38:28.156409+00:00",
-      "stars": 58010,
-      "forks": 7062,
-      "open_issues": 190,
-      "contributors": 296
-    },
-    {
       "timestamp": "2026-11-11T11:46:58.830553+00:00",
       "stars": 58159,
       "forks": 7077,
@@ -629,6 +622,13 @@
       "stars": 65472,
       "forks": 7876,
       "open_issues": 190,
+      "contributors": 380
+    },
+    {
+      "timestamp": "2026-12-04T10:54:20.309876+00:00",
+      "stars": 65542,
+      "forks": 7882,
+      "open_issues": 192,
       "contributors": 380
     }
   ],
@@ -1307,6 +1307,13 @@
     },
     {
       "timestamp": "2026-12-04T05:14:10.133337+00:00",
+      "radar_score": 79.57,
+      "impact": 97.58,
+      "velocity": 70.27,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-04T11:04:22.813260+00:00",
       "radar_score": 79.57,
       "impact": 97.58,
       "velocity": 70.27,
@@ -2185,6 +2192,15 @@
       "stars_90d": 7509,
       "star_growth_rate_7d": 338.57142857142856,
       "star_growth_rate_30d": 326.4782608695652,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-04T10:54:20.309876+00:00",
+      "stars_7d": 2440,
+      "stars_30d": 7532,
+      "stars_90d": 7532,
+      "star_growth_rate_7d": 348.57142857142856,
+      "star_growth_rate_30d": 327.4782608695652,
       "freshness_score": 1.0
     }
   ]
