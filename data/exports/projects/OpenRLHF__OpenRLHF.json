@@ -22,11 +22,11 @@
   "pushed_at": "2026-11-27T01:39:15Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OpenRLHF.png",
-  "radar_score": 68.66,
-  "impact": 86.12,
-  "velocity": 53.99,
+  "radar_score": 68.65,
+  "impact": 86.11,
+  "velocity": 53.98,
   "health": 61.26,
-  "global_percentile": 18.29,
+  "global_percentile": 17.86,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
@@ -41,5 +41,5 @@
   "forks_30d": 15,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 43
+  "snapshot_count": 44
 }

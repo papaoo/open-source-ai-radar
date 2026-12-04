@@ -19,11 +19,11 @@
   "pushed_at": "2026-11-19T09:02:42Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OpenSPG.png",
-  "radar_score": 66.57,
-  "impact": 85.51,
-  "velocity": 50.54,
+  "radar_score": 66.56,
+  "impact": 85.5,
+  "velocity": 50.53,
   "health": 58.71,
-  "global_percentile": 11.14,
+  "global_percentile": 10.57,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation",
@@ -38,5 +38,5 @@
   "forks_30d": 10,
   "days_since_last_push": 15,
   "freshness_score": 0.8607079764250578,
-  "snapshot_count": 33
+  "snapshot_count": 34
 }

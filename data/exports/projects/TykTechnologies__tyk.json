@@ -31,14 +31,14 @@
   "open_issues": 199,
   "watchers": 255,
   "created_at": "2014-05-07T14:38:24Z",
-  "pushed_at": "2026-12-04T10:23:19Z",
+  "pushed_at": "2026-12-04T15:36:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/TykTechnologies.png",
   "radar_score": 68.34,
-  "impact": 89.39,
+  "impact": 89.38,
   "velocity": 49.71,
   "health": 60.75,
-  "global_percentile": 17.57,
+  "global_percentile": 17.0,
   "category": "MCP",
   "sub_category": "",
   "summary": "Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP (Model Context Protocol)",
@@ -53,5 +53,5 @@
   "forks_30d": 3,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 59
+  "snapshot_count": 60
 }

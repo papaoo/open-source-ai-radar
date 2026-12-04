@@ -23,7 +23,7 @@
   "impact": 86.0,
   "velocity": 42.38,
   "health": 39.87,
-  "global_percentile": 1.14,
+  "global_percentile": 0.86,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "High-speed Large Language Model Serving for Local Deployment",
@@ -38,5 +38,5 @@
   "forks_30d": 5,
   "days_since_last_push": 207,
   "freshness_score": 0.12618578170503877,
-  "snapshot_count": 38
+  "snapshot_count": 39
 }
