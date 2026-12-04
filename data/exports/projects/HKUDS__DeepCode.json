@@ -4,7 +4,11 @@
   "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agentic-coding",
+    "llm-agent",
+    "harness-engineering"
+  ],
   "stars": 16890,
   "forks": 2202,
   "open_issues": 16,
@@ -13,11 +17,11 @@
   "pushed_at": "2026-12-03T17:24:37Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/HKUDS.png",
-  "radar_score": 73.41,
-  "impact": 91.5,
-  "velocity": 63.5,
+  "radar_score": 73.42,
+  "impact": 91.52,
+  "velocity": 63.49,
   "health": 58.35,
-  "global_percentile": 47.86,
+  "global_percentile": 45.57,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
@@ -28,9 +32,9 @@
   "star_growth_rate_7d": 2.7142857142857144,
   "star_growth_rate_30d": 2.5833333333333335,
   "star_growth_acceleration": 1.0506912442396312,
-  "forks_7d": 8,
-  "forks_30d": 8,
+  "forks_7d": 5,
+  "forks_30d": 7,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 59
+  "snapshot_count": 60
 }

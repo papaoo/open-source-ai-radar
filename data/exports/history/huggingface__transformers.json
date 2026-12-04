@@ -2,13 +2,6 @@
   "full_name": "huggingface/transformers",
   "snapshots": [
     {
-      "timestamp": "2026-11-10T21:34:30.207458+00:00",
-      "stars": 168748,
-      "forks": 35162,
-      "open_issues": 385,
-      "contributors": 4050
-    },
-    {
       "timestamp": "2026-11-11T01:36:41.310578+00:00",
       "stars": 168752,
       "forks": 35162,
@@ -629,6 +622,13 @@
       "stars": 169585,
       "forks": 35381,
       "open_issues": 407,
+      "contributors": 4129
+    },
+    {
+      "timestamp": "2026-12-04T05:01:56.222221+00:00",
+      "stars": 169600,
+      "forks": 35386,
+      "open_issues": 409,
       "contributors": 4129
     }
   ],
@@ -1303,6 +1303,13 @@
       "radar_score": 80.31,
       "impact": 99.74,
       "velocity": 69.94,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-04T05:14:10.133337+00:00",
+      "radar_score": 80.32,
+      "impact": 99.74,
+      "velocity": 69.95,
       "health": 63.75
     }
   ],
@@ -2169,6 +2176,15 @@
       "stars_90d": 847,
       "star_growth_rate_7d": 36.714285714285715,
       "star_growth_rate_30d": 36.82608695652174,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-04T05:01:56.222221+00:00",
+      "stars_7d": 244,
+      "stars_30d": 852,
+      "stars_90d": 852,
+      "star_growth_rate_7d": 34.857142857142854,
+      "star_growth_rate_30d": 37.04347826086956,
       "freshness_score": 1.0
     }
   ]

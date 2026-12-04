@@ -2,13 +2,6 @@
   "full_name": "yetone/magpie",
   "snapshots": [
     {
-      "timestamp": "2026-11-10T21:39:07.209044+00:00",
-      "stars": 33850,
-      "forks": 3005,
-      "open_issues": 3646,
-      "contributors": 190
-    },
-    {
       "timestamp": "2026-11-11T01:39:50.925142+00:00",
       "stars": 33906,
       "forks": 3012,
@@ -630,6 +623,13 @@
       "forks": 4175,
       "open_issues": 5910,
       "contributors": 310
+    },
+    {
+      "timestamp": "2026-12-04T05:05:04.493475+00:00",
+      "stars": 45440,
+      "forks": 4182,
+      "open_issues": 5945,
+      "contributors": 311
     }
   ],
   "scores": [
@@ -1303,6 +1303,13 @@
       "radar_score": 79.16,
       "impact": 93.8,
       "velocity": 76.0,
+      "health": 60.15
+    },
+    {
+      "timestamp": "2026-12-04T05:14:10.133337+00:00",
+      "radar_score": 79.18,
+      "impact": 93.85,
+      "velocity": 75.99,
       "health": 60.15
     }
   ],
@@ -2169,6 +2176,15 @@
       "stars_90d": 11504,
       "star_growth_rate_7d": 549.1428571428571,
       "star_growth_rate_30d": 500.17391304347825,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-04T05:05:04.493475+00:00",
+      "stars_7d": 3542,
+      "stars_30d": 11590,
+      "stars_90d": 11590,
+      "star_growth_rate_7d": 506.0,
+      "star_growth_rate_30d": 503.9130434782609,
       "freshness_score": 1.0
     }
   ]
