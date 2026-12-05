@@ -4,7 +4,13 @@
   "description": " Open-source framework for conversational voice AI agents",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "ai",
+    "multi-modal",
+    "real-time",
+    "video",
+    "voice"
+  ],
   "stars": 11252,
   "forks": 1383,
   "open_issues": 168,
@@ -14,10 +20,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/TEN-framework.png",
   "radar_score": 71.57,
-  "impact": 87.73,
-  "velocity": 60.82,
+  "impact": 87.75,
+  "velocity": 60.81,
   "health": 60.75,
-  "global_percentile": 30.57,
+  "global_percentile": 30.29,
   "category": "AI Agents",
   "sub_category": "conversational agent",
   "summary": " Open-source framework for conversational voice AI agents",
@@ -32,5 +38,5 @@
   "forks_30d": 8,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 62
+  "snapshot_count": 63
 }

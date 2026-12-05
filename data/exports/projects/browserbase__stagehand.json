@@ -4,7 +4,22 @@
   "description": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agents",
+    "ai",
+    "playwright",
+    "ai-agents",
+    "browser-agent",
+    "browser-automation",
+    "cdp",
+    "cloud-browser",
+    "data-extraction",
+    "headless-chrome",
+    "python",
+    "typescript",
+    "web-automation",
+    "web-scraping"
+  ],
   "stars": 26262,
   "forks": 1855,
   "open_issues": 125,
@@ -15,9 +30,9 @@
   "owner_avatar": "https://github.com/browserbase.png",
   "radar_score": 75.49,
   "impact": 92.14,
-  "velocity": 64.86,
+  "velocity": 64.85,
   "health": 63.75,
-  "global_percentile": 64.14,
+  "global_percentile": 62.14,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex, Eve, Mastra, and more.",
@@ -32,5 +47,5 @@
   "forks_30d": 43,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 90
+  "snapshot_count": 91
 }

@@ -4,8 +4,12 @@
   "description": "📚 从零开始构建大模型",
   "language": "Jupyter Notebook",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 35215,
+  "topics": [
+    "agent",
+    "llm",
+    "rag"
+  ],
+  "stars": 35214,
   "forks": 3350,
   "open_issues": 57,
   "watchers": 99,
@@ -14,10 +18,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/datawhalechina.png",
   "radar_score": 65.67,
-  "impact": 94.08,
-  "velocity": 51.57,
+  "impact": 94.09,
+  "velocity": 51.58,
   "health": 39.94,
-  "global_percentile": 10.14,
+  "global_percentile": 8.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "📚 从零开始构建大模型",
@@ -32,5 +36,5 @@
   "forks_30d": 57,
   "days_since_last_push": 119,
   "freshness_score": 0.3042212640667041,
-  "snapshot_count": 77
+  "snapshot_count": 78
 }

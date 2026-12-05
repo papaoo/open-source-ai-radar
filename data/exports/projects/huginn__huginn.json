@@ -4,7 +4,18 @@
   "description": "Create agents that monitor and act on your behalf.  Your agents are standing by!",
   "language": "Ruby",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "automation",
+    "notifications",
+    "scraper",
+    "webscraping",
+    "feedgenerator",
+    "rss",
+    "agent",
+    "monitoring",
+    "feed",
+    "huginn"
+  ],
   "stars": 50716,
   "forks": 4377,
   "open_issues": 604,
@@ -17,7 +28,7 @@
   "impact": 97.38,
   "velocity": 58.89,
   "health": 63.75,
-  "global_percentile": 64.29,
+  "global_percentile": 62.29,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Create agents that monitor and act on your behalf.  Your agents are standing by!",
@@ -32,5 +43,5 @@
   "forks_30d": 26,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 84
+  "snapshot_count": 85
 }

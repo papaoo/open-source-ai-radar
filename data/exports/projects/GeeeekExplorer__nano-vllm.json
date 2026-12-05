@@ -4,7 +4,14 @@
   "description": "Nano vLLM",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "inference",
+    "llm",
+    "pytorch",
+    "transformer",
+    "deep-learning",
+    "nlp"
+  ],
   "stars": 16722,
   "forks": 2936,
   "open_issues": 32,
@@ -15,9 +22,9 @@
   "owner_avatar": "https://github.com/GeeeekExplorer.png",
   "radar_score": 64.7,
   "impact": 91.32,
-  "velocity": 52.18,
+  "velocity": 52.17,
   "health": 39.63,
-  "global_percentile": 8.29,
+  "global_percentile": 5.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Nano vLLM",
@@ -32,5 +39,5 @@
   "forks_30d": 92,
   "days_since_last_push": 223,
   "freshness_score": 0.10752843013579495,
-  "snapshot_count": 86
+  "snapshot_count": 87
 }

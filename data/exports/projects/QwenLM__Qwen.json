@@ -4,7 +4,14 @@
   "description": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "chinese",
+    "large-language-models",
+    "natural-language-processing",
+    "flash-attention",
+    "llm",
+    "pretrained-models"
+  ],
   "stars": 22112,
   "forks": 2016,
   "open_issues": 18,
@@ -13,11 +20,11 @@
   "pushed_at": "2026-03-05T13:55:17Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/QwenLM.png",
-  "radar_score": 61.42,
-  "impact": 92.58,
+  "radar_score": 61.43,
+  "impact": 92.59,
   "velocity": 45.59,
   "health": 33.75,
-  "global_percentile": 3.29,
+  "global_percentile": 1.14,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.",
@@ -32,5 +39,5 @@
   "forks_30d": 10,
   "days_since_last_push": 275,
   "freshness_score": 0.06392786120670757,
-  "snapshot_count": 68
+  "snapshot_count": 69
 }
