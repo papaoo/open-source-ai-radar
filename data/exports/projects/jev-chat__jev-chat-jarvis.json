@@ -4,7 +4,17 @@
   "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
   "language": "Kotlin",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "accessibility-service",
+    "android",
+    "chat-assistant",
+    "llm",
+    "qq",
+    "ai-assistant",
+    "ocr",
+    "chat-copilot",
+    "whatsapp"
+  ],
   "stars": 8591,
   "forks": 1359,
   "open_issues": 30,
@@ -13,11 +23,11 @@
   "pushed_at": "2026-11-05T17:34:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jev-chat.png",
-  "radar_score": 69.76,
-  "impact": 82.02,
+  "radar_score": 69.78,
+  "impact": 82.06,
   "velocity": 66.36,
   "health": 54.93,
-  "global_percentile": 21.71,
+  "global_percentile": 26.43,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
@@ -32,5 +42,5 @@
   "forks_30d": 33,
   "days_since_last_push": 29,
   "freshness_score": 0.7482635675785653,
-  "snapshot_count": 29
+  "snapshot_count": 30
 }

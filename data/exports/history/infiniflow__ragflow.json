@@ -2,13 +2,6 @@
   "full_name": "infiniflow/ragflow",
   "snapshots": [
     {
-      "timestamp": "2026-11-10T12:19:57.418875+00:00",
-      "stars": 93949,
-      "forks": 11289,
-      "open_issues": 817,
-      "contributors": 920
-    },
-    {
       "timestamp": "2026-11-10T17:33:28.111014+00:00",
       "stars": 93964,
       "forks": 11289,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-04T22:55:01.735410+00:00",
       "stars": 95173,
       "forks": 11504,
+      "open_issues": 834,
+      "contributors": 984
+    },
+    {
+      "timestamp": "2026-12-05T03:14:30.511461+00:00",
+      "stars": 95176,
+      "forks": 11507,
       "open_issues": 834,
       "contributors": 984
     }
@@ -1286,6 +1286,13 @@
     },
     {
       "timestamp": "2026-12-04T23:06:44.379554+00:00",
+      "radar_score": 79.04,
+      "impact": 98.61,
+      "velocity": 67.59,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-05T03:25:12.979888+00:00",
       "radar_score": 79.04,
       "impact": 98.61,
       "velocity": 67.59,
@@ -2137,6 +2144,15 @@
       "stars_90d": 1253,
       "star_growth_rate_7d": 57.285714285714285,
       "star_growth_rate_30d": 52.208333333333336,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-05T03:14:30.511461+00:00",
+      "stars_7d": 387,
+      "stars_30d": 1227,
+      "stars_90d": 1227,
+      "star_growth_rate_7d": 55.285714285714285,
+      "star_growth_rate_30d": 51.125,
       "freshness_score": 1.0
     }
   ]

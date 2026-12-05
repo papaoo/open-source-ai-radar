@@ -2,13 +2,6 @@
   "full_name": "jamiepine/voicebox",
   "snapshots": [
     {
-      "timestamp": "2026-11-10T17:34:41.890380+00:00",
-      "stars": 60376,
-      "forks": 7584,
-      "open_issues": 404,
-      "contributors": 91
-    },
-    {
       "timestamp": "2026-11-10T21:36:34.158139+00:00",
       "stars": 60387,
       "forks": 7587,
@@ -629,6 +622,13 @@
       "stars": 61803,
       "forks": 7830,
       "open_issues": 414,
+      "contributors": 106
+    },
+    {
+      "timestamp": "2026-12-05T03:15:26.368645+00:00",
+      "stars": 61814,
+      "forks": 7832,
+      "open_issues": 411,
       "contributors": 106
     }
   ],
@@ -1293,6 +1293,13 @@
     },
     {
       "timestamp": "2026-12-04T23:06:44.379554+00:00",
+      "radar_score": 79.81,
+      "impact": 97.55,
+      "velocity": 71.0,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-05T03:25:12.979888+00:00",
       "radar_score": 79.81,
       "impact": 97.55,
       "velocity": 71.0,
@@ -2153,6 +2160,15 @@
       "stars_90d": 1451,
       "star_growth_rate_7d": 64.85714285714286,
       "star_growth_rate_30d": 60.458333333333336,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-05T03:15:26.368645+00:00",
+      "stars_7d": 442,
+      "stars_30d": 1438,
+      "stars_90d": 1438,
+      "star_growth_rate_7d": 63.142857142857146,
+      "star_growth_rate_30d": 59.916666666666664,
       "freshness_score": 1.0
     }
   ]
