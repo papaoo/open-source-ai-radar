@@ -28,7 +28,7 @@
   "impact": 90.72,
   "velocity": 53.92,
   "health": 63.75,
-  "global_percentile": 28.0,
+  "global_percentile": 30.0,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
@@ -43,5 +43,5 @@
   "forks_30d": 17,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 89
+  "snapshot_count": 90
 }

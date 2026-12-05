@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:14:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:51:52 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -13,7 +13,7 @@
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
       <description>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-05T12:32:11Z</pubDate>
+      <pubDate>2026-12-05T15:46:34Z</pubDate>
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
     </item>
     <item>
@@ -49,20 +49,20 @@
       <guid>https://github.com/claude-code-best/claude-code</guid>
     </item>
     <item>
-      <title>rocketride-org/rocketride-server</title>
-      <link>https://github.com/rocketride-org/rocketride-server</link>
-      <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
-      <category>AI Agents</category>
-      <pubDate>2026-12-05T04:02:32Z</pubDate>
-      <guid>https://github.com/rocketride-org/rocketride-server</guid>
-    </item>
-    <item>
       <title>erkamyaman/rust-anything</title>
       <link>https://github.com/erkamyaman/rust-anything</link>
       <description>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-05T13:12:16Z</pubDate>
+      <pubDate>2026-12-05T16:05:45Z</pubDate>
       <guid>https://github.com/erkamyaman/rust-anything</guid>
+    </item>
+    <item>
+      <title>rocketride-org/rocketride-server</title>
+      <link>https://github.com/rocketride-org/rocketride-server</link>
+      <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
+      <category>AI Agents</category>
+      <pubDate>2026-12-05T18:43:13Z</pubDate>
+      <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
       <title>nanocoai/nanoclaw</title>
@@ -77,7 +77,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-05T13:09:37Z</pubDate>
+      <pubDate>2026-12-05T18:46:33Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -89,11 +89,27 @@
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
+      <title>wangzan101/Mika</title>
+      <link>https://github.com/wangzan101/Mika</link>
+      <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
+      <category>Local AI</category>
+      <pubDate>2026-12-05T12:24:43Z</pubDate>
+      <guid>https://github.com/wangzan101/Mika</guid>
+    </item>
+    <item>
+      <title>ersinkoc/phonebox</title>
+      <link>https://github.com/ersinkoc/phonebox</link>
+      <description>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-05T18:44:05Z</pubDate>
+      <guid>https://github.com/ersinkoc/phonebox</guid>
+    </item>
+    <item>
       <title>yetone/magpie</title>
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-05T13:04:48Z</pubDate>
+      <pubDate>2026-12-05T18:37:04Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
     </item>
     <item>
@@ -113,11 +129,19 @@
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
+      <title>Fei-Craft/DS-Bot</title>
+      <link>https://github.com/Fei-Craft/DS-Bot</link>
+      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-05T18:38:41Z</pubDate>
+      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
+    </item>
+    <item>
       <title>morluto/rea</title>
       <link>https://github.com/morluto/rea</link>
-      <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM</description>
+      <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-05T13:00:26Z</pubDate>
+      <pubDate>2026-12-05T18:40:04Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -125,7 +149,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-05T13:04:14Z</pubDate>
+      <pubDate>2026-12-05T18:42:18Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
     <item>
@@ -141,32 +165,8 @@
       <link>https://github.com/google/elephant-goldfish-model</link>
       <description>Open-source plugin for designing and reviewing software with agents</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-05T06:15:56Z</pubDate>
+      <pubDate>2026-12-05T17:54:16Z</pubDate>
       <guid>https://github.com/google/elephant-goldfish-model</guid>
-    </item>
-    <item>
-      <title>decolua/9router</title>
-      <link>https://github.com/decolua/9router</link>
-      <description>Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-05T12:13:26Z</pubDate>
-      <guid>https://github.com/decolua/9router</guid>
-    </item>
-    <item>
-      <title>ersinkoc/phonebox</title>
-      <link>https://github.com/ersinkoc/phonebox</link>
-      <description>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-05T12:44:53Z</pubDate>
-      <guid>https://github.com/ersinkoc/phonebox</guid>
-    </item>
-    <item>
-      <title>pingdotgg/t3code</title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-05T13:03:26Z</pubDate>
-      <guid>https://github.com/pingdotgg/t3code</guid>
     </item>
   </channel>
 </rss>

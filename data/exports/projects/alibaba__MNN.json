@@ -29,7 +29,7 @@
   "impact": 92.66,
   "velocity": 53.51,
   "health": 63.01,
-  "global_percentile": 30.14,
+  "global_percentile": 32.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.",
@@ -44,5 +44,5 @@
   "forks_30d": 55,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 82
+  "snapshot_count": 83
 }
