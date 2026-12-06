@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Infrastructure",
+  "sub_category": "gpu management",
+  "summary": "The CPU-First Vector Search Engine - Fast, accurate semantic retrieval in a compact memory footprint on standard hardware. Zero GPU required. Built for production.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "On-device perception for browser agents. Redacts faces and personal information before screenshots or page text reach a server-side model. SIH 2026 problem 26171.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

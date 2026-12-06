@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Generative AI",
+  "sub_category": "image",
+  "summary": "An APP that integrates mainstream large language models and image generation models, built with Flutter, with fully open-source code.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }
