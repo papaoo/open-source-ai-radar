@@ -1,35 +1,46 @@
 {
-  "generated_at": "2026-12-06T13:11:03.306700+00:00",
+  "generated_at": "2026-12-06T18:47:23.422193+00:00",
   "categories": [
     {
-      "category": "AI Coding Tools",
-      "tracked": 1194,
+      "category": "Evaluation & Benchmarks",
+      "tracked": 38,
       "new": 0,
-      "avg_stars": 7481.0,
-      "velocity": 63.6,
-      "health": 57.1,
+      "avg_stars": 2651.0,
+      "velocity": 65.2,
+      "health": 62.1,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "jwasham/coding-interview-university"
+      "top_project": "langfuse/langfuse"
     },
     {
       "category": "AI Infrastructure",
       "tracked": 66,
       "new": 0,
       "avg_stars": 3352.0,
-      "velocity": 63.0,
+      "velocity": 64.8,
       "health": 60.8,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "mudler/LocalAI"
     },
     {
+      "category": "AI Coding Tools",
+      "tracked": 1194,
+      "new": 0,
+      "avg_stars": 7485.0,
+      "velocity": 64.1,
+      "health": 57.7,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "jwasham/coding-interview-university"
+    },
+    {
       "category": "AI Agents",
       "tracked": 684,
       "new": 0,
-      "avg_stars": 7925.0,
-      "velocity": 62.8,
-      "health": 58.6,
+      "avg_stars": 7928.0,
+      "velocity": 63.2,
+      "health": 58.9,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "obra/superpowers"
@@ -38,9 +49,9 @@
       "category": "MCP",
       "tracked": 679,
       "new": 0,
-      "avg_stars": 3493.0,
-      "velocity": 61.8,
-      "health": 58.9,
+      "avg_stars": 3495.0,
+      "velocity": 61.3,
+      "health": 59.4,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "punkpeye/awesome-mcp-servers"
@@ -50,55 +61,33 @@
       "tracked": 579,
       "new": 0,
       "avg_stars": 4006.0,
-      "velocity": 60.8,
-      "health": 59.9,
+      "velocity": 60.9,
+      "health": 59.5,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "ollama/ollama"
     },
     {
-      "category": "Evaluation & Benchmarks",
-      "tracked": 38,
+      "category": "LLM Frameworks",
+      "tracked": 818,
       "new": 0,
-      "avg_stars": 2650.0,
-      "velocity": 60.2,
-      "health": 54.4,
+      "avg_stars": 5559.0,
+      "velocity": 59.8,
+      "health": 55.4,
       "momentum": 0.0,
       "trend": "declining",
-      "top_project": "langfuse/langfuse"
+      "top_project": "deepseek-ai/deepseek-harness"
     },
     {
       "category": "RAG",
       "tracked": 473,
       "new": 0,
       "avg_stars": 3362.0,
-      "velocity": 60.0,
-      "health": 56.3,
+      "velocity": 59.7,
+      "health": 55.8,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "langgenius/dify"
-    },
-    {
-      "category": "Multimodal AI",
-      "tracked": 54,
-      "new": 0,
-      "avg_stars": 7697.0,
-      "velocity": 59.6,
-      "health": 58.8,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "huggingface/transformers"
-    },
-    {
-      "category": "LLM Frameworks",
-      "tracked": 818,
-      "new": 0,
-      "avg_stars": 5557.0,
-      "velocity": 58.0,
-      "health": 52.9,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "deepseek-ai/deepseek-harness"
     },
     {
       "category": "AI Safety & Alignment",
@@ -115,12 +104,23 @@
       "category": "Generative AI",
       "tracked": 58,
       "new": 0,
-      "avg_stars": 4629.0,
-      "velocity": 57.7,
-      "health": 56.4,
+      "avg_stars": 4630.0,
+      "velocity": 56.9,
+      "health": 56.3,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "Comfy-Org/ComfyUI"
+    },
+    {
+      "category": "Multimodal AI",
+      "tracked": 54,
+      "new": 0,
+      "avg_stars": 7697.0,
+      "velocity": 52.7,
+      "health": 54.6,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "huggingface/transformers"
     }
   ]
 }

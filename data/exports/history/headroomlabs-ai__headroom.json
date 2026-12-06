@@ -2,20 +2,6 @@
   "full_name": "headroomlabs-ai/headroom",
   "snapshots": [
     {
-      "timestamp": "2026-11-13T02:18:49.240065+00:00",
-      "stars": 79500,
-      "forks": 6222,
-      "open_issues": 130,
-      "contributors": 390
-    },
-    {
-      "timestamp": "2026-11-13T11:59:21.038785+00:00",
-      "stars": 79536,
-      "forks": 6226,
-      "open_issues": 130,
-      "contributors": 390
-    },
-    {
       "timestamp": "2026-11-13T17:35:25.557083+00:00",
       "stars": 79562,
       "forks": 6227,
@@ -628,6 +614,20 @@
       "timestamp": "2026-12-06T02:54:04.715683+00:00",
       "stars": 81570,
       "forks": 6439,
+      "open_issues": 150,
+      "contributors": 413
+    },
+    {
+      "timestamp": "2026-12-06T13:00:27.287095+00:00",
+      "stars": 81601,
+      "forks": 6444,
+      "open_issues": 150,
+      "contributors": 413
+    },
+    {
+      "timestamp": "2026-12-06T18:37:03.463951+00:00",
+      "stars": 81624,
+      "forks": 6445,
       "open_issues": 150,
       "contributors": 413
     }
@@ -1358,6 +1358,20 @@
       "timestamp": "2026-12-06T03:04:55.508387+00:00",
       "radar_score": 79.06,
       "impact": 97.61,
+      "velocity": 68.8,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-06T13:10:48.785232+00:00",
+      "radar_score": 79.07,
+      "impact": 97.62,
+      "velocity": 68.8,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-06T18:47:09.808485+00:00",
+      "radar_score": 79.07,
+      "impact": 97.62,
       "velocity": 68.8,
       "health": 63.75
     }
@@ -2297,6 +2311,24 @@
       "stars_90d": 2094,
       "star_growth_rate_7d": 79.42857142857143,
       "star_growth_rate_30d": 91.04347826086956,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-06T13:00:27.287095+00:00",
+      "stars_7d": 542,
+      "stars_30d": 2101,
+      "stars_90d": 2101,
+      "star_growth_rate_7d": 77.42857142857143,
+      "star_growth_rate_30d": 91.34782608695652,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-06T18:37:03.463951+00:00",
+      "stars_7d": 555,
+      "stars_30d": 2088,
+      "stars_90d": 2088,
+      "star_growth_rate_7d": 79.28571428571429,
+      "star_growth_rate_30d": 90.78260869565217,
       "freshness_score": 1.0
     }
   ]

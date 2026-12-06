@@ -29,7 +29,7 @@
   "impact": 96.08,
   "velocity": 55.55,
   "health": 38.92,
-  "global_percentile": 15.43,
+  "global_percentile": 14.86,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, ",
@@ -44,5 +44,5 @@
   "forks_30d": 5,
   "days_since_last_push": 331,
   "freshness_score": 0.0365161737537404,
-  "snapshot_count": 75
+  "snapshot_count": 76
 }
