@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "MCP",
+  "sub_category": "server",
+  "summary": "AI development environments as code. Declare instructions, agents, skills, and MCP servers once and provision them across your AI clients.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

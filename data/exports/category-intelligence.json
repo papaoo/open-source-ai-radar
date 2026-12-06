@@ -1,104 +1,115 @@
 {
-  "generated_at": "2026-12-06T21:43:32.924650+00:00",
+  "generated_at": "2026-12-06T22:42:30.921989+00:00",
   "categories": [
-    {
-      "category": "Evaluation & Benchmarks",
-      "tracked": 38,
-      "new": 0,
-      "avg_stars": 2652.0,
-      "velocity": 65.2,
-      "health": 62.1,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "langfuse/langfuse"
-    },
     {
       "category": "AI Infrastructure",
       "tracked": 66,
       "new": 0,
       "avg_stars": 3356.0,
-      "velocity": 64.8,
-      "health": 60.8,
+      "velocity": 64.7,
+      "health": 61.3,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "mudler/LocalAI"
-    },
-    {
-      "category": "AI Coding Tools",
-      "tracked": 1194,
-      "new": 0,
-      "avg_stars": 7488.0,
-      "velocity": 64.1,
-      "health": 57.7,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "jwasham/coding-interview-university"
-    },
-    {
-      "category": "AI Agents",
-      "tracked": 684,
-      "new": 0,
-      "avg_stars": 7930.0,
-      "velocity": 63.2,
-      "health": 58.9,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "obra/superpowers"
-    },
-    {
-      "category": "MCP",
-      "tracked": 679,
-      "new": 0,
-      "avg_stars": 3498.0,
-      "velocity": 61.3,
-      "health": 59.4,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "punkpeye/awesome-mcp-servers"
-    },
-    {
-      "category": "Local AI",
-      "tracked": 579,
-      "new": 0,
-      "avg_stars": 4008.0,
-      "velocity": 60.9,
-      "health": 59.5,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "ollama/ollama"
-    },
-    {
-      "category": "LLM Frameworks",
-      "tracked": 818,
-      "new": 0,
-      "avg_stars": 5560.0,
-      "velocity": 59.8,
-      "health": 55.4,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "deepseek-ai/deepseek-harness"
-    },
-    {
-      "category": "RAG",
-      "tracked": 473,
-      "new": 0,
-      "avg_stars": 3362.0,
-      "velocity": 59.7,
-      "health": 55.8,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "langgenius/dify"
     },
     {
       "category": "AI Safety & Alignment",
       "tracked": 22,
       "new": 0,
       "avg_stars": 3995.0,
-      "velocity": 57.9,
-      "health": 61.1,
+      "velocity": 64.7,
+      "health": 63.8,
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "promptfoo/promptfoo"
+    },
+    {
+      "category": "Evaluation & Benchmarks",
+      "tracked": 40,
+      "new": 0,
+      "avg_stars": 2523.0,
+      "velocity": 64.5,
+      "health": 61.9,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "langfuse/langfuse"
+    },
+    {
+      "category": "AI Coding Tools",
+      "tracked": 1197,
+      "new": 0,
+      "avg_stars": 7475.0,
+      "velocity": 63.5,
+      "health": 57.1,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "jwasham/coding-interview-university"
+    },
+    {
+      "category": "AI Agents",
+      "tracked": 686,
+      "new": 0,
+      "avg_stars": 7908.0,
+      "velocity": 62.8,
+      "health": 58.7,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "obra/superpowers"
+    },
+    {
+      "category": "MCP",
+      "tracked": 681,
+      "new": 0,
+      "avg_stars": 3488.0,
+      "velocity": 62.2,
+      "health": 59.4,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "punkpeye/awesome-mcp-servers"
+    },
+    {
+      "category": "Multimodal AI",
+      "tracked": 54,
+      "new": 0,
+      "avg_stars": 7699.0,
+      "velocity": 62.1,
+      "health": 61.2,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "huggingface/transformers"
+    },
+    {
+      "category": "Local AI",
+      "tracked": 581,
+      "new": 0,
+      "avg_stars": 3994.0,
+      "velocity": 60.1,
+      "health": 59.3,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "ollama/ollama"
+    },
+    {
+      "category": "RAG",
+      "tracked": 474,
+      "new": 0,
+      "avg_stars": 3357.0,
+      "velocity": 59.2,
+      "health": 55.1,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "langgenius/dify"
+    },
+    {
+      "category": "LLM Frameworks",
+      "tracked": 819,
+      "new": 0,
+      "avg_stars": 5554.0,
+      "velocity": 58.6,
+      "health": 53.0,
+      "momentum": 0.0,
+      "trend": "declining",
+      "top_project": "deepseek-ai/deepseek-harness"
     },
     {
       "category": "Generative AI",
@@ -110,17 +121,6 @@
       "momentum": 0.0,
       "trend": "declining",
       "top_project": "Comfy-Org/ComfyUI"
-    },
-    {
-      "category": "Multimodal AI",
-      "tracked": 54,
-      "new": 0,
-      "avg_stars": 7699.0,
-      "velocity": 52.7,
-      "health": 54.6,
-      "momentum": 0.0,
-      "trend": "declining",
-      "top_project": "huggingface/transformers"
     }
   ]
 }

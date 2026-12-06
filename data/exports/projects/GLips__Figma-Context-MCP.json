@@ -4,7 +4,13 @@
   "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai",
+    "cursor",
+    "figma",
+    "mcp",
+    "typescript"
+  ],
   "stars": 16393,
   "forks": 1304,
   "open_issues": 10,
@@ -13,10 +19,10 @@
   "pushed_at": "2026-11-15T22:22:42Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/GLips.png",
-  "radar_score": 66.91,
-  "impact": 89.0,
+  "radar_score": 66.85,
+  "impact": 89.02,
   "velocity": 52.41,
-  "health": 51.87,
+  "health": 51.59,
   "global_percentile": 12.71,
   "category": "MCP",
   "sub_category": "server",
@@ -30,7 +36,7 @@
   "star_growth_acceleration": 1.0503018108651911,
   "forks_7d": 4,
   "forks_30d": 24,
-  "days_since_last_push": 20,
-  "freshness_score": 0.8187307530779818,
-  "snapshot_count": 77
+  "days_since_last_push": 21,
+  "freshness_score": 0.8105842459701871,
+  "snapshot_count": 78
 }

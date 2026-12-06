@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:43:15.248449+00:00",
+  "generated_at": "2026-12-06T22:42:13.621043+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -7,17 +7,17 @@
   "anomalies_count": 0,
   "top_rising": [
     {
-      "id": 74303,
+      "id": 75003,
       "repo_full_name": "ZhuLinsen/daily_stock_analysis",
-      "timestamp": "2026-12-06T18:47:09.808485+00:00",
+      "timestamp": "2026-12-06T22:42:12.297154+00:00",
       "impact": 98.44,
-      "velocity": 83.9,
+      "velocity": 83.91,
       "health": 55.75,
       "radar_score": 82.68,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 76396,
-      "forks": 59620,
+      "stars": 76402,
+      "forks": 59621,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "LLM Frameworks",
@@ -25,13 +25,13 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 74676,
+      "id": 75446,
       "repo_full_name": "NanmiCoder/cc-haha",
-      "timestamp": "2026-12-06T18:47:09.808485+00:00",
-      "impact": 91.12,
-      "velocity": 82.74,
+      "timestamp": "2026-12-06T22:42:12.297154+00:00",
+      "impact": 91.14,
+      "velocity": 82.65,
       "health": 58.15,
-      "radar_score": 79.95,
+      "radar_score": 79.92,
       "global_percentile": 97.29,
       "category_percentile": 0.0,
       "stars": 15747,
@@ -43,17 +43,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 74467,
+      "id": 75182,
       "repo_full_name": "BaaRai/ARTEX",
-      "timestamp": "2026-12-06T18:47:09.808485+00:00",
-      "impact": 96.24,
-      "velocity": 81.49,
+      "timestamp": "2026-12-06T22:42:12.297154+00:00",
+      "impact": 96.27,
+      "velocity": 81.44,
       "health": 61.15,
       "radar_score": 82.3,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 33390,
-      "forks": 12021,
+      "stars": 33415,
+      "forks": 12032,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
@@ -61,11 +61,11 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 74568,
+      "id": 75312,
       "repo_full_name": "claude-code-best/claude-code",
-      "timestamp": "2026-12-06T18:47:09.808485+00:00",
-      "impact": 94.69,
-      "velocity": 81.13,
+      "timestamp": "2026-12-06T22:42:12.297154+00:00",
+      "impact": 94.7,
+      "velocity": 81.14,
       "health": 53.34,
       "radar_score": 79.61,
       "global_percentile": 95.43,
@@ -79,13 +79,13 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 74794,
+      "id": 75586,
       "repo_full_name": "aden-hive/hive",
-      "timestamp": "2026-12-06T18:47:09.808485+00:00",
-      "impact": 91.97,
+      "timestamp": "2026-12-06T22:42:12.297154+00:00",
+      "impact": 91.98,
       "velocity": 81.06,
       "health": 56.81,
-      "radar_score": 79.36,
+      "radar_score": 79.37,
       "global_percentile": 94.71,
       "category_percentile": 0.0,
       "stars": 11208,
@@ -101,31 +101,31 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1847
+      "count": 1849
     },
     {
       "category": "AI Coding Tools",
-      "count": 1194
+      "count": 1197
     },
     {
       "category": "LLM Frameworks",
-      "count": 818
+      "count": 819
     },
     {
       "category": "AI Agents",
-      "count": 684
+      "count": 686
     },
     {
       "category": "MCP",
-      "count": 679
+      "count": 681
     },
     {
       "category": "Local AI",
-      "count": 579
+      "count": 581
     },
     {
       "category": "RAG",
-      "count": 473
+      "count": 474
     },
     {
       "category": "AI Infrastructure",
@@ -141,7 +141,7 @@
     },
     {
       "category": "Evaluation & Benchmarks",
-      "count": 38
+      "count": 40
     },
     {
       "category": "AI Safety & Alignment",

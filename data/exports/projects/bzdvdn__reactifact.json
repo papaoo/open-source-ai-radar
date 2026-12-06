@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Evaluation & Benchmarks",
+  "sub_category": "benchmark",
+  "summary": "Typed, reactive agents for Python: artifacts are the state, steps react to them, and runs are auditable, reproducible and replayable. Contracts, traces and evals built in. No StateGraph to wire.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

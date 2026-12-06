@@ -2,13 +2,6 @@
   "full_name": "Alishahryar1/free-claude-code",
   "snapshots": [
     {
-      "timestamp": "2026-11-13T17:35:48.882373+00:00",
-      "stars": 69814,
-      "forks": 10823,
-      "open_issues": 310,
-      "contributors": 55
-    },
-    {
       "timestamp": "2026-11-13T21:45:46.057863+00:00",
       "stars": 69862,
       "forks": 10824,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-06T18:37:12.838424+00:00",
       "stars": 77739,
       "forks": 12142,
+      "open_issues": 354,
+      "contributors": 55
+    },
+    {
+      "timestamp": "2026-12-06T22:32:53.425852+00:00",
+      "stars": 77783,
+      "forks": 12145,
       "open_issues": 354,
       "contributors": 55
     }
@@ -1379,6 +1379,13 @@
       "timestamp": "2026-12-06T18:47:09.808485+00:00",
       "radar_score": 79.76,
       "impact": 98.6,
+      "velocity": 71.81,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-06T22:42:12.297154+00:00",
+      "radar_score": 79.76,
+      "impact": 98.61,
       "velocity": 71.81,
       "health": 60.75
     }
@@ -2345,6 +2352,15 @@
       "stars_90d": 8045,
       "star_growth_rate_7d": 549.7142857142857,
       "star_growth_rate_30d": 349.7826086956522,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-06T22:32:53.425852+00:00",
+      "stars_7d": 3854,
+      "stars_30d": 7969,
+      "stars_90d": 7969,
+      "star_growth_rate_7d": 550.5714285714286,
+      "star_growth_rate_30d": 346.4782608695652,
       "freshness_score": 1.0
     }
   ]
