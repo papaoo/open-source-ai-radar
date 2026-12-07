@@ -2,13 +2,6 @@
   "full_name": "pingdotgg/t3code",
   "snapshots": [
     {
-      "timestamp": "2026-11-14T11:18:44.845073+00:00",
-      "stars": 60022,
-      "forks": 10848,
-      "open_issues": 1270,
-      "contributors": 1097
-    },
-    {
       "timestamp": "2026-11-14T16:27:37.856963+00:00",
       "stars": 60296,
       "forks": 10861,
@@ -629,6 +622,13 @@
       "stars": 91959,
       "forks": 15783,
       "open_issues": 1630,
+      "contributors": 1574
+    },
+    {
+      "timestamp": "2026-12-07T23:40:55.824199+00:00",
+      "stars": 92374,
+      "forks": 15832,
+      "open_issues": 1644,
       "contributors": 1574
     }
   ],
@@ -1303,6 +1303,13 @@
       "radar_score": 80.48,
       "impact": 97.72,
       "velocity": 72.73,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-07T23:51:04.788945+00:00",
+      "radar_score": 80.48,
+      "impact": 97.72,
+      "velocity": 72.72,
       "health": 63.75
     }
   ],
@@ -2169,6 +2176,15 @@
       "stars_90d": 32330,
       "star_growth_rate_7d": 1175.857142857143,
       "star_growth_rate_30d": 1405.6521739130435,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-07T23:40:55.824199+00:00",
+      "stars_7d": 8332,
+      "stars_30d": 32352,
+      "stars_90d": 32352,
+      "star_growth_rate_7d": 1190.2857142857142,
+      "star_growth_rate_30d": 1406.608695652174,
       "freshness_score": 1.0
     }
   ]
