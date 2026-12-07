@@ -2,13 +2,6 @@
   "full_name": "Significant-Gravitas/AutoGPT",
   "snapshots": [
     {
-      "timestamp": "2026-11-14T01:54:34.038223+00:00",
-      "stars": 188019,
-      "forks": 45865,
-      "open_issues": 318,
-      "contributors": 858
-    },
-    {
       "timestamp": "2026-11-14T11:16:43.455711+00:00",
       "stars": 188023,
       "forks": 45863,
@@ -629,6 +622,13 @@
       "stars": 188320,
       "forks": 45821,
       "open_issues": 322,
+      "contributors": 869
+    },
+    {
+      "timestamp": "2026-12-07T14:50:57.431002+00:00",
+      "stars": 188330,
+      "forks": 45818,
+      "open_issues": 325,
       "contributors": 869
     }
   ],
@@ -1384,6 +1384,13 @@
     },
     {
       "timestamp": "2026-12-07T03:09:01.213301+00:00",
+      "radar_score": 79.9,
+      "impact": 99.79,
+      "velocity": 70.85,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-07T15:03:31.309287+00:00",
       "radar_score": 79.9,
       "impact": 99.79,
       "velocity": 70.85,
@@ -2361,6 +2368,15 @@
       "stars_90d": 300,
       "star_growth_rate_7d": 14.857142857142858,
       "star_growth_rate_30d": 13.043478260869565,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-07T14:50:57.431002+00:00",
+      "stars_7d": 104,
+      "stars_30d": 311,
+      "stars_90d": 311,
+      "star_growth_rate_7d": 14.857142857142858,
+      "star_growth_rate_30d": 13.521739130434783,
       "freshness_score": 1.0
     }
   ]
