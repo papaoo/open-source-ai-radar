@@ -2,13 +2,6 @@
   "full_name": "supabase/supabase",
   "snapshots": [
     {
-      "timestamp": "2026-11-15T11:49:58.118435+00:00",
-      "stars": 115053,
-      "forks": 15143,
-      "open_issues": 299,
-      "contributors": 1982
-    },
-    {
       "timestamp": "2026-11-15T16:52:10.646360+00:00",
       "stars": 115053,
       "forks": 15139,
@@ -629,6 +622,13 @@
       "stars": 116003,
       "forks": 15142,
       "open_issues": 366,
+      "contributors": 2024
+    },
+    {
+      "timestamp": "2026-12-08T21:49:50.141094+00:00",
+      "stars": 116010,
+      "forks": 15145,
+      "open_issues": 364,
       "contributors": 2024
     }
   ],
@@ -1426,6 +1426,13 @@
     },
     {
       "timestamp": "2026-12-08T15:27:21.498365+00:00",
+      "radar_score": 79.27,
+      "impact": 99.21,
+      "velocity": 67.56,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-08T22:01:58.552267+00:00",
       "radar_score": 79.27,
       "impact": 99.21,
       "velocity": 67.56,
@@ -2457,6 +2464,15 @@
       "stars_90d": 973,
       "star_growth_rate_7d": 46.714285714285715,
       "star_growth_rate_30d": 42.30434782608695,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-08T21:49:50.141094+00:00",
+      "stars_7d": 334,
+      "stars_30d": 957,
+      "stars_90d": 957,
+      "star_growth_rate_7d": 47.714285714285715,
+      "star_growth_rate_30d": 41.608695652173914,
       "freshness_score": 1.0
     }
   ]
