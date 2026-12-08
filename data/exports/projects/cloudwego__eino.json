@@ -4,7 +4,15 @@
   "description": "The ultimate LLM/AI application development framework in Go.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai",
+    "langchaingo",
+    "ai-application",
+    "llm-application",
+    "langchain-for-go",
+    "ai-framework",
+    "langchain"
+  ],
   "stars": 13790,
   "forks": 1194,
   "open_issues": 174,
@@ -13,11 +21,11 @@
   "pushed_at": "2026-12-07T12:29:55Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/cloudwego.png",
-  "radar_score": 73.46,
-  "impact": 88.69,
-  "velocity": 62.98,
+  "radar_score": 73.47,
+  "impact": 88.72,
+  "velocity": 62.99,
   "health": 63.75,
-  "global_percentile": 44.0,
+  "global_percentile": 43.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "The ultimate LLM/AI application development framework in Go.",
@@ -32,5 +40,5 @@
   "forks_30d": 27,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 72
+  "snapshot_count": 73
 }

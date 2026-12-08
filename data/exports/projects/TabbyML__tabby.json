@@ -4,7 +4,17 @@
   "description": "Self-hosted AI coding assistant",
   "language": "Rust",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "ai",
+    "codegen",
+    "coding-assistant",
+    "coding-language",
+    "developer-experience",
+    "developer-tools",
+    "gen-ai",
+    "llms",
+    "ide"
+  ],
   "stars": 33940,
   "forks": 1805,
   "open_issues": 262,
@@ -13,11 +23,11 @@
   "pushed_at": "2026-06-30T20:38:02Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/TabbyML.png",
-  "radar_score": 65.14,
-  "impact": 93.97,
-  "velocity": 51.57,
+  "radar_score": 65.15,
+  "impact": 93.98,
+  "velocity": 51.58,
   "health": 38.02,
-  "global_percentile": 6.29,
+  "global_percentile": 8.0,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "Self-hosted AI coding assistant",
@@ -32,5 +42,5 @@
   "forks_30d": 10,
   "days_since_last_push": 160,
   "freshness_score": 0.20189651799465538,
-  "snapshot_count": 57
+  "snapshot_count": 58
 }

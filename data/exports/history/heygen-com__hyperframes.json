@@ -2,13 +2,6 @@
   "full_name": "heygen-com/hyperframes",
   "snapshots": [
     {
-      "timestamp": "2026-11-14T16:26:40.987737+00:00",
-      "stars": 84218,
-      "forks": 7790,
-      "open_issues": 109,
-      "contributors": 174
-    },
-    {
       "timestamp": "2026-11-14T20:16:17.397921+00:00",
       "stars": 84286,
       "forks": 7794,
@@ -629,6 +622,13 @@
       "stars": 97092,
       "forks": 9254,
       "open_issues": 116,
+      "contributors": 203
+    },
+    {
+      "timestamp": "2026-12-08T04:44:40.528058+00:00",
+      "stars": 97186,
+      "forks": 9262,
+      "open_issues": 109,
       "contributors": 203
     }
   ],
@@ -1408,6 +1408,13 @@
       "radar_score": 79.35,
       "impact": 98.14,
       "velocity": 69.03,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-08T04:55:29.552452+00:00",
+      "radar_score": 79.33,
+      "impact": 98.14,
+      "velocity": 68.96,
       "health": 63.75
     }
   ],
@@ -2409,6 +2416,15 @@
       "stars_90d": 12965,
       "star_growth_rate_7d": 614.7142857142857,
       "star_growth_rate_30d": 563.695652173913,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-08T04:44:40.528058+00:00",
+      "stars_7d": 4075,
+      "stars_30d": 12968,
+      "stars_90d": 12968,
+      "star_growth_rate_7d": 582.1428571428571,
+      "star_growth_rate_30d": 563.8260869565217,
       "freshness_score": 1.0
     }
   ]

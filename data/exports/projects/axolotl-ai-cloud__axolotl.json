@@ -4,7 +4,10 @@
   "description": "Go ahead and axolotl questions",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "fine-tuning",
+    "llm"
+  ],
   "stars": 12781,
   "forks": 1491,
   "open_issues": 108,
@@ -13,11 +16,11 @@
   "pushed_at": "2026-12-07T22:01:34Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/axolotl-ai-cloud.png",
-  "radar_score": 71.5,
-  "impact": 88.04,
+  "radar_score": 71.51,
+  "impact": 88.06,
   "velocity": 58.13,
   "health": 63.75,
-  "global_percentile": 27.71,
+  "global_percentile": 30.0,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Go ahead and axolotl questions",
@@ -28,9 +31,9 @@
   "star_growth_rate_7d": 3.4285714285714284,
   "star_growth_rate_30d": 3.8214285714285716,
   "star_growth_acceleration": 0.8971962616822429,
-  "forks_7d": 1,
-  "forks_30d": 18,
+  "forks_7d": 2,
+  "forks_30d": 19,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 70
+  "snapshot_count": 71
 }

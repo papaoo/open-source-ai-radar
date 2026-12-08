@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:26:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:55:48 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -41,19 +41,11 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
-      <title>aden-hive/hive</title>
-      <link>https://github.com/aden-hive/hive</link>
-      <description>Multi-Agent Harness for Production AI</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-04T01:20:09Z</pubDate>
-      <guid>https://github.com/aden-hive/hive</guid>
-    </item>
-    <item>
       <title>rocketride-org/rocketride-server</title>
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-08T03:05:09Z</pubDate>
+      <pubDate>2026-12-08T04:31:52Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -69,7 +61,7 @@
       <link>https://github.com/wrong-nebula/sculta</link>
       <description>A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</description>
       <category>MCP</category>
-      <pubDate>2026-12-07T13:45:15Z</pubDate>
+      <pubDate>2026-12-08T04:32:58Z</pubDate>
       <guid>https://github.com/wrong-nebula/sculta</guid>
     </item>
     <item>
@@ -77,7 +69,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-08T03:20:39Z</pubDate>
+      <pubDate>2026-12-08T04:50:38Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -87,14 +79,6 @@
       <category>LLM Frameworks</category>
       <pubDate>2026-11-30T14:20:35Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
-    </item>
-    <item>
-      <title>wangzan101/Mika</title>
-      <link>https://github.com/wangzan101/Mika</link>
-      <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
-      <category>Local AI</category>
-      <pubDate>2026-12-08T02:57:20Z</pubDate>
-      <guid>https://github.com/wangzan101/Mika</guid>
     </item>
     <item>
       <title>erkamyaman/rust-anything</title>
@@ -121,14 +105,6 @@
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-08T02:40:43Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
-    </item>
-    <item>
       <title>Gathin23/cleanyourtv</title>
       <link>https://github.com/Gathin23/cleanyourtv</link>
       <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</description>
@@ -137,19 +113,11 @@
       <guid>https://github.com/Gathin23/cleanyourtv</guid>
     </item>
     <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-11-22T17:14:01Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
-    </item>
-    <item>
       <title>morluto/rea</title>
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-08T03:13:44Z</pubDate>
+      <pubDate>2026-12-08T04:42:03Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -157,7 +125,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-08T03:16:23Z</pubDate>
+      <pubDate>2026-12-08T04:42:19Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
     <item>
@@ -167,6 +135,38 @@
       <category>Uncategorized</category>
       <pubDate>2026-12-07T22:10:54Z</pubDate>
       <guid>https://github.com/Wei-Shaw/sub2api</guid>
+    </item>
+    <item>
+      <title>google/elephant-goldfish-model</title>
+      <link>https://github.com/google/elephant-goldfish-model</link>
+      <description>Open-source plugin for designing and reviewing software with agents</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-08T01:04:39Z</pubDate>
+      <guid>https://github.com/google/elephant-goldfish-model</guid>
+    </item>
+    <item>
+      <title>ersinkoc/phonebox</title>
+      <link>https://github.com/ersinkoc/phonebox</link>
+      <description>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-07T23:54:43Z</pubDate>
+      <guid>https://github.com/ersinkoc/phonebox</guid>
+    </item>
+    <item>
+      <title>pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-08T04:24:11Z</pubDate>
+      <guid>https://github.com/pingdotgg/t3code</guid>
+    </item>
+    <item>
+      <title>sansan0/TrendRadar</title>
+      <link>https://github.com/sansan0/TrendRadar</link>
+      <description>⭐AI-driven public opinion &amp; trend monitor with multi-platform aggregation, RSS, web search, MCP &amp; smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报</description>
+      <category>MCP</category>
+      <pubDate>2026-12-06T11:07:19Z</pubDate>
+      <guid>https://github.com/sansan0/TrendRadar</guid>
     </item>
   </channel>
 </rss>
