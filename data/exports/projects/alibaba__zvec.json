@@ -30,10 +30,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/alibaba.png",
   "radar_score": 73.64,
-  "impact": 88.9,
+  "impact": 88.89,
   "velocity": 63.28,
   "health": 63.75,
-  "global_percentile": 45.57,
+  "global_percentile": 48.71,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "A lightweight, lightning-fast, in-process vector database",
@@ -48,5 +48,5 @@
   "forks_30d": 8,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 80
+  "snapshot_count": 81
 }
