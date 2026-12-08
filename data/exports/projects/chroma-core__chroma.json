@@ -4,7 +4,14 @@
   "description": "Search infrastructure for AI",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "database",
+    "rust",
+    "rust-lang",
+    "ai",
+    "agents",
+    "ai-agents"
+  ],
   "stars": 29850,
   "forks": 2652,
   "open_issues": 391,
@@ -15,9 +22,9 @@
   "owner_avatar": "https://github.com/chroma-core.png",
   "radar_score": 75.04,
   "impact": 93.77,
-  "velocity": 62.48,
+  "velocity": 62.49,
   "health": 62.65,
-  "global_percentile": 60.86,
+  "global_percentile": 58.0,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Search infrastructure for AI",
@@ -32,5 +39,5 @@
   "forks_30d": 51,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 93
+  "snapshot_count": 94
 }

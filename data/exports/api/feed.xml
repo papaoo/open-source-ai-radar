@@ -5,15 +5,23 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:07:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:27:41 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
+    <item>
+      <title>claude-code-best/claude-code</title>
+      <link>https://github.com/claude-code-best/claude-code</link>
+      <description>原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-07T00:03:34Z</pubDate>
+      <guid>https://github.com/claude-code-best/claude-code</guid>
+    </item>
     <item>
       <title>ZhuLinsen/daily_stock_analysis</title>
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
       <description>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-07T15:55:33Z</pubDate>
+      <pubDate>2026-12-08T14:47:45Z</pubDate>
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
     </item>
     <item>
@@ -37,7 +45,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-08T12:40:25Z</pubDate>
+      <pubDate>2026-12-08T15:22:46Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -49,19 +57,11 @@
       <guid>https://github.com/nanocoai/nanoclaw</guid>
     </item>
     <item>
-      <title>aden-hive/hive</title>
-      <link>https://github.com/aden-hive/hive</link>
-      <description>Multi-Agent Harness for Production AI</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-04T01:20:09Z</pubDate>
-      <guid>https://github.com/aden-hive/hive</guid>
-    </item>
-    <item>
       <title>wrong-nebula/sculta</title>
       <link>https://github.com/wrong-nebula/sculta</link>
       <description>A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</description>
       <category>MCP</category>
-      <pubDate>2026-12-08T06:28:12Z</pubDate>
+      <pubDate>2026-12-08T14:26:31Z</pubDate>
       <guid>https://github.com/wrong-nebula/sculta</guid>
     </item>
     <item>
@@ -77,8 +77,32 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-08T12:58:30Z</pubDate>
+      <pubDate>2026-12-08T15:20:38Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
+    </item>
+    <item>
+      <title>yetone/magpie</title>
+      <link>https://github.com/yetone/magpie</link>
+      <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-08T15:17:23Z</pubDate>
+      <guid>https://github.com/yetone/magpie</guid>
+    </item>
+    <item>
+      <title>awesome-dsh-plugin/awesome-dsh-plugin</title>
+      <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
+      <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-08T14:05:03Z</pubDate>
+      <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
+    </item>
+    <item>
+      <title>Gathin23/cleanyourtv</title>
+      <link>https://github.com/Gathin23/cleanyourtv</link>
+      <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-08T14:46:07Z</pubDate>
+      <guid>https://github.com/Gathin23/cleanyourtv</guid>
     </item>
     <item>
       <title>kingcharleslzy-ai/dsh-purge</title>
@@ -89,59 +113,11 @@
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
-      <title>wangzan101/Mika</title>
-      <link>https://github.com/wangzan101/Mika</link>
-      <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
-      <category>Local AI</category>
-      <pubDate>2026-12-08T07:55:06Z</pubDate>
-      <guid>https://github.com/wangzan101/Mika</guid>
-    </item>
-    <item>
-      <title>yetone/magpie</title>
-      <link>https://github.com/yetone/magpie</link>
-      <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-08T12:47:55Z</pubDate>
-      <guid>https://github.com/yetone/magpie</guid>
-    </item>
-    <item>
-      <title>awesome-dsh-plugin/awesome-dsh-plugin</title>
-      <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
-      <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-07T22:51:20Z</pubDate>
-      <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-08T12:31:44Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
-    </item>
-    <item>
-      <title>Gathin23/cleanyourtv</title>
-      <link>https://github.com/Gathin23/cleanyourtv</link>
-      <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-06T18:11:42Z</pubDate>
-      <guid>https://github.com/Gathin23/cleanyourtv</guid>
-    </item>
-    <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-11-22T17:14:01Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
-    </item>
-    <item>
       <title>morluto/rea</title>
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-08T12:56:35Z</pubDate>
+      <pubDate>2026-12-08T15:11:36Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -149,7 +125,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-08T12:56:36Z</pubDate>
+      <pubDate>2026-12-08T15:14:30Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
     <item>
@@ -157,7 +133,7 @@
       <link>https://github.com/Wei-Shaw/sub2api</link>
       <description>Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-08T08:38:29Z</pubDate>
+      <pubDate>2026-12-08T13:19:11Z</pubDate>
       <guid>https://github.com/Wei-Shaw/sub2api</guid>
     </item>
     <item>
@@ -165,8 +141,32 @@
       <link>https://github.com/google/elephant-goldfish-model</link>
       <description>Open-source plugin for designing and reviewing software with agents</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-08T01:04:39Z</pubDate>
+      <pubDate>2026-12-08T15:16:21Z</pubDate>
       <guid>https://github.com/google/elephant-goldfish-model</guid>
+    </item>
+    <item>
+      <title>ersinkoc/phonebox</title>
+      <link>https://github.com/ersinkoc/phonebox</link>
+      <description>Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-08T09:20:07Z</pubDate>
+      <guid>https://github.com/ersinkoc/phonebox</guid>
+    </item>
+    <item>
+      <title>pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-08T15:15:26Z</pubDate>
+      <guid>https://github.com/pingdotgg/t3code</guid>
+    </item>
+    <item>
+      <title>career-ops-hq/career-ops</title>
+      <link>https://github.com/career-ops-hq/career-ops</link>
+      <description>Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-08T14:33:04Z</pubDate>
+      <guid>https://github.com/career-ops-hq/career-ops</guid>
     </item>
   </channel>
 </rss>
