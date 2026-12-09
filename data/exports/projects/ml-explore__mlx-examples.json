@@ -4,7 +4,9 @@
   "description": "Examples in the MLX framework",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "mlx"
+  ],
   "stars": 9097,
   "forks": 1232,
   "open_issues": 147,
@@ -13,11 +15,11 @@
   "pushed_at": "2026-04-06T18:56:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ml-explore.png",
-  "radar_score": 60.15,
-  "impact": 87.29,
+  "radar_score": 60.16,
+  "impact": 87.32,
   "velocity": 43.97,
   "health": 39.37,
-  "global_percentile": 1.43,
+  "global_percentile": 3.71,
   "category": "Local AI",
   "sub_category": "",
   "summary": "Examples in the MLX framework",
@@ -26,11 +28,11 @@
   "stars_30d": 39,
   "stars_90d": 39,
   "star_growth_rate_7d": 2.3333333333333335,
-  "star_growth_rate_30d": 1.3928571428571428,
-  "star_growth_acceleration": 1.6752136752136755,
+  "star_growth_rate_30d": 1.3448275862068966,
+  "star_growth_acceleration": 1.735042735042735,
   "forks_7d": 1,
   "forks_30d": 6,
   "days_since_last_push": 246,
   "freshness_score": 0.08543495096732123,
-  "snapshot_count": 39
+  "snapshot_count": 40
 }

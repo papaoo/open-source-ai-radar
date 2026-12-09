@@ -2,13 +2,6 @@
   "full_name": "nanocoai/nanoclaw",
   "snapshots": [
     {
-      "timestamp": "2026-11-12T22:03:41.676633+00:00",
-      "stars": 31111,
-      "forks": 12647,
-      "open_issues": 296,
-      "contributors": 155
-    },
-    {
       "timestamp": "2026-11-13T02:21:10.651827+00:00",
       "stars": 31110,
       "forks": 12644,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-09T01:36:49.612903+00:00",
       "stars": 31237,
       "forks": 12578,
+      "open_issues": 340,
+      "contributors": 159
+    },
+    {
+      "timestamp": "2026-12-09T06:21:51.144375+00:00",
+      "stars": 31239,
+      "forks": 12577,
       "open_issues": 340,
       "contributors": 159
     }
@@ -1349,6 +1349,13 @@
     },
     {
       "timestamp": "2026-12-09T01:43:13.883211+00:00",
+      "radar_score": 81.12,
+      "impact": 95.29,
+      "velocity": 79.18,
+      "health": 61.15
+    },
+    {
+      "timestamp": "2026-12-09T06:29:39.243614+00:00",
       "radar_score": 81.12,
       "impact": 95.29,
       "velocity": 79.18,
@@ -2280,6 +2287,15 @@
       "stars_30d": 128,
       "stars_90d": 128,
       "star_growth_rate_7d": 6.142857142857143,
+      "star_growth_rate_30d": 4.923076923076923,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-09T06:21:51.144375+00:00",
+      "stars_7d": 45,
+      "stars_30d": 128,
+      "stars_90d": 128,
+      "star_growth_rate_7d": 6.428571428571429,
       "star_growth_rate_30d": 4.923076923076923,
       "freshness_score": 1.0
     }
