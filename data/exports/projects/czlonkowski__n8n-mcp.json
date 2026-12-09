@@ -4,7 +4,12 @@
   "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "mcp",
+    "mcp-server",
+    "n8n",
+    "workflows"
+  ],
   "stars": 23360,
   "forks": 3679,
   "open_issues": 20,
@@ -13,11 +18,11 @@
   "pushed_at": "2026-12-07T09:40:34Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/czlonkowski.png",
-  "radar_score": 74.66,
-  "impact": 93.75,
-  "velocity": 64.76,
+  "radar_score": 74.67,
+  "impact": 93.77,
+  "velocity": 64.77,
   "health": 57.98,
-  "global_percentile": 55.14,
+  "global_percentile": 54.29,
   "category": "MCP",
   "sub_category": "",
   "summary": "A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you ",
@@ -32,5 +37,5 @@
   "forks_30d": -4,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 82
+  "snapshot_count": 83
 }

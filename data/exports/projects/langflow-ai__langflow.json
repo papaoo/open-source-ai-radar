@@ -4,10 +4,17 @@
   "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 157169,
-  "forks": 10508,
-  "open_issues": 220,
+  "topics": [
+    "react-flow",
+    "chatgpt",
+    "large-language-models",
+    "generative-ai",
+    "agents",
+    "multiagent"
+  ],
+  "stars": 157170,
+  "forks": 10509,
+  "open_issues": 221,
   "watchers": 528,
   "created_at": "2023-02-08T22:28:03Z",
   "pushed_at": "2026-12-09T00:24:12Z",
@@ -17,7 +24,7 @@
   "impact": 99.16,
   "velocity": 65.28,
   "health": 63.75,
-  "global_percentile": 87.86,
+  "global_percentile": 87.43,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
@@ -29,8 +36,8 @@
   "star_growth_rate_30d": 22.166666666666668,
   "star_growth_acceleration": 0.78625134264232,
   "forks_7d": 34,
-  "forks_30d": 106,
+  "forks_30d": 103,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 111
+  "snapshot_count": 112
 }

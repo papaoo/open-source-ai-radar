@@ -4,7 +4,15 @@
   "description": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai",
+    "artificial-intelligence",
+    "deep-learning",
+    "large-language-models",
+    "llm",
+    "llm-inference",
+    "llms"
+  ],
   "stars": 13778,
   "forks": 1566,
   "open_issues": 275,
@@ -13,11 +21,11 @@
   "pushed_at": "2026-12-03T10:16:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Lightning-AI.png",
-  "radar_score": 71.03,
-  "impact": 90.03,
+  "radar_score": 71.04,
+  "impact": 90.04,
   "velocity": 55.82,
   "health": 61.94,
-  "global_percentile": 26.29,
+  "global_percentile": 27.0,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
@@ -29,8 +37,8 @@
   "star_growth_rate_30d": 1.103448275862069,
   "star_growth_acceleration": 1.1651785714285716,
   "forks_7d": 7,
-  "forks_30d": 20,
+  "forks_30d": 21,
   "days_since_last_push": 5,
   "freshness_score": 0.951229424500714,
-  "snapshot_count": 55
+  "snapshot_count": 56
 }

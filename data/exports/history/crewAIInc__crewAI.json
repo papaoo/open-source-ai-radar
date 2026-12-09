@@ -2,13 +2,6 @@
   "full_name": "crewAIInc/crewAI",
   "snapshots": [
     {
-      "timestamp": "2026-11-14T20:17:09.345385+00:00",
-      "stars": 60901,
-      "forks": 9185,
-      "open_issues": 501,
-      "contributors": 384
-    },
-    {
       "timestamp": "2026-11-15T01:28:05.551661+00:00",
       "stars": 60914,
       "forks": 9187,
@@ -629,6 +622,13 @@
       "stars": 61636,
       "forks": 9438,
       "open_issues": 440,
+      "contributors": 413
+    },
+    {
+      "timestamp": "2026-12-09T01:33:44.798667+00:00",
+      "stars": 61640,
+      "forks": 9438,
+      "open_issues": 441,
       "contributors": 413
     }
   ],
@@ -1414,6 +1414,13 @@
       "timestamp": "2026-12-08T22:01:58.552267+00:00",
       "radar_score": 79.05,
       "impact": 98.01,
+      "velocity": 68.32,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-09T01:43:13.883211+00:00",
+      "radar_score": 79.06,
+      "impact": 98.02,
       "velocity": 68.32,
       "health": 63.75
     }
@@ -2425,6 +2432,15 @@
       "stars_90d": 747,
       "star_growth_rate_7d": 35.285714285714285,
       "star_growth_rate_30d": 31.125,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-09T01:33:44.798667+00:00",
+      "stars_7d": 245,
+      "stars_30d": 739,
+      "stars_90d": 739,
+      "star_growth_rate_7d": 35.0,
+      "star_growth_rate_30d": 30.791666666666668,
       "freshness_score": 1.0
     }
   ]

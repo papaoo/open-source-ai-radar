@@ -2,13 +2,6 @@
   "full_name": "ollama/ollama",
   "snapshots": [
     {
-      "timestamp": "2026-11-15T16:51:36.501385+00:00",
-      "stars": 187060,
-      "forks": 19102,
-      "open_issues": 2642,
-      "contributors": 618
-    },
-    {
       "timestamp": "2026-11-15T20:39:50.168279+00:00",
       "stars": 187081,
       "forks": 19105,
@@ -629,6 +622,13 @@
       "stars": 189634,
       "forks": 19481,
       "open_issues": 2749,
+      "contributors": 624
+    },
+    {
+      "timestamp": "2026-12-09T01:31:34.504557+00:00",
+      "stars": 189649,
+      "forks": 19484,
+      "open_issues": 2751,
       "contributors": 624
     }
   ],
@@ -1435,6 +1435,13 @@
       "timestamp": "2026-12-08T22:01:58.552267+00:00",
       "radar_score": 79.31,
       "impact": 99.65,
+      "velocity": 67.18,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-09T01:43:13.883211+00:00",
+      "radar_score": 79.31,
+      "impact": 99.66,
       "velocity": 67.18,
       "health": 63.75
     }
@@ -2473,6 +2480,15 @@
       "stars_90d": 2604,
       "star_growth_rate_7d": 141.28571428571428,
       "star_growth_rate_30d": 113.21739130434783,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-09T01:31:34.504557+00:00",
+      "stars_7d": 977,
+      "stars_30d": 2589,
+      "stars_90d": 2589,
+      "star_growth_rate_7d": 139.57142857142858,
+      "star_growth_rate_30d": 112.56521739130434,
       "freshness_score": 1.0
     }
   ]
