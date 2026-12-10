@@ -4,8 +4,15 @@
   "description": "💬 Typebot is a powerful chatbot builder that you can self-host.",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 10707,
+  "topics": [
+    "form-builder",
+    "chatbot",
+    "conversational-bots",
+    "chat-application",
+    "nextjs",
+    "tailwindcss"
+  ],
+  "stars": 10706,
   "forks": 3263,
   "open_issues": 15,
   "watchers": 64,
@@ -17,7 +24,7 @@
   "impact": 89.11,
   "velocity": 55.64,
   "health": 57.41,
-  "global_percentile": 19.71,
+  "global_percentile": 21.29,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "💬 Typebot is a powerful chatbot builder that you can self-host.",
@@ -32,5 +39,5 @@
   "forks_30d": 17,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 61
+  "snapshot_count": 62
 }

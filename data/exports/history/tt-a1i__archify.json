@@ -2,13 +2,6 @@
   "full_name": "tt-a1i/archify",
   "snapshots": [
     {
-      "timestamp": "2026-11-16T23:55:42.314862+00:00",
-      "stars": 97159,
-      "forks": 6635,
-      "open_issues": 162,
-      "contributors": 90
-    },
-    {
       "timestamp": "2026-11-17T04:16:41.574012+00:00",
       "stars": 97212,
       "forks": 6637,
@@ -629,6 +622,13 @@
       "stars": 107037,
       "forks": 7408,
       "open_issues": 184,
+      "contributors": 107
+    },
+    {
+      "timestamp": "2026-12-10T10:05:31.559856+00:00",
+      "stars": 107167,
+      "forks": 7418,
+      "open_issues": 185,
       "contributors": 107
     }
   ],
@@ -1468,6 +1468,13 @@
     },
     {
       "timestamp": "2026-12-10T06:12:03.169458+00:00",
+      "radar_score": 79.26,
+      "impact": 98.17,
+      "velocity": 68.72,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-10T10:16:45.386561+00:00",
       "radar_score": 79.26,
       "impact": 98.17,
       "velocity": 68.72,
@@ -2553,6 +2560,15 @@
       "stars_90d": 9899,
       "star_growth_rate_7d": 681.4285714285714,
       "star_growth_rate_30d": 430.39130434782606,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-10T10:05:31.559856+00:00",
+      "stars_7d": 4804,
+      "stars_30d": 10008,
+      "stars_90d": 10008,
+      "star_growth_rate_7d": 686.2857142857143,
+      "star_growth_rate_30d": 435.1304347826087,
       "freshness_score": 1.0
     }
   ]
