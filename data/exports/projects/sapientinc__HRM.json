@@ -4,7 +4,12 @@
   "description": "Hierarchical Reasoning Model Official Release",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "brain-inspired-ai",
+    "deep-learning",
+    "large-language-models",
+    "reasoning"
+  ],
   "stars": 12673,
   "forks": 1805,
   "open_issues": 61,
@@ -14,10 +19,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/sapientinc.png",
   "radar_score": 64.37,
-  "impact": 91.1,
-  "velocity": 51.71,
+  "impact": 91.12,
+  "velocity": 51.69,
   "health": 39.31,
-  "global_percentile": 5.0,
+  "global_percentile": 6.57,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Hierarchical Reasoning Model Official Release",
@@ -32,5 +37,5 @@
   "forks_30d": -3,
   "days_since_last_push": 253,
   "freshness_score": 0.07965902028589801,
-  "snapshot_count": 38
+  "snapshot_count": 39
 }

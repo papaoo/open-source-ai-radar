@@ -4,7 +4,16 @@
   "description": "A community collection of OpenClaw use cases for making life easier.",
   "language": null,
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "awesome-list",
+    "clawdbot",
+    "moltbot",
+    "openclaw",
+    "openclaw-plugin",
+    "openclaw-setup",
+    "openclaw-skills",
+    "usecase"
+  ],
   "stars": 31643,
   "forks": 2707,
   "open_issues": 0,
@@ -14,7 +23,7 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/hesamsheikh.png",
   "radar_score": 60.84,
-  "impact": 94.82,
+  "impact": 94.84,
   "velocity": 41.27,
   "health": 33.86,
   "global_percentile": 1.57,
@@ -32,5 +41,5 @@
   "forks_30d": -3,
   "days_since_last_push": 260,
   "freshness_score": 0.07427357821433388,
-  "snapshot_count": 66
+  "snapshot_count": 67
 }

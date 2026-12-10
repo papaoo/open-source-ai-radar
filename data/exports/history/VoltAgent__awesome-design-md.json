@@ -2,13 +2,6 @@
   "full_name": "VoltAgent/awesome-design-md",
   "snapshots": [
     {
-      "timestamp": "2026-11-16T01:29:14.665704+00:00",
-      "stars": 127678,
-      "forks": 14135,
-      "open_issues": 303,
-      "contributors": 6
-    },
-    {
       "timestamp": "2026-11-16T12:31:42.147017+00:00",
       "stars": 127752,
       "forks": 14139,
@@ -629,6 +622,13 @@
       "stars": 138144,
       "forks": 15076,
       "open_issues": 307,
+      "contributors": 6
+    },
+    {
+      "timestamp": "2026-12-10T06:00:57.238746+00:00",
+      "stars": 138295,
+      "forks": 15089,
+      "open_issues": 308,
       "contributors": 6
     }
   ],
@@ -1441,6 +1441,13 @@
     {
       "timestamp": "2026-12-10T00:51:36.250245+00:00",
       "radar_score": 79.42,
+      "impact": 99.22,
+      "velocity": 68.79,
+      "health": 62.65
+    },
+    {
+      "timestamp": "2026-12-10T06:12:03.169458+00:00",
+      "radar_score": 79.43,
       "impact": 99.22,
       "velocity": 68.79,
       "health": 62.65
@@ -2489,6 +2496,15 @@
       "stars_90d": 10486,
       "star_growth_rate_7d": 1113.0,
       "star_growth_rate_30d": 436.9166666666667,
+      "freshness_score": 0.9704455335485082
+    },
+    {
+      "timestamp": "2026-12-10T06:00:57.238746+00:00",
+      "stars_7d": 7942,
+      "stars_30d": 10617,
+      "stars_90d": 10617,
+      "star_growth_rate_7d": 1134.5714285714287,
+      "star_growth_rate_30d": 442.375,
       "freshness_score": 0.9704455335485082
     }
   ]

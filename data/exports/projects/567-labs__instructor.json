@@ -4,8 +4,15 @@
   "description": "structured outputs for llms ",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 14176,
+  "topics": [
+    "openai",
+    "python",
+    "pydantic-v2",
+    "openai-functions",
+    "validation",
+    "openai-function-calli"
+  ],
+  "stars": 14175,
   "forks": 1452,
   "open_issues": 14,
   "watchers": 54,
@@ -13,11 +20,11 @@
   "pushed_at": "2026-12-07T21:57:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/567-labs.png",
-  "radar_score": 68.74,
-  "impact": 88.5,
-  "velocity": 54.12,
+  "radar_score": 68.75,
+  "impact": 88.51,
+  "velocity": 54.13,
   "health": 57.61,
-  "global_percentile": 16.86,
+  "global_percentile": 19.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "structured outputs for llms ",
@@ -32,5 +39,5 @@
   "forks_30d": 87,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 80
+  "snapshot_count": 81
 }

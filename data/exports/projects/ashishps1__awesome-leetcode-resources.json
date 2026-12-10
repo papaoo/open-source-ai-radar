@@ -4,7 +4,14 @@
   "description": "Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.",
   "language": "Java",
   "license": "GPL-3.0",
-  "topics": [],
+  "topics": [
+    "algorithms",
+    "coding",
+    "data-structures",
+    "leetcode",
+    "leetcode-patterns",
+    "dsa"
+  ],
   "stars": 18170,
   "forks": 3801,
   "open_issues": 6,
@@ -14,10 +21,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/ashishps1.png",
   "radar_score": 71.14,
-  "impact": 93.23,
+  "impact": 93.25,
   "velocity": 56.06,
   "health": 56.89,
-  "global_percentile": 26.86,
+  "global_percentile": 29.14,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.",
@@ -32,5 +39,5 @@
   "forks_30d": 2,
   "days_since_last_push": 4,
   "freshness_score": 0.9607894391523232,
-  "snapshot_count": 10
+  "snapshot_count": 11
 }

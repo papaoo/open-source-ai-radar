@@ -4,8 +4,17 @@
   "description": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 15087,
+  "topics": [
+    "ai-agent",
+    "ai-agents",
+    "film-production",
+    "generative-ai",
+    "short-drama",
+    "storyboard",
+    "video-generation",
+    "automation"
+  ],
+  "stars": 15086,
   "forks": 3257,
   "open_issues": 137,
   "watchers": 93,
@@ -13,11 +22,11 @@
   "pushed_at": "2026-09-21T10:39:25Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/waooAI.png",
-  "radar_score": 68.91,
-  "impact": 91.27,
+  "radar_score": 68.92,
+  "impact": 91.28,
   "velocity": 61.59,
   "health": 43.39,
-  "global_percentile": 17.29,
+  "global_percentile": 19.57,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
@@ -32,5 +41,5 @@
   "forks_30d": 52,
   "days_since_last_push": 79,
   "freshness_score": 0.45384479528235583,
-  "snapshot_count": 78
+  "snapshot_count": 79
 }

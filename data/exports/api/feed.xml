@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:58:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:12:22 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -25,12 +25,12 @@
       <guid>https://github.com/claude-code-best/claude-code</guid>
     </item>
     <item>
-      <title>aden-hive/hive</title>
-      <link>https://github.com/aden-hive/hive</link>
-      <description>Multi-Agent Harness for Production AI</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-10T00:33:54Z</pubDate>
-      <guid>https://github.com/aden-hive/hive</guid>
+      <title>NanmiCoder/cc-haha</title>
+      <link>https://github.com/NanmiCoder/cc-haha</link>
+      <description>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-10T05:51:12Z</pubDate>
+      <guid>https://github.com/NanmiCoder/cc-haha</guid>
     </item>
     <item>
       <title>BaaRai/ARTEX</title>
@@ -41,19 +41,11 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
-      <title>NanmiCoder/cc-haha</title>
-      <link>https://github.com/NanmiCoder/cc-haha</link>
-      <description>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-10T04:26:35Z</pubDate>
-      <guid>https://github.com/NanmiCoder/cc-haha</guid>
-    </item>
-    <item>
       <title>rocketride-org/rocketride-server</title>
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-10T04:48:05Z</pubDate>
+      <pubDate>2026-12-10T06:06:14Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -77,7 +69,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-10T04:42:07Z</pubDate>
+      <pubDate>2026-12-10T06:06:50Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -101,32 +93,8 @@
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-10T04:39:57Z</pubDate>
+      <pubDate>2026-12-10T06:02:42Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
-    </item>
-    <item>
-      <title>wangzan101/Mika</title>
-      <link>https://github.com/wangzan101/Mika</link>
-      <description>An on-device AI agent for Android that operates apps and the web to get things done for you.</description>
-      <category>Local AI</category>
-      <pubDate>2026-12-09T19:44:39Z</pubDate>
-      <guid>https://github.com/wangzan101/Mika</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-10T04:04:37Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
-    </item>
-    <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-11-22T17:14:01Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
     </item>
     <item>
       <title>kingcharleslzy-ai/dsh-purge</title>
@@ -149,7 +117,7 @@
       <link>https://github.com/morluto/rea</link>
       <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-10T04:48:38Z</pubDate>
+      <pubDate>2026-12-10T05:50:58Z</pubDate>
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
@@ -157,7 +125,7 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-10T02:07:36Z</pubDate>
+      <pubDate>2026-12-10T06:01:17Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
     </item>
     <item>
@@ -167,6 +135,38 @@
       <category>Uncategorized</category>
       <pubDate>2026-12-10T02:57:31Z</pubDate>
       <guid>https://github.com/Wei-Shaw/sub2api</guid>
+    </item>
+    <item>
+      <title>google/elephant-goldfish-model</title>
+      <link>https://github.com/google/elephant-goldfish-model</link>
+      <description>Open-source plugin for designing and reviewing software with agents</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-10T05:26:45Z</pubDate>
+      <guid>https://github.com/google/elephant-goldfish-model</guid>
+    </item>
+    <item>
+      <title>decolua/9router</title>
+      <link>https://github.com/decolua/9router</link>
+      <description>Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-09T10:39:59Z</pubDate>
+      <guid>https://github.com/decolua/9router</guid>
+    </item>
+    <item>
+      <title>pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-10T05:55:57Z</pubDate>
+      <guid>https://github.com/pingdotgg/t3code</guid>
+    </item>
+    <item>
+      <title>career-ops-hq/career-ops</title>
+      <link>https://github.com/career-ops-hq/career-ops</link>
+      <description>Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-10T01:34:27Z</pubDate>
+      <guid>https://github.com/career-ops-hq/career-ops</guid>
     </item>
   </channel>
 </rss>
