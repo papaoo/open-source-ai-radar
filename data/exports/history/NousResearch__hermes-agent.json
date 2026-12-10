@@ -2,13 +2,6 @@
   "full_name": "NousResearch/hermes-agent",
   "snapshots": [
     {
-      "timestamp": "2026-11-17T04:15:51.505755+00:00",
-      "stars": 263968,
-      "forks": 59532,
-      "open_issues": 19177,
-      "contributors": 9
-    },
-    {
       "timestamp": "2026-11-17T12:52:07.979278+00:00",
       "stars": 264079,
       "forks": 59567,
@@ -630,6 +623,13 @@
       "forks": 61614,
       "open_issues": 20579,
       "contributors": 6136
+    },
+    {
+      "timestamp": "2026-12-10T19:20:34.313467+00:00",
+      "stars": 270113,
+      "forks": 61678,
+      "open_issues": 20658,
+      "contributors": 6147
     }
   ],
   "scores": [
@@ -1475,6 +1475,13 @@
     },
     {
       "timestamp": "2026-12-10T10:16:45.386561+00:00",
+      "radar_score": 79.07,
+      "impact": 99.84,
+      "velocity": 71.0,
+      "health": 57.15
+    },
+    {
+      "timestamp": "2026-12-10T19:32:43.792475+00:00",
       "radar_score": 79.07,
       "impact": 99.84,
       "velocity": 71.0,
@@ -2569,6 +2576,15 @@
       "stars_90d": 5902,
       "star_growth_rate_7d": 303.85714285714283,
       "star_growth_rate_30d": 256.60869565217394,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-10T19:20:34.313467+00:00",
+      "stars_7d": 2270,
+      "stars_30d": 6145,
+      "stars_90d": 6145,
+      "star_growth_rate_7d": 324.2857142857143,
+      "star_growth_rate_30d": 267.17391304347825,
       "freshness_score": 1.0
     }
   ]

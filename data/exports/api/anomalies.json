@@ -1,15 +1,46 @@
 {
-  "detected_at": "2026-12-10T16:45:02.980778+00:00",
-  "total_anomalies": 0,
+  "detected_at": "2026-12-10T19:33:00.175689+00:00",
+  "total_anomalies": 2,
   "by_type": {
-    "star_spikes": 0,
-    "fork_spikes": 0,
+    "star_spikes": 1,
+    "fork_spikes": 1,
     "score_jumps": 0,
     "velocity_anomalies": 0,
     "health_drops": 0
   },
-  "star_spikes": [],
-  "fork_spikes": [],
+  "star_spikes": [
+    {
+      "repo_full_name": "Edge0-AI/Edge0",
+      "stars": 11909,
+      "language": "C++",
+      "url": "https://github.com/Edge0-AI/Edge0",
+      "radar_score": 73.27,
+      "metric": "stars",
+      "current_rate": 224.6,
+      "normal_rate": 38.9,
+      "deviation": 5.8,
+      "stars_7d": 1572,
+      "stars_30d": 1050,
+      "anomaly_type": "star_spikes"
+    }
+  ],
+  "fork_spikes": [
+    {
+      "repo_full_name": "Edge0-AI/Edge0",
+      "stars": 11909,
+      "forks": 1871,
+      "language": "C++",
+      "url": "https://github.com/Edge0-AI/Edge0",
+      "radar_score": 73.27,
+      "metric": "forks",
+      "current_rate": 37.3,
+      "normal_rate": 7.1,
+      "deviation": 5.2,
+      "forks_7d": 261,
+      "forks_30d": 214,
+      "anomaly_type": "fork_spikes"
+    }
+  ],
   "score_jumps": [],
   "velocity_anomalies": [],
   "health_drops": []
