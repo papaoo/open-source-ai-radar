@@ -1,16 +1,33 @@
 {
-  "detected_at": "2026-12-11T07:02:59.699304+00:00",
-  "total_anomalies": 0,
+  "detected_at": "2026-12-11T08:04:18.765150+00:00",
+  "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
     "fork_spikes": 0,
-    "score_jumps": 0,
+    "score_jumps": 1,
     "velocity_anomalies": 0,
     "health_drops": 0
   },
   "star_spikes": [],
   "fork_spikes": [],
-  "score_jumps": [],
+  "score_jumps": [
+    {
+      "repo_full_name": "QwenAudio/CosyVoice",
+      "stars": 24706,
+      "language": "Python",
+      "url": "https://github.com/QwenAudio/CosyVoice",
+      "metric": "radar_score",
+      "previous_score": 66.0,
+      "current_score": 76.8,
+      "change": 10.8,
+      "direction": "up",
+      "cause": "Impact surge, Velocity acceleration, Health improvement",
+      "impact": 93.3,
+      "velocity": 67.3,
+      "health": 63.8,
+      "anomaly_type": "score_jumps"
+    }
+  ],
   "velocity_anomalies": [],
   "health_drops": []
 }

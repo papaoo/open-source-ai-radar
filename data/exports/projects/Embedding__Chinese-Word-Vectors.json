@@ -4,7 +4,14 @@
   "description": "100+ Chinese Word Vectors 上百种预训练中文词向量 ",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "chinese",
+    "chinese-word-segmentation",
+    "embeddings",
+    "word-embeddings",
+    "vectors-trained",
+    "embedding"
+  ],
   "stars": 12257,
   "forks": 2316,
   "open_issues": 60,
@@ -13,8 +20,8 @@
   "pushed_at": "2023-10-30T14:44:50Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Embedding.png",
-  "radar_score": 60.06,
-  "impact": 91.49,
+  "radar_score": 60.07,
+  "impact": 91.52,
   "velocity": 39.35,
   "health": 38.75,
   "global_percentile": 1.14,
@@ -26,11 +33,11 @@
   "stars_30d": 5,
   "stars_90d": 7,
   "star_growth_rate_7d": 0.42857142857142855,
-  "star_growth_rate_30d": 0.1724137931034483,
-  "star_growth_acceleration": 2.4857142857142853,
-  "forks_7d": 1,
-  "forks_30d": -4,
+  "star_growth_rate_30d": 0.16666666666666666,
+  "star_growth_acceleration": 2.5714285714285716,
+  "forks_7d": 0,
+  "forks_30d": -5,
   "days_since_last_push": 1137,
   "freshness_score": 1.1536438115855702e-05,
-  "snapshot_count": 23
+  "snapshot_count": 24
 }
