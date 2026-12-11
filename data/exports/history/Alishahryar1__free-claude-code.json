@@ -2,34 +2,6 @@
   "full_name": "Alishahryar1/free-claude-code",
   "snapshots": [
     {
-      "timestamp": "2026-11-17T12:54:07.207513+00:00",
-      "stars": 70965,
-      "forks": 11022,
-      "open_issues": 317,
-      "contributors": 55
-    },
-    {
-      "timestamp": "2026-11-17T19:00:54.102712+00:00",
-      "stars": 71023,
-      "forks": 11027,
-      "open_issues": 319,
-      "contributors": 55
-    },
-    {
-      "timestamp": "2026-11-17T23:16:51.201863+00:00",
-      "stars": 71064,
-      "forks": 11027,
-      "open_issues": 316,
-      "contributors": 55
-    },
-    {
-      "timestamp": "2026-11-18T03:16:01.871788+00:00",
-      "stars": 71097,
-      "forks": 11031,
-      "open_issues": 316,
-      "contributors": 55
-    },
-    {
       "timestamp": "2026-11-18T12:47:00.852003+00:00",
       "stars": 71355,
       "forks": 11059,
@@ -629,6 +601,34 @@
       "stars": 78662,
       "forks": 12263,
       "open_issues": 373,
+      "contributors": 55
+    },
+    {
+      "timestamp": "2026-12-11T03:07:52.629107+00:00",
+      "stars": 78717,
+      "forks": 12272,
+      "open_issues": 374,
+      "contributors": 55
+    },
+    {
+      "timestamp": "2026-12-11T07:53:52.112780+00:00",
+      "stars": 78750,
+      "forks": 12274,
+      "open_issues": 374,
+      "contributors": 55
+    },
+    {
+      "timestamp": "2026-12-11T11:17:20.509741+00:00",
+      "stars": 78772,
+      "forks": 12278,
+      "open_issues": 374,
+      "contributors": 55
+    },
+    {
+      "timestamp": "2026-12-11T20:36:08.327743+00:00",
+      "stars": 78852,
+      "forks": 12294,
+      "open_issues": 374,
       "contributors": 55
     }
   ],
@@ -1486,6 +1486,34 @@
       "impact": 98.63,
       "velocity": 70.33,
       "health": 60.01
+    },
+    {
+      "timestamp": "2026-12-11T03:18:15.853546+00:00",
+      "radar_score": 78.98,
+      "impact": 98.63,
+      "velocity": 70.33,
+      "health": 59.65
+    },
+    {
+      "timestamp": "2026-12-11T08:04:02.652252+00:00",
+      "radar_score": 78.98,
+      "impact": 98.63,
+      "velocity": 70.33,
+      "health": 59.65
+    },
+    {
+      "timestamp": "2026-12-11T11:28:04.676406+00:00",
+      "radar_score": 78.98,
+      "impact": 98.63,
+      "velocity": 70.33,
+      "health": 59.65
+    },
+    {
+      "timestamp": "2026-12-11T20:46:21.337909+00:00",
+      "radar_score": 79.78,
+      "impact": 98.64,
+      "velocity": 71.83,
+      "health": 60.75
     }
   ],
   "growth": [
@@ -2586,6 +2614,42 @@
       "star_growth_rate_7d": 382.2857142857143,
       "star_growth_rate_30d": 338.0869565217391,
       "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-11T03:07:52.629107+00:00",
+      "stars_7d": 2731,
+      "stars_30d": 7752,
+      "stars_90d": 7752,
+      "star_growth_rate_7d": 390.14285714285717,
+      "star_growth_rate_30d": 337.04347826086956,
+      "freshness_score": 0.9704455335485082
+    },
+    {
+      "timestamp": "2026-12-11T07:53:52.112780+00:00",
+      "stars_7d": 2689,
+      "stars_30d": 7727,
+      "stars_90d": 7727,
+      "star_growth_rate_7d": 384.14285714285717,
+      "star_growth_rate_30d": 335.95652173913044,
+      "freshness_score": 0.9704455335485082
+    },
+    {
+      "timestamp": "2026-12-11T11:17:20.509741+00:00",
+      "stars_7d": 2711,
+      "stars_30d": 7708,
+      "stars_90d": 7708,
+      "star_growth_rate_7d": 387.2857142857143,
+      "star_growth_rate_30d": 335.1304347826087,
+      "freshness_score": 0.9704455335485082
+    },
+    {
+      "timestamp": "2026-12-11T20:36:08.327743+00:00",
+      "stars_7d": 2700,
+      "stars_30d": 7755,
+      "stars_90d": 7755,
+      "star_growth_rate_7d": 385.7142857142857,
+      "star_growth_rate_30d": 337.17391304347825,
+      "freshness_score": 1.0
     }
   ]
 }

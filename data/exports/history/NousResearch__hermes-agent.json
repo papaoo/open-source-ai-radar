@@ -2,20 +2,6 @@
   "full_name": "NousResearch/hermes-agent",
   "snapshots": [
     {
-      "timestamp": "2026-11-17T23:14:56.053528+00:00",
-      "stars": 264205,
-      "forks": 59612,
-      "open_issues": 19273,
-      "contributors": 9
-    },
-    {
-      "timestamp": "2026-11-18T03:14:27.477994+00:00",
-      "stars": 264254,
-      "forks": 59624,
-      "open_issues": 19291,
-      "contributors": 9
-    },
-    {
       "timestamp": "2026-11-18T12:45:11.520507+00:00",
       "stars": 264389,
       "forks": 59670,
@@ -630,6 +616,20 @@
       "forks": 61793,
       "open_issues": 20741,
       "contributors": 6149
+    },
+    {
+      "timestamp": "2026-12-11T11:15:45.140725+00:00",
+      "stars": 270544,
+      "forks": 61806,
+      "open_issues": 20754,
+      "contributors": 6157
+    },
+    {
+      "timestamp": "2026-12-11T20:34:26.320275+00:00",
+      "stars": 270659,
+      "forks": 61850,
+      "open_issues": 20813,
+      "contributors": 6208
     }
   ],
   "scores": [
@@ -1497,6 +1497,20 @@
     {
       "timestamp": "2026-12-11T08:04:02.652252+00:00",
       "radar_score": 79.07,
+      "impact": 99.84,
+      "velocity": 71.0,
+      "health": 57.15
+    },
+    {
+      "timestamp": "2026-12-11T11:28:04.676406+00:00",
+      "radar_score": 79.07,
+      "impact": 99.84,
+      "velocity": 71.0,
+      "health": 57.15
+    },
+    {
+      "timestamp": "2026-12-11T20:46:21.337909+00:00",
+      "radar_score": 79.08,
       "impact": 99.84,
       "velocity": 71.0,
       "health": 57.15
@@ -2617,6 +2631,24 @@
       "stars_90d": 6276,
       "star_growth_rate_7d": 355.7142857142857,
       "star_growth_rate_30d": 272.8695652173913,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-11T11:15:45.140725+00:00",
+      "stars_7d": 2595,
+      "stars_30d": 6339,
+      "stars_90d": 6339,
+      "star_growth_rate_7d": 370.7142857142857,
+      "star_growth_rate_30d": 275.60869565217394,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-11T20:34:26.320275+00:00",
+      "stars_7d": 2600,
+      "stars_30d": 6405,
+      "stars_90d": 6405,
+      "star_growth_rate_7d": 371.42857142857144,
+      "star_growth_rate_30d": 278.4782608695652,
       "freshness_score": 1.0
     }
   ]
