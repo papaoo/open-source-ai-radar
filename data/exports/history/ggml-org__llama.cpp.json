@@ -2,13 +2,6 @@
   "full_name": "ggml-org/llama.cpp",
   "snapshots": [
     {
-      "timestamp": "2026-11-17T23:15:26.237855+00:00",
-      "stars": 135667,
-      "forks": 25770,
-      "open_issues": 704,
-      "contributors": 2236
-    },
-    {
       "timestamp": "2026-11-18T03:14:55.576686+00:00",
       "stars": 135684,
       "forks": 25778,
@@ -629,6 +622,13 @@
       "stars": 138707,
       "forks": 26993,
       "open_issues": 791,
+      "contributors": 2390
+    },
+    {
+      "timestamp": "2026-12-11T11:16:15.761732+00:00",
+      "stars": 138745,
+      "forks": 27008,
+      "open_issues": 795,
       "contributors": 2390
     }
   ],
@@ -1496,6 +1496,13 @@
     },
     {
       "timestamp": "2026-12-11T08:04:02.652252+00:00",
+      "radar_score": 80.17,
+      "impact": 99.52,
+      "velocity": 69.79,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-11T11:28:04.676406+00:00",
       "radar_score": 80.17,
       "impact": 99.52,
       "velocity": 69.79,
@@ -2617,6 +2624,15 @@
       "stars_90d": 3031,
       "star_growth_rate_7d": 228.57142857142858,
       "star_growth_rate_30d": 131.7826086956522,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-11T11:16:15.761732+00:00",
+      "stars_7d": 1638,
+      "stars_30d": 3078,
+      "stars_90d": 3078,
+      "star_growth_rate_7d": 234.0,
+      "star_growth_rate_30d": 133.82608695652175,
       "freshness_score": 1.0
     }
   ]
