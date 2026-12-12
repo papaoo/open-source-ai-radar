@@ -2,13 +2,6 @@
   "full_name": "koala73/worldmonitor",
   "snapshots": [
     {
-      "timestamp": "2026-11-18T12:46:19.170772+00:00",
-      "stars": 90876,
-      "forks": 14106,
-      "open_issues": 252,
-      "contributors": 188
-    },
-    {
       "timestamp": "2026-11-18T18:43:40.448754+00:00",
       "stars": 90890,
       "forks": 14110,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-11T20:35:39.174114+00:00",
       "stars": 92854,
       "forks": 14568,
+      "open_issues": 254,
+      "contributors": 198
+    },
+    {
+      "timestamp": "2026-12-12T03:05:47.694909+00:00",
+      "stars": 92999,
+      "forks": 14599,
       "open_issues": 254,
       "contributors": 198
     }
@@ -1513,6 +1513,13 @@
       "radar_score": 80.57,
       "impact": 98.94,
       "velocity": 71.6,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-12T03:16:08.256333+00:00",
+      "radar_score": 80.57,
+      "impact": 98.94,
+      "velocity": 71.61,
       "health": 63.75
     }
   ],
@@ -2649,6 +2656,15 @@
       "stars_90d": 1999,
       "star_growth_rate_7d": 200.14285714285714,
       "star_growth_rate_30d": 86.91304347826087,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-12T03:05:47.694909+00:00",
+      "stars_7d": 1536,
+      "stars_30d": 2123,
+      "stars_90d": 2123,
+      "star_growth_rate_7d": 219.42857142857142,
+      "star_growth_rate_30d": 92.30434782608695,
       "freshness_score": 1.0
     }
   ]

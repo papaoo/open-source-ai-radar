@@ -2,13 +2,6 @@
   "full_name": "78/xiaozhi-esp32",
   "snapshots": [
     {
-      "timestamp": "2026-11-16T20:08:44.713662+00:00",
-      "stars": 33317,
-      "forks": 7929,
-      "open_issues": 632,
-      "contributors": 186
-    },
-    {
       "timestamp": "2026-11-16T23:59:45.288565+00:00",
       "stars": 33321,
       "forks": 7932,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-11T20:39:10.306141+00:00",
       "stars": 34498,
       "forks": 8394,
+      "open_issues": 654,
+      "contributors": 194
+    },
+    {
+      "timestamp": "2026-12-12T03:08:59.836747+00:00",
+      "stars": 34506,
+      "forks": 8397,
       "open_issues": 654,
       "contributors": 194
     }
@@ -1451,6 +1451,13 @@
       "impact": 96.46,
       "velocity": 71.18,
       "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-12T03:16:08.256333+00:00",
+      "radar_score": 79.34,
+      "impact": 96.46,
+      "velocity": 71.18,
+      "health": 63.38
     }
   ],
   "growth": [
@@ -2506,6 +2513,15 @@
       "star_growth_rate_7d": 45.57142857142857,
       "star_growth_rate_30d": 47.92,
       "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-12T03:08:59.836747+00:00",
+      "stars_7d": 318,
+      "stars_30d": 1189,
+      "stars_90d": 1189,
+      "star_growth_rate_7d": 45.42857142857143,
+      "star_growth_rate_30d": 47.56,
+      "freshness_score": 0.9900498337491681
     }
   ]
 }

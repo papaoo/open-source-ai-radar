@@ -11,7 +11,7 @@
     "large-language-models",
     "gpt-4"
   ],
-  "stars": 71770,
+  "stars": 71771,
   "forks": 8266,
   "open_issues": 298,
   "watchers": 300,
@@ -28,15 +28,15 @@
   "sub_category": "",
   "summary": "为GPT/GLM等LLM大语言模型提供实用化交互接口，特别优化论文阅读/润色/写作体验，模块化设计，支持自定义快捷按钮&函数插件，支持Python和C++等项目剖析&自译解功能，PDF/LaTex论文翻译&总结功能，支持并行问询多种LLM模型，支持chatglm3等本地模型。接入通义千问, deepseekcoder, 讯飞星火, 文心一言, llama2, rwkv, claude2, moss等。",
   "maturity": "Unknown",
-  "stars_7d": 19,
-  "stars_30d": 130,
-  "stars_90d": 142,
-  "star_growth_rate_7d": 2.7142857142857144,
-  "star_growth_rate_30d": 4.333333333333333,
-  "star_growth_acceleration": 0.6263736263736265,
+  "stars_7d": 20,
+  "stars_30d": 124,
+  "stars_90d": 143,
+  "star_growth_rate_7d": 2.857142857142857,
+  "star_growth_rate_30d": 4.133333333333334,
+  "star_growth_acceleration": 0.6912442396313363,
   "forks_7d": -11,
-  "forks_30d": -53,
+  "forks_30d": -52,
   "days_since_last_push": 320,
   "freshness_score": 0.04076220397836621,
-  "snapshot_count": 90
+  "snapshot_count": 91
 }

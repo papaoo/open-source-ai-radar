@@ -2,21 +2,6 @@
   "category": "MCP",
   "history": [
     {
-      "id": 1192,
-      "category": "MCP",
-      "timestamp": "2026-11-25T23:02:14.984120+00:00",
-      "total_tracked": 643,
-      "new_this_period": 0,
-      "avg_stars": 3532.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 62.1,
-      "avg_health": 60.0,
-      "total_stars": 2271310,
-      "top_project": "punkpeye/awesome-mcp-servers",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 1204,
       "category": "MCP",
       "timestamp": "2026-11-26T00:05:52.804684+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 62.2,
       "avg_health": 59.2,
       "total_stars": 2443217,
+      "top_project": "punkpeye/awesome-mcp-servers",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 2272,
+      "category": "MCP",
+      "timestamp": "2026-12-12T03:16:27.752952+00:00",
+      "total_tracked": 717,
+      "new_this_period": 0,
+      "avg_stars": 3408.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 62.2,
+      "avg_health": 59.4,
+      "total_stars": 2443826,
       "top_project": "punkpeye/awesome-mcp-servers",
       "trend": "declining",
       "momentum_score": 0.0
