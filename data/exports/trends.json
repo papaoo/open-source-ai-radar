@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:16:09.618924+00:00",
+  "generated_at": "2026-12-12T06:59:48.480460+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -16,8 +16,8 @@
       "radar_score": 82.73,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 77172,
-      "forks": 59914,
+      "stars": 77190,
+      "forks": 59926,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "LLM Frameworks",
@@ -70,8 +70,8 @@
       "radar_score": 82.77,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 38194,
-      "forks": 13778,
+      "stars": 38324,
+      "forks": 13840,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
@@ -88,7 +88,7 @@
       "radar_score": 79.68,
       "global_percentile": 95.57,
       "category_percentile": 0.0,
-      "stars": 23653,
+      "stars": 23656,
       "forks": 16448,
       "language": "TypeScript",
       "url": "https://github.com/claude-code-best/claude-code",
@@ -101,35 +101,35 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1901
+      "count": 1908
     },
     {
       "category": "AI Coding Tools",
-      "count": 1222
+      "count": 1226
     },
     {
       "category": "LLM Frameworks",
-      "count": 836
+      "count": 841
     },
     {
       "category": "MCP",
-      "count": 717
+      "count": 723
     },
     {
       "category": "AI Agents",
-      "count": 704
+      "count": 705
     },
     {
       "category": "Local AI",
-      "count": 603
+      "count": 604
     },
     {
       "category": "RAG",
-      "count": 494
+      "count": 495
     },
     {
       "category": "AI Infrastructure",
-      "count": 73
+      "count": 74
     },
     {
       "category": "Generative AI",
@@ -145,7 +145,7 @@
     },
     {
       "category": "AI Safety & Alignment",
-      "count": 22
+      "count": 23
     }
   ]
 }
