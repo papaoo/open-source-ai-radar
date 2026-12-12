@@ -2,13 +2,6 @@
   "full_name": "NanmiCoder/cc-haha",
   "snapshots": [
     {
-      "timestamp": "2026-11-14T11:25:33.760862+00:00",
-      "stars": 15426,
-      "forks": 8618,
-      "open_issues": 99,
-      "contributors": 46
-    },
-    {
       "timestamp": "2026-11-14T16:33:20.956057+00:00",
       "stars": 15433,
       "forks": 8619,
@@ -627,6 +620,13 @@
     {
       "timestamp": "2026-12-11T20:44:01.178423+00:00",
       "stars": 15803,
+      "forks": 8617,
+      "open_issues": 136,
+      "contributors": 48
+    },
+    {
+      "timestamp": "2026-12-12T08:06:03.204653+00:00",
+      "stars": 15807,
       "forks": 8617,
       "open_issues": 136,
       "contributors": 48
@@ -1365,6 +1365,13 @@
       "timestamp": "2026-12-11T20:46:21.337909+00:00",
       "radar_score": 80.0,
       "impact": 91.28,
+      "velocity": 82.72,
+      "health": 58.15
+    },
+    {
+      "timestamp": "2026-12-12T08:08:21.404284+00:00",
+      "radar_score": 80.01,
+      "impact": 91.3,
       "velocity": 82.72,
       "health": 58.15
     }
@@ -2312,6 +2319,15 @@
       "stars_30d": 381,
       "stars_90d": 381,
       "star_growth_rate_7d": 13.142857142857142,
+      "star_growth_rate_30d": 14.11111111111111,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-12T08:06:03.204653+00:00",
+      "stars_7d": 90,
+      "stars_30d": 381,
+      "stars_90d": 381,
+      "star_growth_rate_7d": 12.857142857142858,
       "star_growth_rate_30d": 14.11111111111111,
       "freshness_score": 1.0
     }
