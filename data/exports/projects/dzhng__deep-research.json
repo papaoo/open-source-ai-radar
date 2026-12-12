@@ -23,7 +23,7 @@
   "impact": 91.9,
   "velocity": 51.21,
   "health": 39.39,
-  "global_percentile": 5.86,
+  "global_percentile": 9.29,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction ",
@@ -38,5 +38,5 @@
   "forks_30d": 3,
   "days_since_last_push": 244,
   "freshness_score": 0.0871608514619813,
-  "snapshot_count": 74
+  "snapshot_count": 75
 }
