@@ -19,11 +19,11 @@
   "pushed_at": "2026-12-19T23:51:31Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/lucidrains.png",
-  "radar_score": 74.66,
-  "impact": 94.1,
+  "radar_score": 74.65,
+  "impact": 94.09,
   "velocity": 60.23,
   "health": 63.75,
-  "global_percentile": 53.14,
+  "global_percentile": 55.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch",
@@ -38,5 +38,5 @@
   "forks_30d": -7,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 66
+  "snapshot_count": 67
 }

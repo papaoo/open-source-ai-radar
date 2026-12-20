@@ -4,8 +4,14 @@
   "description": "LangChain 的中文入门教程",
   "language": null,
   "license": null,
-  "topics": [],
-  "stars": 9144,
+  "topics": [
+    "chatgpt",
+    "langchain",
+    "openai",
+    "openai-api",
+    "aigc"
+  ],
+  "stars": 9145,
   "forks": 704,
   "open_issues": 0,
   "watchers": 46,
@@ -14,8 +20,8 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/liaokongVFX.png",
   "radar_score": 50.46,
-  "impact": 84.98,
-  "velocity": 27.05,
+  "impact": 84.99,
+  "velocity": 27.04,
   "health": 28.02,
   "global_percentile": 0.0,
   "category": "Uncategorized",
@@ -25,12 +31,12 @@
   "stars_7d": 2,
   "stars_30d": -2,
   "stars_90d": -2,
-  "star_growth_rate_7d": 0.2857142857142857,
+  "star_growth_rate_7d": 0.3333333333333333,
   "star_growth_rate_30d": -0.06896551724137931,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -1,
+  "forks_7d": 0,
   "forks_30d": -1,
   "days_since_last_push": 241,
   "freshness_score": 0.08981529457224763,
-  "snapshot_count": 25
+  "snapshot_count": 26
 }
