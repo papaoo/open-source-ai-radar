@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Agents",
+  "sub_category": "",
+  "summary": "Spotlight-style AI agent in your Mac's notch. Computer use: drives any app in the background via the accessibility tree, waking hidden AX trees in Electron, Chromium and Flutter apps, without moving your cursor. Browser use: a self-built CEF Chromium driven over in-process CDP. Memory, wiki and SkyS",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }
