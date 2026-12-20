@@ -18,7 +18,7 @@
     "static-analysis",
     "tree-sitter"
   ],
-  "stars": 33221,
+  "stars": 33228,
   "forks": 3031,
   "open_issues": 46,
   "watchers": 90,
@@ -28,7 +28,7 @@
   "owner_avatar": "https://github.com/tirth8205.png",
   "radar_score": 76.5,
   "impact": 93.89,
-  "velocity": 66.27,
+  "velocity": 66.25,
   "health": 63.01,
   "global_percentile": 71.86,
   "category": "MCP",
@@ -36,14 +36,14 @@
   "summary": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
   "maturity": "Unknown",
   "stars_7d": 85,
-  "stars_30d": 306,
-  "stars_90d": 306,
+  "stars_30d": 312,
+  "stars_90d": 312,
   "star_growth_rate_7d": 12.142857142857142,
-  "star_growth_rate_30d": 11.76923076923077,
-  "star_growth_acceleration": 1.0317460317460316,
+  "star_growth_rate_30d": 12.0,
+  "star_growth_acceleration": 1.0119047619047619,
   "forks_7d": 13,
   "forks_30d": 35,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 142
+  "snapshot_count": 143
 }

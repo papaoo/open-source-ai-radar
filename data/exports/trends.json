@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20T07:53:25.962889+00:00",
+  "generated_at": "2026-12-20T10:09:29.734462+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
-  "losing_momentum_count": 1,
+  "losing_momentum_count": 0,
   "new_promising_count": 15,
-  "anomalies_count": 0,
+  "anomalies_count": 1,
   "top_rising": [
     {
-      "id": 112098,
+      "id": 112803,
       "repo_full_name": "ZhuLinsen/daily_stock_analysis",
-      "timestamp": "2026-12-20T00:28:56.509820+00:00",
+      "timestamp": "2026-12-20T10:09:28.297812+00:00",
       "impact": 98.54,
-      "velocity": 84.59,
+      "velocity": 84.58,
       "health": 55.75,
       "radar_score": 82.96,
-      "global_percentile": 99.57,
+      "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 77675,
-      "forks": 60176,
+      "stars": 77684,
+      "forks": 60183,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "category": "LLM Frameworks",
@@ -25,32 +25,14 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 112247,
-      "repo_full_name": "walidboulanouar/freefall",
-      "timestamp": "2026-12-20T00:28:56.509820+00:00",
-      "impact": 95.34,
-      "velocity": 83.86,
-      "health": 63.38,
-      "radar_score": 83.33,
-      "global_percentile": 99.86,
-      "category_percentile": 0.0,
-      "stars": 34549,
-      "forks": 5897,
-      "language": "Python",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "category": "Uncategorized",
-      "sub_category": "",
-      "trend_type": "rising_stars"
-    },
-    {
-      "id": 112441,
+      "id": 113263,
       "repo_full_name": "NanmiCoder/cc-haha",
-      "timestamp": "2026-12-20T00:28:56.509820+00:00",
+      "timestamp": "2026-12-20T10:09:28.297812+00:00",
       "impact": 91.48,
       "velocity": 82.77,
       "health": 58.15,
       "radar_score": 80.1,
-      "global_percentile": 97.57,
+      "global_percentile": 97.71,
       "category_percentile": 0.0,
       "stars": 15889,
       "forks": 8613,
@@ -61,17 +43,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 112170,
+      "id": 112885,
       "repo_full_name": "BaaRai/ARTEX",
-      "timestamp": "2026-12-20T00:28:56.509820+00:00",
-      "impact": 97.67,
-      "velocity": 82.66,
+      "timestamp": "2026-12-20T10:09:28.297812+00:00",
+      "impact": 97.71,
+      "velocity": 82.72,
       "health": 61.15,
-      "radar_score": 83.28,
-      "global_percentile": 99.71,
+      "radar_score": 83.32,
+      "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 47057,
-      "forks": 16943,
+      "stars": 47113,
+      "forks": 16964,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
@@ -79,19 +61,37 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 112563,
-      "repo_full_name": "Kuberwastaken/claurst",
-      "timestamp": "2026-12-20T00:28:56.509820+00:00",
-      "impact": 90.92,
-      "velocity": 80.73,
-      "health": 59.34,
-      "radar_score": 79.46,
-      "global_percentile": 94.86,
+      "id": 112977,
+      "repo_full_name": "walidboulanouar/freefall",
+      "timestamp": "2026-12-20T10:09:28.297812+00:00",
+      "impact": 95.49,
+      "velocity": 82.37,
+      "health": 63.01,
+      "radar_score": 82.78,
+      "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 10372,
-      "forks": 7608,
-      "language": "Rust",
-      "url": "https://github.com/Kuberwastaken/claurst",
+      "stars": 34821,
+      "forks": 5939,
+      "language": "Python",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "category": "Uncategorized",
+      "sub_category": "",
+      "trend_type": "rising_stars"
+    },
+    {
+      "id": 113121,
+      "repo_full_name": "claude-code-best/claude-code",
+      "timestamp": "2026-12-20T10:09:28.297812+00:00",
+      "impact": 94.94,
+      "velocity": 81.3,
+      "health": 53.0,
+      "radar_score": 79.68,
+      "global_percentile": 95.71,
+      "category_percentile": 0.0,
+      "stars": 23728,
+      "forks": 16434,
+      "language": "TypeScript",
+      "url": "https://github.com/claude-code-best/claude-code",
       "category": "AI Coding Tools",
       "sub_category": "",
       "trend_type": "rising_stars"
@@ -101,11 +101,11 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 1984
+      "count": 1989
     },
     {
       "category": "AI Coding Tools",
-      "count": 1280
+      "count": 1284
     },
     {
       "category": "LLM Frameworks",
@@ -113,7 +113,7 @@
     },
     {
       "category": "MCP",
-      "count": 764
+      "count": 766
     },
     {
       "category": "AI Agents",
@@ -121,11 +121,11 @@
     },
     {
       "category": "Local AI",
-      "count": 633
+      "count": 635
     },
     {
       "category": "RAG",
-      "count": 505
+      "count": 506
     },
     {
       "category": "AI Infrastructure",
