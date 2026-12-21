@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T19:53:12.586051+00:00",
+  "generated_at": "2026-12-21T01:03:55.294206+00:00",
   "overall_status": "warning",
   "checks": [
     {
       "name": "Data Freshness",
       "status": "healthy",
-      "last_snapshot": "2026-12-20T19:52:54.835235+00:00",
-      "last_score": "2026-12-20T19:52:55.339344+00:00",
+      "last_snapshot": "2026-12-21T01:03:37.849359+00:00",
+      "last_score": "2026-12-21T01:03:38.353267+00:00",
       "last_discovery": "2026-12-20T18:13:21.825260+00:00",
       "issues": []
     },
@@ -43,9 +43,9 @@
       "status": "healthy",
       "table_sizes": {
         "repositories": 7051,
-        "snapshots": 114794,
-        "scores": 114800,
-        "growth_metrics": 114794,
+        "snapshots": 115494,
+        "scores": 115500,
+        "growth_metrics": 115494,
         "ai_analysis": 7051
       },
       "issues": []
@@ -56,7 +56,7 @@
       "total_repos": 7051,
       "processed": 1203,
       "unprocessed": 5848,
-      "last_run": "2026-12-20T19:52:55.795856+00:00",
+      "last_run": "2026-12-21T01:03:38.792881+00:00",
       "issues": [
         "Only 17.1% of repos have processing signatures"
       ]
