@@ -2,13 +2,6 @@
   "full_name": "BaaRai/ARTEX",
   "snapshots": [
     {
-      "timestamp": "2026-11-28T18:06:08.363016+00:00",
-      "stars": 24392,
-      "forks": 9007,
-      "open_issues": 32,
-      "contributors": 70
-    },
-    {
       "timestamp": "2026-11-28T22:24:28.068033+00:00",
       "stars": 24590,
       "forks": 9081,
@@ -630,6 +623,13 @@
       "forks": 17511,
       "open_issues": 118,
       "contributors": 189
+    },
+    {
+      "timestamp": "2026-12-21T22:50:17.458862+00:00",
+      "stars": 48717,
+      "forks": 17548,
+      "open_issues": 117,
+      "contributors": 194
     }
   ],
   "scores": [
@@ -1492,6 +1492,13 @@
       "radar_score": 83.35,
       "impact": 97.83,
       "velocity": 82.66,
+      "health": 61.15
+    },
+    {
+      "timestamp": "2026-12-21T22:59:14.788675+00:00",
+      "radar_score": 83.35,
+      "impact": 97.84,
+      "velocity": 82.64,
       "health": 61.15
     }
   ],
@@ -2601,6 +2608,15 @@
       "stars_90d": 24478,
       "star_growth_rate_7d": 1173.142857142857,
       "star_growth_rate_30d": 1064.2608695652175,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-21T22:50:17.458862+00:00",
+      "stars_7d": 8337,
+      "stars_30d": 24325,
+      "stars_90d": 24325,
+      "star_growth_rate_7d": 1191.0,
+      "star_growth_rate_30d": 1057.608695652174,
       "freshness_score": 1.0
     }
   ]
