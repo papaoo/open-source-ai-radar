@@ -2,13 +2,6 @@
   "full_name": "bytedance/deer-flow",
   "snapshots": [
     {
-      "timestamp": "2026-11-27T19:24:41.640740+00:00",
-      "stars": 85877,
-      "forks": 12131,
-      "open_issues": 608,
-      "contributors": 693
-    },
-    {
       "timestamp": "2026-11-27T23:50:54.343167+00:00",
       "stars": 85880,
       "forks": 12131,
@@ -630,6 +623,13 @@
       "forks": 12326,
       "open_issues": 645,
       "contributors": 762
+    },
+    {
+      "timestamp": "2026-12-21T19:43:28.040877+00:00",
+      "stars": 86680,
+      "forks": 12331,
+      "open_issues": 644,
+      "contributors": 765
     }
   ],
   "scores": [
@@ -1748,6 +1748,13 @@
     },
     {
       "timestamp": "2026-12-21T11:47:55.274556+00:00",
+      "radar_score": 79.2,
+      "impact": 98.54,
+      "velocity": 68.14,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-21T19:54:38.345782+00:00",
       "radar_score": 79.2,
       "impact": 98.54,
       "velocity": 68.14,
@@ -3193,6 +3200,15 @@
       "stars_90d": 793,
       "star_growth_rate_7d": 36.42857142857143,
       "star_growth_rate_30d": 34.47826086956522,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-21T19:43:28.040877+00:00",
+      "stars_7d": 265,
+      "stars_30d": 803,
+      "stars_90d": 803,
+      "star_growth_rate_7d": 37.857142857142854,
+      "star_growth_rate_30d": 33.458333333333336,
       "freshness_score": 1.0
     }
   ]

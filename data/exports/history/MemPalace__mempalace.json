@@ -2,13 +2,6 @@
   "full_name": "MemPalace/mempalace",
   "snapshots": [
     {
-      "timestamp": "2026-11-25T14:01:41.576560+00:00",
-      "stars": 60695,
-      "forks": 7659,
-      "open_issues": 380,
-      "contributors": 184
-    },
-    {
       "timestamp": "2026-11-25T19:51:16.241608+00:00",
       "stars": 60695,
       "forks": 7660,
@@ -629,6 +622,13 @@
       "stars": 61060,
       "forks": 7693,
       "open_issues": 304,
+      "contributors": 223
+    },
+    {
+      "timestamp": "2026-12-21T19:44:31.834102+00:00",
+      "stars": 61064,
+      "forks": 7697,
+      "open_issues": 305,
       "contributors": 223
     }
   ],
@@ -1639,6 +1639,13 @@
       "radar_score": 79.83,
       "impact": 97.77,
       "velocity": 70.81,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-21T19:54:38.345782+00:00",
+      "radar_score": 79.83,
+      "impact": 97.78,
+      "velocity": 70.82,
       "health": 63.75
     }
   ],
@@ -2937,6 +2944,15 @@
       "stars_90d": 373,
       "star_growth_rate_7d": 19.0,
       "star_growth_rate_30d": 14.346153846153847,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-21T19:44:31.834102+00:00",
+      "stars_7d": 133,
+      "stars_30d": 369,
+      "stars_90d": 369,
+      "star_growth_rate_7d": 19.0,
+      "star_growth_rate_30d": 14.192307692307692,
       "freshness_score": 1.0
     }
   ]

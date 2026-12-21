@@ -2,13 +2,6 @@
   "full_name": "LibreChat-AI/LibreChat",
   "snapshots": [
     {
-      "timestamp": "2026-11-28T12:50:33.345125+00:00",
-      "stars": 47609,
-      "forks": 9822,
-      "open_issues": 580,
-      "contributors": 475
-    },
-    {
       "timestamp": "2026-11-28T18:02:49.704344+00:00",
       "stars": 47617,
       "forks": 9828,
@@ -629,6 +622,13 @@
       "stars": 48426,
       "forks": 9991,
       "open_issues": 556,
+      "contributors": 514
+    },
+    {
+      "timestamp": "2026-12-21T19:45:08.177614+00:00",
+      "stars": 48436,
+      "forks": 9989,
+      "open_issues": 555,
       "contributors": 514
     }
   ],
@@ -1792,6 +1792,13 @@
       "timestamp": "2026-12-21T11:47:55.274556+00:00",
       "radar_score": 79.36,
       "impact": 97.3,
+      "velocity": 70.01,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-21T19:54:38.345782+00:00",
+      "radar_score": 79.36,
+      "impact": 97.29,
       "velocity": 70.01,
       "health": 63.75
     }
@@ -3289,6 +3296,15 @@
       "stars_90d": 833,
       "star_growth_rate_7d": 37.142857142857146,
       "star_growth_rate_30d": 36.21739130434783,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-21T19:45:08.177614+00:00",
+      "stars_7d": 257,
+      "stars_30d": 827,
+      "stars_90d": 827,
+      "star_growth_rate_7d": 36.714285714285715,
+      "star_growth_rate_30d": 35.95652173913044,
       "freshness_score": 1.0
     }
   ]
