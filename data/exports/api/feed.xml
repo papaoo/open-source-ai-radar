@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:08:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:46:48 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -37,7 +37,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-22T02:32:31Z</pubDate>
+      <pubDate>2026-12-22T07:30:23Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -53,7 +53,7 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-22T02:48:23Z</pubDate>
+      <pubDate>2026-12-22T07:32:03Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -61,7 +61,7 @@
       <link>https://github.com/wrong-nebula/sculta</link>
       <description>A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</description>
       <category>MCP</category>
-      <pubDate>2026-12-22T02:46:35Z</pubDate>
+      <pubDate>2026-12-22T06:21:21Z</pubDate>
       <guid>https://github.com/wrong-nebula/sculta</guid>
     </item>
     <item>
@@ -69,7 +69,7 @@
       <link>https://github.com/alesha-pro/llm.asm</link>
       <description>Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-21T21:38:40Z</pubDate>
+      <pubDate>2026-12-22T03:44:34Z</pubDate>
       <guid>https://github.com/alesha-pro/llm.asm</guid>
     </item>
     <item>
@@ -77,7 +77,7 @@
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-22T02:30:13Z</pubDate>
+      <pubDate>2026-12-22T08:37:58Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
@@ -85,7 +85,7 @@
       <link>https://github.com/nexu-io/opengame</link>
       <description>The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-22T03:07:39Z</pubDate>
+      <pubDate>2026-12-22T08:35:51Z</pubDate>
       <guid>https://github.com/nexu-io/opengame</guid>
     </item>
     <item>
@@ -93,7 +93,7 @@
       <link>https://github.com/saadkamal/opensky</link>
       <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-22T02:46:56Z</pubDate>
+      <pubDate>2026-12-22T08:34:11Z</pubDate>
       <guid>https://github.com/saadkamal/opensky</guid>
     </item>
     <item>
@@ -101,7 +101,7 @@
       <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
       <description>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-22T02:08:32Z</pubDate>
+      <pubDate>2026-12-22T06:01:42Z</pubDate>
       <guid>https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
     </item>
     <item>
@@ -109,7 +109,7 @@
       <link>https://github.com/jesdga95/basalt</link>
       <description>Local inference engine optimized for NVIDIA Blackwell</description>
       <category>Local AI</category>
-      <pubDate>2026-12-22T01:28:13Z</pubDate>
+      <pubDate>2026-12-22T08:20:10Z</pubDate>
       <guid>https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
@@ -117,7 +117,7 @@
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-22T03:01:32Z</pubDate>
+      <pubDate>2026-12-22T08:41:16Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -125,7 +125,7 @@
       <link>https://github.com/simbasjungles/free-my-tv</link>
       <description>A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-22T01:35:13Z</pubDate>
+      <pubDate>2026-12-22T05:42:06Z</pubDate>
       <guid>https://github.com/simbasjungles/free-my-tv</guid>
     </item>
     <item>
@@ -133,7 +133,7 @@
       <link>https://github.com/n8n-io/nod</link>
       <description>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By </description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-22T01:02:59Z</pubDate>
+      <pubDate>2026-12-22T08:19:17Z</pubDate>
       <guid>https://github.com/n8n-io/nod</guid>
     </item>
     <item>
@@ -165,7 +165,7 @@
       <link>https://github.com/yetone/magpie</link>
       <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
       <category>AI Coding Tools</category>
-      <pubDate>2026-12-21T17:41:21Z</pubDate>
+      <pubDate>2026-12-22T08:18:54Z</pubDate>
       <guid>https://github.com/yetone/magpie</guid>
     </item>
   </channel>
