@@ -2,13 +2,6 @@
   "full_name": "nexu-io/open-design",
   "snapshots": [
     {
-      "timestamp": "2026-11-29T13:04:37.801002+00:00",
-      "stars": 110127,
-      "forks": 12427,
-      "open_issues": 562,
-      "contributors": 476
-    },
-    {
       "timestamp": "2026-11-29T18:35:24.139197+00:00",
       "stars": 110179,
       "forks": 12431,
@@ -627,6 +620,13 @@
     {
       "timestamp": "2026-12-22T11:08:18.173334+00:00",
       "stars": 113086,
+      "forks": 12662,
+      "open_issues": 576,
+      "contributors": 478
+    },
+    {
+      "timestamp": "2026-12-22T17:27:11.363812+00:00",
+      "stars": 113113,
       "forks": 12662,
       "open_issues": 576,
       "contributors": 478
@@ -1818,6 +1818,13 @@
     },
     {
       "timestamp": "2026-12-22T11:18:43.599134+00:00",
+      "radar_score": 80.18,
+      "impact": 98.76,
+      "velocity": 70.69,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-22T17:38:15.226056+00:00",
       "radar_score": 80.18,
       "impact": 98.76,
       "velocity": 70.69,
@@ -3353,6 +3360,15 @@
       "stars_90d": 3031,
       "star_growth_rate_7d": 120.57142857142857,
       "star_growth_rate_30d": 131.7826086956522,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-22T17:27:11.363812+00:00",
+      "stars_7d": 871,
+      "stars_30d": 2986,
+      "stars_90d": 2986,
+      "star_growth_rate_7d": 124.42857142857143,
+      "star_growth_rate_30d": 129.82608695652175,
       "freshness_score": 1.0
     }
   ]
