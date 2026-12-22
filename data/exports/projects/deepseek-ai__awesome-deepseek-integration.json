@@ -4,7 +4,10 @@
   "description": "Integrate the DeepSeek API into popular software",
   "language": null,
   "license": "CC0-1.0",
-  "topics": [],
+  "topics": [
+    "awesome",
+    "deepseek"
+  ],
   "stars": 40239,
   "forks": 4412,
   "open_issues": 46,
@@ -14,10 +17,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/deepseek-ai.png",
   "radar_score": 70.61,
-  "impact": 96.71,
+  "impact": 96.72,
   "velocity": 53.58,
   "health": 52.68,
-  "global_percentile": 22.14,
+  "global_percentile": 24.71,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "Integrate the DeepSeek API into popular software",
@@ -32,5 +35,5 @@
   "forks_30d": 48,
   "days_since_last_push": 39,
   "freshness_score": 0.6770568744981647,
-  "snapshot_count": 144
+  "snapshot_count": 145
 }
