@@ -4,7 +4,17 @@
   "description": "Unified framework for building enterprise RAG pipelines with small, specialized models",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "parsing",
+    "retrieval-augmented-generation",
+    "agents",
+    "generative-ai-tools",
+    "llamacpp",
+    "llm",
+    "small-specialized-models",
+    "onnx",
+    "openvino"
+  ],
   "stars": 14826,
   "forks": 2912,
   "open_issues": 73,
@@ -17,7 +27,7 @@
   "impact": 90.4,
   "velocity": 50.98,
   "health": 46.17,
-  "global_percentile": 7.86,
+  "global_percentile": 8.43,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "Unified framework for building enterprise RAG pipelines with small, specialized models",
@@ -28,9 +38,9 @@
   "star_growth_rate_7d": 1.1666666666666667,
   "star_growth_rate_30d": 0.2,
   "star_growth_acceleration": 5.833333333333333,
-  "forks_7d": -1,
-  "forks_30d": -7,
+  "forks_7d": -2,
+  "forks_30d": -8,
   "days_since_last_push": 81,
   "freshness_score": 0.4448580662229411,
-  "snapshot_count": 58
+  "snapshot_count": 59
 }
