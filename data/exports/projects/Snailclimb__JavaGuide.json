@@ -1,7 +1,7 @@
 {
   "full_name": "Snailclimb/JavaGuide",
   "url": "https://github.com/Snailclimb/JavaGuide",
-  "description": "后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。",
+  "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
   "language": "JavaScript",
   "license": "Apache-2.0",
   "topics": [
@@ -19,7 +19,7 @@
     "ai",
     "deepseek"
   ],
-  "stars": 159947,
+  "stars": 159950,
   "forks": 46049,
   "open_issues": 8,
   "watchers": 4446,
@@ -31,20 +31,20 @@
   "impact": 99.76,
   "velocity": 67.03,
   "health": 55.75,
-  "global_percentile": 79.0,
+  "global_percentile": 80.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
   "maturity": "Unknown",
-  "stars_7d": 64,
-  "stars_30d": 266,
-  "stars_90d": 266,
-  "star_growth_rate_7d": 9.142857142857142,
-  "star_growth_rate_30d": 10.23076923076923,
-  "star_growth_acceleration": 0.8936627282491945,
+  "stars_7d": 67,
+  "stars_30d": 264,
+  "stars_90d": 264,
+  "star_growth_rate_7d": 9.571428571428571,
+  "star_growth_rate_30d": 10.153846153846153,
+  "star_growth_acceleration": 0.9426406926406926,
   "forks_7d": -10,
-  "forks_30d": -39,
+  "forks_30d": -37,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 145
+  "snapshot_count": 146
 }
