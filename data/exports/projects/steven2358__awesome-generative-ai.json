@@ -4,7 +4,16 @@
   "description": "A curated list of modern Generative Artificial Intelligence projects and services",
   "language": null,
   "license": "CC0-1.0",
-  "topics": [],
+  "topics": [
+    "ai",
+    "artificial-intelligence",
+    "awesome-list",
+    "generative-ai",
+    "generative-art",
+    "large-language-models",
+    "llm",
+    "awesome"
+  ],
   "stars": 12919,
   "forks": 2921,
   "open_issues": 54,
@@ -13,11 +22,11 @@
   "pushed_at": "2026-12-19T22:58:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/steven2358.png",
-  "radar_score": 72.75,
-  "impact": 91.79,
-  "velocity": 58.21,
+  "radar_score": 72.8,
+  "impact": 91.88,
+  "velocity": 58.24,
   "health": 62.65,
-  "global_percentile": 35.14,
+  "global_percentile": 36.29,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "A curated list of modern Generative Artificial Intelligence projects and services",
@@ -32,5 +41,5 @@
   "forks_30d": 66,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 126
+  "snapshot_count": 127
 }

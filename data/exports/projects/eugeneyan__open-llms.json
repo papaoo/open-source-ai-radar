@@ -4,7 +4,12 @@
   "description": "📋 A list of open LLMs available for commercial use.",
   "language": null,
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "commercial",
+    "large-language-models",
+    "llm",
+    "llms"
+  ],
   "stars": 12889,
   "forks": 988,
   "open_issues": 8,
@@ -13,11 +18,11 @@
   "pushed_at": "2025-02-13T06:37:12Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/eugeneyan.png",
-  "radar_score": 58.06,
-  "impact": 90.29,
-  "velocity": 38.88,
+  "radar_score": 58.12,
+  "impact": 90.39,
+  "velocity": 38.94,
   "health": 33.35,
-  "global_percentile": 0.29,
+  "global_percentile": 0.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "📋 A list of open LLMs available for commercial use.",
@@ -32,5 +37,5 @@
   "forks_30d": 3,
   "days_since_last_push": 678,
   "freshness_score": 0.0011362748983197658,
-  "snapshot_count": 52
+  "snapshot_count": 53
 }

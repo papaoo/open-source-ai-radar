@@ -4,8 +4,13 @@
   "description": "",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
-  "stars": 28665,
+  "topics": [
+    "agent-skills",
+    "claude-skills",
+    "codex-skills",
+    "openclaw-skills"
+  ],
+  "stars": 28664,
   "forks": 3097,
   "open_issues": 3,
   "watchers": 112,
@@ -13,11 +18,11 @@
   "pushed_at": "2026-11-20T05:47:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/JimLiu.png",
-  "radar_score": 67.75,
-  "impact": 93.81,
-  "velocity": 51.65,
+  "radar_score": 67.79,
+  "impact": 93.87,
+  "velocity": 51.72,
   "health": 48.59,
-  "global_percentile": 13.57,
+  "global_percentile": 16.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "",
@@ -32,5 +37,5 @@
   "forks_30d": 76,
   "days_since_last_push": 33,
   "freshness_score": 0.7189237334319262,
-  "snapshot_count": 153
+  "snapshot_count": 154
 }

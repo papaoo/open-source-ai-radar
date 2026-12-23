@@ -4,7 +4,15 @@
   "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "react",
+    "wiki",
+    "nodejs",
+    "mobx",
+    "slack",
+    "javascript",
+    "docker"
+  ],
   "stars": 41669,
   "forks": 3740,
   "open_issues": 29,
@@ -13,11 +21,11 @@
   "pushed_at": "2026-12-23T16:26:33Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/outline.png",
-  "radar_score": 72.12,
-  "impact": 96.3,
-  "velocity": 56.48,
+  "radar_score": 72.15,
+  "impact": 96.34,
+  "velocity": 56.51,
   "health": 55.35,
-  "global_percentile": 31.14,
+  "global_percentile": 32.0,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
@@ -29,8 +37,8 @@
   "star_growth_rate_30d": 10.56,
   "star_growth_acceleration": 1.1634199134199135,
   "forks_7d": 20,
-  "forks_30d": 60,
+  "forks_30d": 58,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 160
+  "snapshot_count": 161
 }
