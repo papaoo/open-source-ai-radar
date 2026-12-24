@@ -1,11 +1,11 @@
 {
   "full_name": "Johnson-Durui/Companion-Space",
   "url": "https://github.com/Johnson-Durui/Companion-Space",
-  "description": "把你看不懂的那一页，交给一位会画图、会追问、会记得你哪里没懂的老师。装在自己的电脑上。 | Hand the page you are stuck on to a teacher who draws, asks back, and remembers what you did not get. Runs on your own computer.",
+  "description": "本地一对一 AI 白板伴学软件（伴学空间）：拖入书页或 PDF 划句开讲，在交互白板边画边追问、定位概念误解并按 FSRS 安排间隔复习；支持本地 CLI 订阅与 Ollama。 | Local 1-on-1 AI whiteboard tutoring & spaced-review app: drop a page or PDF to unpack misconceptions on an interactive whiteboard, schedule FSRS review, and use local CLI/Ollama.",
   "language": "Python",
   "license": "Apache-2.0",
   "topics": [],
-  "stars": 1001,
+  "stars": 1002,
   "forks": 116,
   "open_issues": 0,
   "watchers": 55,
