@@ -2,13 +2,6 @@
   "full_name": "ccch1mneyyy/dsh-Go",
   "snapshots": [
     {
-      "timestamp": "2026-11-30T15:05:06.041306+00:00",
-      "stars": 35039,
-      "forks": 1690,
-      "open_issues": 1144,
-      "contributors": 5
-    },
-    {
       "timestamp": "2026-11-30T23:15:35.676398+00:00",
       "stars": 35209,
       "forks": 1694,
@@ -629,6 +622,13 @@
       "stars": 71276,
       "forks": 2685,
       "open_issues": 2016,
+      "contributors": 5
+    },
+    {
+      "timestamp": "2026-12-24T02:05:13.709438+00:00",
+      "stars": 71975,
+      "forks": 2779,
+      "open_issues": 2029,
       "contributors": 5
     }
   ],
@@ -1856,6 +1856,13 @@
       "radar_score": 79.2,
       "impact": 95.98,
       "velocity": 74.32,
+      "health": 59.2
+    },
+    {
+      "timestamp": "2026-12-24T02:14:54.604423+00:00",
+      "radar_score": 79.25,
+      "impact": 96.08,
+      "velocity": 74.35,
       "health": 59.2
     }
   ],
@@ -3424,6 +3431,15 @@
       "stars_90d": 36616,
       "star_growth_rate_7d": 2078.4285714285716,
       "star_growth_rate_30d": 1592.0,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T02:05:13.709438+00:00",
+      "stars_7d": 14693,
+      "stars_30d": 36936,
+      "stars_90d": 36936,
+      "star_growth_rate_7d": 2099.0,
+      "star_growth_rate_30d": 1605.9130434782608,
       "freshness_score": 1.0
     }
   ]

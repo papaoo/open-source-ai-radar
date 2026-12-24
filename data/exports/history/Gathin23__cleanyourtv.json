@@ -2,13 +2,6 @@
   "full_name": "Gathin23/cleanyourtv",
   "snapshots": [
     {
-      "timestamp": "2026-12-01T06:20:11.130526+00:00",
-      "stars": 62256,
-      "forks": 8243,
-      "open_issues": 99,
-      "contributors": 1224
-    },
-    {
       "timestamp": "2026-12-01T10:20:24.167740+00:00",
       "stars": 62301,
       "forks": 8248,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-23T21:00:57.714710+00:00",
       "stars": 66292,
       "forks": 8837,
+      "open_issues": 78,
+      "contributors": 1318
+    },
+    {
+      "timestamp": "2026-12-24T02:05:22.674547+00:00",
+      "stars": 66327,
+      "forks": 8845,
       "open_issues": 78,
       "contributors": 1318
     }
@@ -1860,6 +1860,13 @@
     },
     {
       "timestamp": "2026-12-23T21:10:37.012202+00:00",
+      "radar_score": 79.86,
+      "impact": 97.46,
+      "velocity": 73.91,
+      "health": 60.01
+    },
+    {
+      "timestamp": "2026-12-24T02:14:54.604423+00:00",
       "radar_score": 79.86,
       "impact": 97.46,
       "velocity": 73.91,
@@ -3449,6 +3456,15 @@
       "stars_90d": 4091,
       "star_growth_rate_7d": 184.42857142857142,
       "star_growth_rate_30d": 185.95454545454547,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2026-12-24T02:05:22.674547+00:00",
+      "stars_7d": 1299,
+      "stars_30d": 4071,
+      "stars_90d": 4071,
+      "star_growth_rate_7d": 185.57142857142858,
+      "star_growth_rate_30d": 185.04545454545453,
       "freshness_score": 0.9801986733067553
     }
   ]
