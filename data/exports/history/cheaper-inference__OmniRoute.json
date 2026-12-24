@@ -2,13 +2,6 @@
   "full_name": "cheaper-inference/OmniRoute",
   "snapshots": [
     {
-      "timestamp": "2026-12-02T07:39:44.930963+00:00",
-      "stars": 91714,
-      "forks": 14374,
-      "open_issues": 367,
-      "contributors": 1099
-    },
-    {
       "timestamp": "2026-12-02T13:24:25.195212+00:00",
       "stars": 91766,
       "forks": 14385,
@@ -630,6 +623,13 @@
       "forks": 15382,
       "open_issues": 187,
       "contributors": 1218
+    },
+    {
+      "timestamp": "2026-12-24T20:58:14.717076+00:00",
+      "stars": 96138,
+      "forks": 15390,
+      "open_issues": 184,
+      "contributors": 1219
     }
   ],
   "scores": [
@@ -1884,6 +1884,13 @@
       "radar_score": 80.57,
       "impact": 99.03,
       "velocity": 71.48,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-24T21:08:59.152250+00:00",
+      "radar_score": 80.57,
+      "impact": 99.03,
+      "velocity": 71.47,
       "health": 63.75
     }
   ],
@@ -3497,6 +3504,15 @@
       "stars_90d": 4425,
       "star_growth_rate_7d": 232.28571428571428,
       "star_growth_rate_30d": 201.13636363636363,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T20:58:14.717076+00:00",
+      "stars_7d": 1652,
+      "stars_30d": 4424,
+      "stars_90d": 4424,
+      "star_growth_rate_7d": 236.0,
+      "star_growth_rate_30d": 201.0909090909091,
       "freshness_score": 1.0
     }
   ]

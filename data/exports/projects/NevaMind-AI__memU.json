@@ -4,7 +4,18 @@
   "description": "Personal memory across agents",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "mcp",
+    "memory",
+    "sandbox",
+    "agent-memory",
+    "claude-skills",
+    "skills",
+    "openclaw",
+    "openclaw-skills",
+    "harness",
+    "loop-engineering"
+  ],
   "stars": 14689,
   "forks": 1114,
   "open_issues": 98,
@@ -13,9 +24,9 @@
   "pushed_at": "2026-12-22T09:38:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NevaMind-AI.png",
-  "radar_score": 72.77,
-  "impact": 89.0,
-  "velocity": 63.34,
+  "radar_score": 72.79,
+  "impact": 89.03,
+  "velocity": 63.35,
   "health": 60.01,
   "global_percentile": 36.14,
   "category": "Uncategorized",
@@ -24,7 +35,7 @@
   "maturity": "Unknown",
   "stars_7d": 8,
   "stars_30d": 55,
-  "stars_90d": 62,
+  "stars_90d": 61,
   "star_growth_rate_7d": 1.1428571428571428,
   "star_growth_rate_30d": 1.8333333333333333,
   "star_growth_acceleration": 0.6233766233766234,
@@ -32,5 +43,5 @@
   "forks_30d": 11,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 114
+  "snapshot_count": 115
 }
