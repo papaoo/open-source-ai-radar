@@ -2,13 +2,6 @@
   "full_name": "multica-ai/multica",
   "snapshots": [
     {
-      "timestamp": "2026-12-01T06:20:27.067698+00:00",
-      "stars": 58572,
-      "forks": 7709,
-      "open_issues": 1134,
-      "contributors": 448
-    },
-    {
       "timestamp": "2026-12-01T10:20:39.308768+00:00",
       "stars": 58626,
       "forks": 7716,
@@ -630,6 +623,13 @@
       "forks": 8076,
       "open_issues": 1253,
       "contributors": 525
+    },
+    {
+      "timestamp": "2026-12-24T11:16:54.797773+00:00",
+      "stars": 61614,
+      "forks": 8096,
+      "open_issues": 1246,
+      "contributors": 528
     }
   ],
   "scores": [
@@ -1856,6 +1856,13 @@
       "radar_score": 79.15,
       "impact": 97.35,
       "velocity": 71.48,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-24T11:25:58.785927+00:00",
+      "radar_score": 79.17,
+      "impact": 97.39,
+      "velocity": 71.49,
       "health": 60.75
     }
   ],
@@ -3433,6 +3440,15 @@
       "stars_90d": 3024,
       "star_growth_rate_7d": 133.28571428571428,
       "star_growth_rate_30d": 131.47826086956522,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T11:16:54.797773+00:00",
+      "stars_7d": 949,
+      "stars_30d": 3042,
+      "stars_90d": 3042,
+      "star_growth_rate_7d": 135.57142857142858,
+      "star_growth_rate_30d": 132.2608695652174,
       "freshness_score": 1.0
     }
   ]
