@@ -2,34 +2,6 @@
   "full_name": "BerriAI/litellm",
   "snapshots": [
     {
-      "timestamp": "2026-12-01T10:20:17.895182+00:00",
-      "stars": 64240,
-      "forks": 13706,
-      "open_issues": 1426,
-      "contributors": 2163
-    },
-    {
-      "timestamp": "2026-12-01T22:23:28.366427+00:00",
-      "stars": 64272,
-      "forks": 13726,
-      "open_issues": 1430,
-      "contributors": 2167
-    },
-    {
-      "timestamp": "2026-12-02T07:40:45.884675+00:00",
-      "stars": 64298,
-      "forks": 13732,
-      "open_issues": 1418,
-      "contributors": 2168
-    },
-    {
-      "timestamp": "2026-12-02T13:25:32.925063+00:00",
-      "stars": 64328,
-      "forks": 13740,
-      "open_issues": 1424,
-      "contributors": 2169
-    },
-    {
       "timestamp": "2026-12-02T17:10:16.397073+00:00",
       "stars": 64348,
       "forks": 13748,
@@ -630,6 +602,34 @@
       "forks": 14347,
       "open_issues": 1132,
       "contributors": 2397
+    },
+    {
+      "timestamp": "2026-12-24T11:16:45.255244+00:00",
+      "stars": 65658,
+      "forks": 14357,
+      "open_issues": 1138,
+      "contributors": 2398
+    },
+    {
+      "timestamp": "2026-12-24T17:07:24.645368+00:00",
+      "stars": 65728,
+      "forks": 14375,
+      "open_issues": 1144,
+      "contributors": 2400
+    },
+    {
+      "timestamp": "2026-12-24T20:59:17.305957+00:00",
+      "stars": 65760,
+      "forks": 14377,
+      "open_issues": 1135,
+      "contributors": 2409
+    },
+    {
+      "timestamp": "2026-12-25T02:00:51.370538+00:00",
+      "stars": 65792,
+      "forks": 14382,
+      "open_issues": 1134,
+      "contributors": 2411
     }
   ],
   "scores": [
@@ -1869,6 +1869,34 @@
       "timestamp": "2026-12-24T02:14:54.604423+00:00",
       "radar_score": 79.09,
       "impact": 97.98,
+      "velocity": 70.59,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-24T11:25:58.785927+00:00",
+      "radar_score": 79.09,
+      "impact": 98.0,
+      "velocity": 70.59,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-24T17:17:22.627076+00:00",
+      "radar_score": 79.09,
+      "impact": 98.0,
+      "velocity": 70.59,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-24T21:08:59.152250+00:00",
+      "radar_score": 79.1,
+      "impact": 98.0,
+      "velocity": 70.59,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-25T02:10:04.331249+00:00",
+      "radar_score": 79.1,
+      "impact": 98.01,
       "velocity": 70.59,
       "health": 60.75
     }
@@ -3465,6 +3493,42 @@
       "stars_90d": 1406,
       "star_growth_rate_7d": 73.42857142857143,
       "star_growth_rate_30d": 63.90909090909091,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T11:16:45.255244+00:00",
+      "stars_7d": 511,
+      "stars_30d": 1418,
+      "stars_90d": 1418,
+      "star_growth_rate_7d": 73.0,
+      "star_growth_rate_30d": 61.65217391304348,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T17:07:24.645368+00:00",
+      "stars_7d": 574,
+      "stars_30d": 1456,
+      "stars_90d": 1456,
+      "star_growth_rate_7d": 82.0,
+      "star_growth_rate_30d": 66.18181818181819,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-24T20:59:17.305957+00:00",
+      "stars_7d": 603,
+      "stars_30d": 1462,
+      "stars_90d": 1462,
+      "star_growth_rate_7d": 86.14285714285714,
+      "star_growth_rate_30d": 66.45454545454545,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-25T02:00:51.370538+00:00",
+      "stars_7d": 598,
+      "stars_30d": 1464,
+      "stars_90d": 1464,
+      "star_growth_rate_7d": 85.42857142857143,
+      "star_growth_rate_30d": 66.54545454545455,
       "freshness_score": 1.0
     }
   ]
