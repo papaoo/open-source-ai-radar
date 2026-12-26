@@ -2,13 +2,6 @@
   "full_name": "earendil-works/pi",
   "snapshots": [
     {
-      "timestamp": "2026-12-04T10:52:53.292330+00:00",
-      "stars": 125576,
-      "forks": 16265,
-      "open_issues": 279,
-      "contributors": 319
-    },
-    {
       "timestamp": "2026-12-04T18:49:05.150813+00:00",
       "stars": 125610,
       "forks": 16275,
@@ -629,6 +622,13 @@
       "stars": 129795,
       "forks": 16891,
       "open_issues": 285,
+      "contributors": 322
+    },
+    {
+      "timestamp": "2026-12-26T19:49:08.325724+00:00",
+      "stars": 129821,
+      "forks": 16893,
+      "open_issues": 287,
       "contributors": 322
     }
   ],
@@ -1937,6 +1937,13 @@
     },
     {
       "timestamp": "2026-12-26T16:15:56.356945+00:00",
+      "radar_score": 79.15,
+      "impact": 99.06,
+      "velocity": 67.39,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-26T20:00:18.017350+00:00",
       "radar_score": 79.15,
       "impact": 99.06,
       "velocity": 67.39,
@@ -3625,6 +3632,15 @@
       "stars_90d": 4279,
       "star_growth_rate_7d": 305.2857142857143,
       "star_growth_rate_30d": 194.5,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-26T19:49:08.325724+00:00",
+      "stars_7d": 2144,
+      "stars_30d": 4245,
+      "stars_90d": 4245,
+      "star_growth_rate_7d": 306.2857142857143,
+      "star_growth_rate_30d": 192.95454545454547,
       "freshness_score": 1.0
     }
   ]
