@@ -2,13 +2,6 @@
   "full_name": "huggingface/transformers",
   "snapshots": [
     {
-      "timestamp": "2026-12-03T17:40:00.054414+00:00",
-      "stars": 169579,
-      "forks": 35379,
-      "open_issues": 406,
-      "contributors": 4129
-    },
-    {
       "timestamp": "2026-12-03T21:16:33.099945+00:00",
       "stars": 169585,
       "forks": 35381,
@@ -629,6 +622,13 @@
       "stars": 170293,
       "forks": 35603,
       "open_issues": 344,
+      "contributors": 4190
+    },
+    {
+      "timestamp": "2026-12-26T10:51:40.598288+00:00",
+      "stars": 170321,
+      "forks": 35603,
+      "open_issues": 348,
       "contributors": 4190
     }
   ],
@@ -1919,6 +1919,13 @@
       "radar_score": 80.3,
       "impact": 99.75,
       "velocity": 69.88,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-26T11:02:28.637200+00:00",
+      "radar_score": 80.3,
+      "impact": 99.76,
+      "velocity": 69.89,
       "health": 63.75
     }
   ],
@@ -3577,6 +3584,15 @@
       "stars_90d": 727,
       "star_growth_rate_7d": 42.0,
       "star_growth_rate_30d": 33.04545454545455,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-26T10:51:40.598288+00:00",
+      "stars_7d": 318,
+      "stars_30d": 742,
+      "stars_90d": 742,
+      "star_growth_rate_7d": 45.42857142857143,
+      "star_growth_rate_30d": 33.72727272727273,
       "freshness_score": 1.0
     }
   ]

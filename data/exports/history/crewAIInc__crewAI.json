@@ -2,20 +2,6 @@
   "full_name": "crewAIInc/crewAI",
   "snapshots": [
     {
-      "timestamp": "2026-12-02T13:25:44.014129+00:00",
-      "stars": 61434,
-      "forks": 9366,
-      "open_issues": 462,
-      "contributors": 409
-    },
-    {
-      "timestamp": "2026-12-02T17:10:25.931532+00:00",
-      "stars": 61441,
-      "forks": 9367,
-      "open_issues": 470,
-      "contributors": 409
-    },
-    {
       "timestamp": "2026-12-03T03:34:20.529441+00:00",
       "stars": 61451,
       "forks": 9372,
@@ -629,6 +615,20 @@
       "stars": 62257,
       "forks": 9653,
       "open_issues": 640,
+      "contributors": 443
+    },
+    {
+      "timestamp": "2026-12-26T01:57:19.683447+00:00",
+      "stars": 62258,
+      "forks": 9654,
+      "open_issues": 644,
+      "contributors": 443
+    },
+    {
+      "timestamp": "2026-12-26T10:53:36.452807+00:00",
+      "stars": 62262,
+      "forks": 9659,
+      "open_issues": 663,
       "contributors": 443
     }
   ],
@@ -1884,6 +1884,20 @@
       "radar_score": 79.18,
       "impact": 98.16,
       "velocity": 68.52,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-26T02:06:27.108217+00:00",
+      "radar_score": 79.09,
+      "impact": 98.16,
+      "velocity": 68.53,
+      "health": 63.38
+    },
+    {
+      "timestamp": "2026-12-26T11:02:28.637200+00:00",
+      "radar_score": 79.19,
+      "impact": 98.16,
+      "velocity": 68.54,
       "health": 63.75
     }
   ],
@@ -3497,6 +3511,24 @@
       "stars_90d": 834,
       "star_growth_rate_7d": 37.0,
       "star_growth_rate_30d": 36.26086956521739,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-26T01:57:19.683447+00:00",
+      "stars_7d": 249,
+      "stars_30d": 824,
+      "stars_90d": 824,
+      "star_growth_rate_7d": 35.57142857142857,
+      "star_growth_rate_30d": 35.82608695652174,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-26T10:53:36.452807+00:00",
+      "stars_7d": 243,
+      "stars_30d": 821,
+      "stars_90d": 821,
+      "star_growth_rate_7d": 34.714285714285715,
+      "star_growth_rate_30d": 35.69565217391305,
       "freshness_score": 1.0
     }
   ]
