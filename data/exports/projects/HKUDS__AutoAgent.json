@@ -4,7 +4,10 @@
   "description": "\"AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework\"",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agent",
+    "llms"
+  ],
   "stars": 9848,
   "forks": 1360,
   "open_issues": 55,
@@ -15,9 +18,9 @@
   "owner_avatar": "https://github.com/HKUDS.png",
   "radar_score": 61.75,
   "impact": 88.84,
-  "velocity": 47.2,
+  "velocity": 47.18,
   "health": 38.79,
-  "global_percentile": 5.14,
+  "global_percentile": 2.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "\"AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework\"",
@@ -26,11 +29,11 @@
   "stars_30d": 8,
   "stars_90d": 8,
   "star_growth_rate_7d": -1.0,
-  "star_growth_rate_30d": 0.34782608695652173,
-  "star_growth_acceleration": -2.875,
+  "star_growth_rate_30d": 0.3333333333333333,
+  "star_growth_acceleration": -3.0,
   "forks_7d": -4,
   "forks_30d": 0,
-  "days_since_last_push": 435,
-  "freshness_score": 0.012906812580479862,
-  "snapshot_count": 47
+  "days_since_last_push": 436,
+  "freshness_score": 0.01277838764953576,
+  "snapshot_count": 48
 }
