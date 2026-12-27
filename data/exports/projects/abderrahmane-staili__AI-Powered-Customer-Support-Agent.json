@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "RAG",
+  "sub_category": "vector database",
+  "summary": "Multimodal AI-powered customer support agent built with n8n, Telegram, OpenAI, RAG, PostgreSQL, and pgvector. Supports text, voice transcription, image analysis, document ingestion, semantic search, conversational memory, and automated customer support.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

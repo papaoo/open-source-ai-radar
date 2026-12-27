@@ -2,13 +2,6 @@
   "full_name": "BerriAI/litellm",
   "snapshots": [
     {
-      "timestamp": "2026-12-05T13:04:26.927755+00:00",
-      "stars": 64527,
-      "forks": 13833,
-      "open_issues": 1433,
-      "contributors": 2182
-    },
-    {
       "timestamp": "2026-12-05T18:42:41.375125+00:00",
       "stars": 64536,
       "forks": 13836,
@@ -630,6 +623,13 @@
       "forks": 14463,
       "open_issues": 1145,
       "contributors": 2416
+    },
+    {
+      "timestamp": "2026-12-27T20:18:05.954441+00:00",
+      "stars": 66231,
+      "forks": 14464,
+      "open_issues": 1145,
+      "contributors": 2417
     }
   ],
   "scores": [
@@ -1967,6 +1967,13 @@
       "timestamp": "2026-12-27T17:01:49.868822+00:00",
       "radar_score": 79.11,
       "impact": 98.03,
+      "velocity": 70.59,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-27T20:26:55.709082+00:00",
+      "radar_score": 79.11,
+      "impact": 98.04,
       "velocity": 70.59,
       "health": 60.75
     }
@@ -3689,6 +3696,15 @@
       "stars_90d": 1711,
       "star_growth_rate_7d": 127.71428571428571,
       "star_growth_rate_30d": 77.77272727272727,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-27T20:18:05.954441+00:00",
+      "stars_7d": 890,
+      "stars_30d": 1704,
+      "stars_90d": 1704,
+      "star_growth_rate_7d": 127.14285714285714,
+      "star_growth_rate_30d": 77.45454545454545,
       "freshness_score": 1.0
     }
   ]

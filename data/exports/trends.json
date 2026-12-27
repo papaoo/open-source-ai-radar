@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:48:23.433111+00:00",
+  "generated_at": "2026-12-27T20:26:57.095192+00:00",
   "rising_stars_count": 25,
   "hidden_gems_count": 0,
   "losing_momentum_count": 0,
@@ -7,17 +7,17 @@
   "anomalies_count": 0,
   "top_rising": [
     {
-      "id": 133192,
+      "id": 133896,
       "repo_full_name": "walidboulanouar/freefall",
-      "timestamp": "2026-12-27T17:01:49.868822+00:00",
-      "impact": 96.76,
-      "velocity": 83.93,
+      "timestamp": "2026-12-27T20:26:55.709082+00:00",
+      "impact": 96.78,
+      "velocity": 83.92,
       "health": 63.75,
       "radar_score": 84.02,
       "global_percentile": 99.86,
       "category_percentile": 0.0,
-      "stars": 45246,
-      "forks": 7462,
+      "stars": 45299,
+      "forks": 7464,
       "language": "Python",
       "url": "https://github.com/walidboulanouar/freefall",
       "category": "Uncategorized",
@@ -25,16 +25,16 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 133103,
+      "id": 133803,
       "repo_full_name": "ZhuLinsen/daily_stock_analysis",
-      "timestamp": "2026-12-27T17:01:49.868822+00:00",
+      "timestamp": "2026-12-27T20:26:55.709082+00:00",
       "impact": 98.61,
-      "velocity": 83.86,
+      "velocity": 83.87,
       "health": 55.75,
       "radar_score": 82.73,
       "global_percentile": 99.57,
       "category_percentile": 0.0,
-      "stars": 78871,
+      "stars": 78875,
       "forks": 60437,
       "language": "Python",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
@@ -43,17 +43,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 133160,
+      "id": 133860,
       "repo_full_name": "BaaRai/ARTEX",
-      "timestamp": "2026-12-27T17:01:49.868822+00:00",
-      "impact": 98.13,
+      "timestamp": "2026-12-27T20:26:55.709082+00:00",
+      "impact": 98.15,
       "velocity": 82.59,
       "health": 61.15,
-      "radar_score": 83.44,
+      "radar_score": 83.45,
       "global_percentile": 99.71,
       "category_percentile": 0.0,
-      "stars": 54779,
-      "forks": 19616,
+      "stars": 54864,
+      "forks": 19654,
       "language": "Go",
       "url": "https://github.com/BaaRai/ARTEX",
       "category": "Uncategorized",
@@ -61,9 +61,9 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 133443,
+      "id": 134180,
       "repo_full_name": "rocketride-org/rocketride-server",
-      "timestamp": "2026-12-27T17:01:49.868822+00:00",
+      "timestamp": "2026-12-27T20:26:55.709082+00:00",
       "impact": 88.28,
       "velocity": 80.16,
       "health": 61.15,
@@ -79,17 +79,17 @@
       "trend_type": "rising_stars"
     },
     {
-      "id": 133231,
+      "id": 133937,
       "repo_full_name": "wrong-nebula/sculta",
-      "timestamp": "2026-12-27T17:01:49.868822+00:00",
-      "impact": 95.13,
-      "velocity": 79.79,
+      "timestamp": "2026-12-27T20:26:55.709082+00:00",
+      "impact": 95.15,
+      "velocity": 79.8,
       "health": 63.75,
-      "radar_score": 81.92,
+      "radar_score": 81.93,
       "global_percentile": 99.43,
       "category_percentile": 0.0,
-      "stars": 40221,
-      "forks": 3098,
+      "stars": 40279,
+      "forks": 3101,
       "language": "Rust",
       "url": "https://github.com/wrong-nebula/sculta",
       "category": "MCP",
@@ -101,19 +101,19 @@
   "categories": [
     {
       "category": "Uncategorized",
-      "count": 2097
+      "count": 2102
     },
     {
       "category": "AI Coding Tools",
-      "count": 1315
+      "count": 1318
     },
     {
       "category": "LLM Frameworks",
-      "count": 901
+      "count": 902
     },
     {
       "category": "MCP",
-      "count": 800
+      "count": 803
     },
     {
       "category": "AI Agents",
@@ -121,22 +121,22 @@
     },
     {
       "category": "Local AI",
-      "count": 661
+      "count": 662
     },
     {
       "category": "RAG",
-      "count": 526
+      "count": 527
     },
     {
       "category": "AI Infrastructure",
       "count": 96
     },
     {
-      "category": "Generative AI",
-      "count": 62
+      "category": "Multimodal AI",
+      "count": 63
     },
     {
-      "category": "Multimodal AI",
+      "category": "Generative AI",
       "count": 62
     },
     {

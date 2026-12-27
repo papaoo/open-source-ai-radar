@@ -4,7 +4,9 @@
   "description": "PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "model"
+  ],
   "stars": 12955,
   "forks": 2164,
   "open_issues": 12,
@@ -13,11 +15,11 @@
   "pushed_at": "2026-12-21T13:03:08Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/PaddlePaddle.png",
-  "radar_score": 67.28,
-  "impact": 91.59,
-  "velocity": 47.18,
-  "health": 56.54,
-  "global_percentile": 13.14,
+  "radar_score": 67.27,
+  "impact": 91.6,
+  "velocity": 47.37,
+  "health": 56.2,
+  "global_percentile": 11.71,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle.",
@@ -30,7 +32,7 @@
   "star_growth_acceleration": 1.0,
   "forks_7d": 4,
   "forks_30d": -15,
-  "days_since_last_push": 5,
-  "freshness_score": 0.951229424500714,
-  "snapshot_count": 67
+  "days_since_last_push": 6,
+  "freshness_score": 0.9417645335842487,
+  "snapshot_count": 68
 }

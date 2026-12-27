@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Multimodal AI",
+  "sub_category": "vision-language",
+  "summary": "Enterprise-grade stateful multimodal AI serving engine for persistent sessions, long-context inference, multi-tenant isolation, and governed LLM/VLM/VLA workloads. CUDA-accelerated, OpenAI-compatible, and designed for cloud, on-premises, and hybrid AI infrastructure.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }
