@@ -34,14 +34,14 @@
   "impact": 89.6,
   "velocity": 63.8,
   "health": 63.75,
-  "global_percentile": 49.86,
+  "global_percentile": 53.0,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
   "maturity": "Unknown",
   "stars_7d": 1,
   "stars_30d": 61,
-  "stars_90d": 75,
+  "stars_90d": 76,
   "star_growth_rate_7d": 0.14285714285714285,
   "star_growth_rate_30d": 2.033333333333333,
   "star_growth_acceleration": 0.0702576112412178,
@@ -49,5 +49,5 @@
   "forks_30d": 45,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 108
+  "snapshot_count": 109
 }
