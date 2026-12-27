@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "AI Infrastructure",
+  "sub_category": "gpu management",
+  "summary": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

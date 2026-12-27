@@ -2,13 +2,6 @@
   "full_name": "Gathin23/cleanyourtv",
   "snapshots": [
     {
-      "timestamp": "2026-12-04T22:56:13.563160+00:00",
-      "stars": 63059,
-      "forks": 8359,
-      "open_issues": 106,
-      "contributors": 1253
-    },
-    {
       "timestamp": "2026-12-05T03:15:23.792757+00:00",
       "stars": 63108,
       "forks": 8361,
@@ -629,6 +622,13 @@
       "stars": 66880,
       "forks": 8942,
       "open_issues": 87,
+      "contributors": 1360
+    },
+    {
+      "timestamp": "2026-12-27T11:01:20.337810+00:00",
+      "stars": 66956,
+      "forks": 8957,
+      "open_issues": 86,
       "contributors": 1360
     }
   ],
@@ -1954,6 +1954,13 @@
       "radar_score": 80.65,
       "impact": 97.53,
       "velocity": 75.56,
+      "health": 60.75
+    },
+    {
+      "timestamp": "2026-12-27T11:10:31.275995+00:00",
+      "radar_score": 80.65,
+      "impact": 97.53,
+      "velocity": 75.57,
       "health": 60.75
     }
   ],
@@ -3657,6 +3664,15 @@
       "stars_90d": 3899,
       "star_growth_rate_7d": 208.57142857142858,
       "star_growth_rate_30d": 177.22727272727272,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-27T11:01:20.337810+00:00",
+      "stars_7d": 1496,
+      "stars_30d": 3897,
+      "stars_90d": 3897,
+      "star_growth_rate_7d": 213.71428571428572,
+      "star_growth_rate_30d": 177.13636363636363,
       "freshness_score": 1.0
     }
   ]

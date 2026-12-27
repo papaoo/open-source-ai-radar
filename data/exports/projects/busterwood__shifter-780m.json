@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Local AI",
+  "sub_category": "local runner",
+  "summary": "Fast local LLM for Qwen4, Qwen3.6, and Inkling 2 Mini on AMD's APU with Radeon 780M GPU",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }

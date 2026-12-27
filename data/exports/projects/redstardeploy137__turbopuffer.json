@@ -18,5 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
+  "category": "Uncategorized",
+  "sub_category": "",
+  "summary": "Turbopuffer is a vector and full-text search engine that stores its index directly in object storage for serverless retrieval.",
+  "maturity": "Unknown",
   "snapshot_count": 0
 }
