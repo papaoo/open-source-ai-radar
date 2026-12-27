@@ -2,21 +2,6 @@
   "category": "AI Agents",
   "history": [
     {
-      "id": 2341,
-      "category": "AI Agents",
-      "timestamp": "2026-12-13T02:03:26.733015+00:00",
-      "total_tracked": 706,
-      "new_this_period": 0,
-      "avg_stars": 7830.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 63.3,
-      "avg_health": 58.8,
-      "total_stars": 5527742,
-      "top_project": "obra/superpowers",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 2353,
       "category": "AI Agents",
       "timestamp": "2026-12-13T05:35:54.512557+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 62.9,
       "avg_health": 58.6,
       "total_stars": 5717059,
+      "top_project": "obra/superpowers",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 3423,
+      "category": "AI Agents",
+      "timestamp": "2026-12-27T17:02:07.180482+00:00",
+      "total_tracked": 752,
+      "new_this_period": 0,
+      "avg_stars": 7606.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 63.1,
+      "avg_health": 58.9,
+      "total_stars": 5719392,
       "top_project": "obra/superpowers",
       "trend": "declining",
       "momentum_score": 0.0
