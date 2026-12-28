@@ -2,13 +2,6 @@
   "full_name": "ZhuLinsen/daily_stock_analysis",
   "snapshots": [
     {
-      "timestamp": "2026-12-05T18:42:21.425640+00:00",
-      "stars": 76140,
-      "forks": 59520,
-      "open_issues": 22,
-      "contributors": 151
-    },
-    {
       "timestamp": "2026-12-05T22:33:47.227454+00:00",
       "stars": 76154,
       "forks": 59523,
@@ -630,6 +623,13 @@
       "forks": 60453,
       "open_issues": 22,
       "contributors": 168
+    },
+    {
+      "timestamp": "2026-12-28T20:41:13.454631+00:00",
+      "stars": 78911,
+      "forks": 60463,
+      "open_issues": 24,
+      "contributors": 169
     }
   ],
   "scores": [
@@ -1968,6 +1968,13 @@
       "radar_score": 82.76,
       "impact": 98.61,
       "velocity": 83.93,
+      "health": 55.75
+    },
+    {
+      "timestamp": "2026-12-28T20:51:17.692949+00:00",
+      "radar_score": 82.81,
+      "impact": 98.61,
+      "velocity": 84.09,
       "health": 55.75
     }
   ],
@@ -3689,6 +3696,15 @@
       "stars_90d": 2825,
       "star_growth_rate_7d": 168.85714285714286,
       "star_growth_rate_30d": 128.4090909090909,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-28T20:41:13.454631+00:00",
+      "stars_7d": 1169,
+      "stars_30d": 2771,
+      "stars_90d": 2771,
+      "star_growth_rate_7d": 167.0,
+      "star_growth_rate_30d": 120.47826086956522,
       "freshness_score": 1.0
     }
   ]
