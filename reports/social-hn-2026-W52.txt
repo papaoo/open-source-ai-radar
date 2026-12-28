@@ -1,0 +1,25 @@
+Show HN: AI Open Source Radar - Week 52 Intelligence Report
+
+I built a system that tracks 7,386 open-source AI repos on GitHub and generates weekly intelligence reports.
+
+What it detects:
+- Velocity: which projects are growing fastest
+- Hidden gems: low stars but high momentum
+- Breakout candidates: about to blow up
+- Category momentum: which AI spaces are heating up
+
+This weeks biggest risers:
+
+- claude-code-best/claude-code (23.8k stars, vel: 85)
+- ZhuLinsen/daily_stock_analysis (78.9k stars, vel: 84)
+- walidboulanouar/freefall (45.9k stars, vel: 84)
+- ChatGPTNextWeb/NextChat (89.0k stars, vel: 84)
+- BaaRai/ARTEX (55.8k stars, vel: 83)
+
+Live: erbharatmalhotra.github.io/
+open-source-ai-radar/
+GitHub: github.com/ErBharatMalhotra/
+open-source-ai-radar
+
+Would love feedback on the scoring algorithm
+and what other signals would be useful.
