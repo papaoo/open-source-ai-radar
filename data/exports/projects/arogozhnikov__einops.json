@@ -4,7 +4,17 @@
   "description": "Flexible and powerful tensor operations for readable and reliable code (for pytorch, jax, TF and others)",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "deep-learning",
+    "pytorch",
+    "tensorflow",
+    "numpy",
+    "cupy",
+    "tensor",
+    "jax",
+    "einops",
+    "mlx"
+  ],
   "stars": 9659,
   "forks": 410,
   "open_issues": 32,
@@ -13,11 +23,11 @@
   "pushed_at": "2026-08-26T08:23:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/arogozhnikov.png",
-  "radar_score": 55.29,
-  "impact": 84.52,
+  "radar_score": 55.3,
+  "impact": 84.54,
   "velocity": 34.14,
   "health": 38.15,
-  "global_percentile": 0.14,
+  "global_percentile": 0.0,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Flexible and powerful tensor operations for readable and reliable code (for pytorch, jax, TF and others)",
@@ -32,5 +42,5 @@
   "forks_30d": 4,
   "days_since_last_push": 123,
   "freshness_score": 0.2922925776808594,
-  "snapshot_count": 41
+  "snapshot_count": 42
 }

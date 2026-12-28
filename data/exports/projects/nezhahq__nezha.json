@@ -4,7 +4,11 @@
   "description": ":trollface: Self-hosted, lightweight server and website monitoring and O&M tool",
   "language": "Go",
   "license": "WTFPL",
-  "topics": [],
+  "topics": [
+    "monitoring",
+    "monitoring-tool",
+    "system"
+  ],
   "stars": 10468,
   "forks": 1601,
   "open_issues": 31,
@@ -13,11 +17,11 @@
   "pushed_at": "2026-12-27T04:29:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/nezhahq.png",
-  "radar_score": 68.2,
-  "impact": 87.24,
+  "radar_score": 68.21,
+  "impact": 87.26,
   "velocity": 51.77,
   "health": 60.75,
-  "global_percentile": 15.0,
+  "global_percentile": 17.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": ":trollface: Self-hosted, lightweight server and website monitoring and O&M tool",
@@ -32,5 +36,5 @@
   "forks_30d": 0,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 6
+  "snapshot_count": 7
 }
