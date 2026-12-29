@@ -2,13 +2,6 @@
   "full_name": "ChatGPTNextWeb/NextChat",
   "snapshots": [
     {
-      "timestamp": "2026-12-03T12:23:11.926012+00:00",
-      "stars": 88995,
-      "forks": 58366,
-      "open_issues": 702,
-      "contributors": 257
-    },
-    {
       "timestamp": "2026-12-03T17:41:09.357660+00:00",
       "stars": 88996,
       "forks": 58361,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-29T12:07:22.525387+00:00",
       "stars": 88965,
       "forks": 58055,
+      "open_issues": 709,
+      "contributors": 256
+    },
+    {
+      "timestamp": "2026-12-29T17:47:43.679822+00:00",
+      "stars": 88963,
+      "forks": 58054,
       "open_issues": 709,
       "contributors": 256
     }
@@ -1825,6 +1825,13 @@
     },
     {
       "timestamp": "2026-12-29T12:17:41.861199+00:00",
+      "radar_score": 84.04,
+      "impact": 99.07,
+      "velocity": 83.49,
+      "health": 60.78
+    },
+    {
+      "timestamp": "2026-12-29T17:57:57.436304+00:00",
       "radar_score": 84.04,
       "impact": 99.07,
       "velocity": 83.49,
@@ -3369,6 +3376,15 @@
       "stars_90d": -34,
       "star_growth_rate_7d": -3.142857142857143,
       "star_growth_rate_30d": -1.3076923076923077,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-29T17:47:43.679822+00:00",
+      "stars_7d": -24,
+      "stars_30d": -32,
+      "stars_90d": -32,
+      "star_growth_rate_7d": -3.4285714285714284,
+      "star_growth_rate_30d": -1.2307692307692308,
       "freshness_score": 0.9900498337491681
     }
   ]
