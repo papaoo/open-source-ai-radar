@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:10:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:10:31 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -53,7 +53,7 @@
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-29T20:51:50Z</pubDate>
+      <pubDate>2026-12-29T21:44:31Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
     </item>
     <item>
@@ -61,8 +61,16 @@
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-29T20:52:56Z</pubDate>
+      <pubDate>2026-12-29T21:34:33Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
+    </item>
+    <item>
+      <title>LibreSpark/LibreTV</title>
+      <link>https://github.com/LibreSpark/LibreTV</link>
+      <description>Deploy a self-hosted video streaming site in one minute</description>
+      <category>Local AI</category>
+      <pubDate>2026-12-29T03:54:52Z</pubDate>
+      <guid>https://github.com/LibreSpark/LibreTV</guid>
     </item>
     <item>
       <title>wrong-nebula/sculta</title>
@@ -97,19 +105,11 @@
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
-      <title>jesdga95/basalt</title>
-      <link>https://github.com/jesdga95/basalt</link>
-      <description>Local inference engine optimized for NVIDIA Blackwell</description>
-      <category>Local AI</category>
-      <pubDate>2026-12-29T20:55:34Z</pubDate>
-      <guid>https://github.com/jesdga95/basalt</guid>
-    </item>
-    <item>
       <title>tangency-labs/solidcraft</title>
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-29T21:03:23Z</pubDate>
+      <pubDate>2026-12-29T22:05:45Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -127,22 +127,6 @@
       <category>Local AI</category>
       <pubDate>2026-12-29T13:35:37Z</pubDate>
       <guid>https://github.com/wangzan101/Mika</guid>
-    </item>
-    <item>
-      <title>Kuberwastaken/claurst</title>
-      <link>https://github.com/Kuberwastaken/claurst</link>
-      <description>Agentic Coding for Builders who Ship</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-14T12:59:51Z</pubDate>
-      <guid>https://github.com/Kuberwastaken/claurst</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-29T20:58:58Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
       <title>Gathin23/cleanyourtv</title>
@@ -165,8 +149,24 @@
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-29T20:46:22Z</pubDate>
+      <pubDate>2026-12-29T21:12:45Z</pubDate>
       <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
+    </item>
+    <item>
+      <title>morluto/rea</title>
+      <link>https://github.com/morluto/rea</link>
+      <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
+      <category>Uncategorized</category>
+      <pubDate>2026-12-29T21:54:21Z</pubDate>
+      <guid>https://github.com/morluto/rea</guid>
+    </item>
+    <item>
+      <title>sgl-project/sglang</title>
+      <link>https://github.com/sgl-project/sglang</link>
+      <description>SGLang is a high-performance serving framework for large language models and multimodal models.</description>
+      <category>Multimodal AI</category>
+      <pubDate>2026-12-29T21:20:52Z</pubDate>
+      <guid>https://github.com/sgl-project/sglang</guid>
     </item>
   </channel>
 </rss>
