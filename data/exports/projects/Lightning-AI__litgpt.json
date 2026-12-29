@@ -4,7 +4,15 @@
   "description": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai",
+    "artificial-intelligence",
+    "deep-learning",
+    "large-language-models",
+    "llm",
+    "llm-inference",
+    "llms"
+  ],
   "stars": 13805,
   "forks": 1580,
   "open_issues": 284,
@@ -17,7 +25,7 @@
   "impact": 90.73,
   "velocity": 51.29,
   "health": 57.55,
-  "global_percentile": 18.14,
+  "global_percentile": 17.0,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
@@ -28,9 +36,9 @@
   "star_growth_rate_7d": 0.8571428571428571,
   "star_growth_rate_30d": 1.1333333333333333,
   "star_growth_acceleration": 0.7563025210084033,
-  "forks_7d": 4,
-  "forks_30d": 23,
+  "forks_7d": 6,
+  "forks_30d": 25,
   "days_since_last_push": 19,
   "freshness_score": 0.8269591339433623,
-  "snapshot_count": 99
+  "snapshot_count": 100
 }
