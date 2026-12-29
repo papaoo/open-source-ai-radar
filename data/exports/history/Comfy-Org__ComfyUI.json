@@ -2,13 +2,6 @@
   "full_name": "Comfy-Org/ComfyUI",
   "snapshots": [
     {
-      "timestamp": "2026-12-06T18:36:00.830067+00:00",
-      "stars": 150226,
-      "forks": 17992,
-      "open_issues": 4583,
-      "contributors": 367
-    },
-    {
       "timestamp": "2026-12-06T22:31:45.611715+00:00",
       "stars": 150240,
       "forks": 17993,
@@ -629,6 +622,13 @@
       "stars": 153631,
       "forks": 18565,
       "open_issues": 4655,
+      "contributors": 369
+    },
+    {
+      "timestamp": "2026-12-29T04:04:44.056928+00:00",
+      "stars": 153658,
+      "forks": 18570,
+      "open_issues": 4656,
       "contributors": 369
     }
   ],
@@ -2003,6 +2003,13 @@
       "radar_score": 79.46,
       "impact": 99.54,
       "velocity": 67.74,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-29T04:15:32.005846+00:00",
+      "radar_score": 79.47,
+      "impact": 99.54,
+      "velocity": 67.75,
       "health": 63.75
     }
   ],
@@ -3769,6 +3776,15 @@
       "stars_90d": 3445,
       "star_growth_rate_7d": 202.42857142857142,
       "star_growth_rate_30d": 156.5909090909091,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-29T04:04:44.056928+00:00",
+      "stars_7d": 1382,
+      "stars_30d": 3432,
+      "stars_90d": 3432,
+      "star_growth_rate_7d": 197.42857142857142,
+      "star_growth_rate_30d": 156.0,
       "freshness_score": 1.0
     }
   ]
