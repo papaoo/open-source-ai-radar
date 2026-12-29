@@ -4,7 +4,13 @@
   "description": "Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "artificial-intelligence",
+    "attention-mechanism",
+    "transformers",
+    "computer-vision",
+    "image-classification"
+  ],
   "stars": 25613,
   "forks": 3486,
   "open_issues": 133,
@@ -13,11 +19,11 @@
   "pushed_at": "2026-12-24T03:11:37Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/lucidrains.png",
-  "radar_score": 73.07,
-  "impact": 94.31,
+  "radar_score": 73.08,
+  "impact": 94.32,
   "velocity": 56.5,
   "health": 62.29,
-  "global_percentile": 38.14,
+  "global_percentile": 39.43,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch",
@@ -32,5 +38,5 @@
   "forks_30d": -5,
   "days_since_last_push": 4,
   "freshness_score": 0.9607894391523232,
-  "snapshot_count": 83
+  "snapshot_count": 84
 }

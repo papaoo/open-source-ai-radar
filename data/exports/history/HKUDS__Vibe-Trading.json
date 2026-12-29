@@ -2,13 +2,6 @@
   "full_name": "HKUDS/Vibe-Trading",
   "snapshots": [
     {
-      "timestamp": "2026-12-05T22:35:50.217313+00:00",
-      "stars": 39710,
-      "forks": 6457,
-      "open_issues": 20,
-      "contributors": 214
-    },
-    {
       "timestamp": "2026-12-06T02:55:48.152095+00:00",
       "stars": 39719,
       "forks": 6458,
@@ -628,6 +621,13 @@
       "timestamp": "2026-12-28T20:42:51.549452+00:00",
       "stars": 44579,
       "forks": 6977,
+      "open_issues": 50,
+      "contributors": 223
+    },
+    {
+      "timestamp": "2026-12-29T00:25:14.531385+00:00",
+      "stars": 44611,
+      "forks": 6979,
       "open_issues": 50,
       "contributors": 223
     }
@@ -1954,6 +1954,13 @@
       "radar_score": 79.19,
       "impact": 96.93,
       "velocity": 69.93,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-29T00:33:33.403093+00:00",
+      "radar_score": 79.19,
+      "impact": 96.94,
+      "velocity": 69.94,
       "health": 63.75
     }
   ],
@@ -3657,6 +3664,15 @@
       "stars_90d": 4876,
       "star_growth_rate_7d": 505.14285714285717,
       "star_growth_rate_30d": 212.0,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-29T00:25:14.531385+00:00",
+      "stars_7d": 3568,
+      "stars_30d": 4901,
+      "stars_90d": 4901,
+      "star_growth_rate_7d": 509.7142857142857,
+      "star_growth_rate_30d": 213.08695652173913,
       "freshness_score": 1.0
     }
   ]
