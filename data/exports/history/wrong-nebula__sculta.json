@@ -2,13 +2,6 @@
   "full_name": "wrong-nebula/sculta",
   "snapshots": [
     {
-      "timestamp": "2026-12-07T23:49:32.194345+00:00",
-      "stars": 12684,
-      "forks": 1018,
-      "open_issues": 50,
-      "contributors": 28
-    },
-    {
       "timestamp": "2026-12-08T04:54:41.205455+00:00",
       "stars": 12993,
       "forks": 1048,
@@ -629,6 +622,13 @@
       "stars": 41854,
       "forks": 3201,
       "open_issues": 88,
+      "contributors": 49
+    },
+    {
+      "timestamp": "2026-12-30T02:22:54.635958+00:00",
+      "stars": 41945,
+      "forks": 3208,
+      "open_issues": 90,
       "contributors": 49
     }
   ],
@@ -1261,6 +1261,13 @@
       "radar_score": 82.04,
       "impact": 95.39,
       "velocity": 79.86,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-30T02:31:32.856858+00:00",
+      "radar_score": 82.06,
+      "impact": 95.39,
+      "velocity": 79.9,
       "health": 63.75
     }
   ],
@@ -2073,6 +2080,15 @@
       "stars_90d": 29170,
       "star_growth_rate_7d": 946.2857142857143,
       "star_growth_rate_30d": 1389.047619047619,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T02:22:54.635958+00:00",
+      "stars_7d": 6604,
+      "stars_30d": 29261,
+      "stars_90d": 29261,
+      "star_growth_rate_7d": 943.4285714285714,
+      "star_growth_rate_30d": 1330.0454545454545,
       "freshness_score": 1.0
     }
   ]

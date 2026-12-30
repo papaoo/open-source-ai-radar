@@ -2,20 +2,6 @@
   "full_name": "headroomlabs-ai/headroom",
   "snapshots": [
     {
-      "timestamp": "2026-12-07T02:58:23.351892+00:00",
-      "stars": 81645,
-      "forks": 6447,
-      "open_issues": 151,
-      "contributors": 413
-    },
-    {
-      "timestamp": "2026-12-07T14:52:25.759137+00:00",
-      "stars": 81667,
-      "forks": 6450,
-      "open_issues": 152,
-      "contributors": 413
-    },
-    {
       "timestamp": "2026-12-07T23:41:17.228155+00:00",
       "stars": 81685,
       "forks": 6450,
@@ -630,6 +616,20 @@
       "forks": 6589,
       "open_issues": 135,
       "contributors": 423
+    },
+    {
+      "timestamp": "2026-12-29T21:59:57.720488+00:00",
+      "stars": 82755,
+      "forks": 6591,
+      "open_issues": 129,
+      "contributors": 431
+    },
+    {
+      "timestamp": "2026-12-30T02:21:27.205922+00:00",
+      "stars": 82764,
+      "forks": 6590,
+      "open_issues": 129,
+      "contributors": 431
     }
   ],
   "scores": [
@@ -2010,6 +2010,20 @@
       "radar_score": 79.14,
       "impact": 97.8,
       "velocity": 68.81,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-29T22:10:20.578096+00:00",
+      "radar_score": 79.13,
+      "impact": 97.8,
+      "velocity": 68.78,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-30T02:31:32.856858+00:00",
+      "radar_score": 79.13,
+      "impact": 97.79,
+      "velocity": 68.77,
       "health": 63.75
     }
   ],
@@ -3785,6 +3799,24 @@
       "stars_90d": 1100,
       "star_growth_rate_7d": 44.42857142857143,
       "star_growth_rate_30d": 50.0,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-29T21:59:57.720488+00:00",
+      "stars_7d": 327,
+      "stars_30d": 1110,
+      "stars_90d": 1110,
+      "star_growth_rate_7d": 46.714285714285715,
+      "star_growth_rate_30d": 50.45454545454545,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T02:21:27.205922+00:00",
+      "stars_7d": 329,
+      "stars_30d": 1097,
+      "stars_90d": 1097,
+      "star_growth_rate_7d": 47.0,
+      "star_growth_rate_30d": 49.86363636363637,
       "freshness_score": 1.0
     }
   ]

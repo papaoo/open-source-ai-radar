@@ -5,17 +5,9 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:10:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:31:50 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
-    <item>
-      <title>claude-code-best/claude-code</title>
-      <link>https://github.com/claude-code-best/claude-code</link>
-      <description>原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-28T00:03:25Z</pubDate>
-      <guid>https://github.com/claude-code-best/claude-code</guid>
-    </item>
     <item>
       <title>ZhuLinsen/daily_stock_analysis</title>
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
@@ -33,6 +25,14 @@
       <guid>https://github.com/walidboulanouar/freefall</guid>
     </item>
     <item>
+      <title>claude-code-best/claude-code</title>
+      <link>https://github.com/claude-code-best/claude-code</link>
+      <description>原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-28T00:03:25Z</pubDate>
+      <guid>https://github.com/claude-code-best/claude-code</guid>
+    </item>
+    <item>
       <title>ChatGPTNextWeb/NextChat</title>
       <link>https://github.com/ChatGPTNextWeb/NextChat</link>
       <description>✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek &amp; 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS</description>
@@ -41,27 +41,27 @@
       <guid>https://github.com/ChatGPTNextWeb/NextChat</guid>
     </item>
     <item>
-      <title>NanmiCoder/cc-haha</title>
-      <link>https://github.com/NanmiCoder/cc-haha</link>
-      <description>本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git wo</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-29T09:36:09Z</pubDate>
-      <guid>https://github.com/NanmiCoder/cc-haha</guid>
-    </item>
-    <item>
       <title>BaaRai/ARTEX</title>
       <link>https://github.com/BaaRai/ARTEX</link>
       <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-29T21:44:31Z</pubDate>
+      <pubDate>2026-12-30T01:29:08Z</pubDate>
       <guid>https://github.com/BaaRai/ARTEX</guid>
+    </item>
+    <item>
+      <title>saadkamal/opensky</title>
+      <link>https://github.com/saadkamal/opensky</link>
+      <description>The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-29T15:09:05Z</pubDate>
+      <guid>https://github.com/saadkamal/opensky</guid>
     </item>
     <item>
       <title>rocketride-org/rocketride-server</title>
       <link>https://github.com/rocketride-org/rocketride-server</link>
       <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
       <category>AI Agents</category>
-      <pubDate>2026-12-29T21:34:33Z</pubDate>
+      <pubDate>2026-12-30T02:25:32Z</pubDate>
       <guid>https://github.com/rocketride-org/rocketride-server</guid>
     </item>
     <item>
@@ -85,7 +85,7 @@
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-29T15:57:37Z</pubDate>
+      <pubDate>2026-12-30T02:18:53Z</pubDate>
       <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
     </item>
     <item>
@@ -93,7 +93,7 @@
       <link>https://github.com/nanocoai/nanoclaw</link>
       <description>Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to </description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-29T18:31:38Z</pubDate>
+      <pubDate>2026-12-30T00:38:48Z</pubDate>
       <guid>https://github.com/nanocoai/nanoclaw</guid>
     </item>
     <item>
@@ -101,24 +101,32 @@
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-29T20:11:31Z</pubDate>
+      <pubDate>2026-12-29T22:54:58Z</pubDate>
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
+    </item>
+    <item>
+      <title>ACE-Music/ACE-Music-V1-Flash</title>
+      <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
+      <description>ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.</description>
+      <category>LLM Frameworks</category>
+      <pubDate>2026-12-30T01:29:37Z</pubDate>
+      <guid>https://github.com/ACE-Music/ACE-Music-V1-Flash</guid>
+    </item>
+    <item>
+      <title>jesdga95/basalt</title>
+      <link>https://github.com/jesdga95/basalt</link>
+      <description>Local inference engine optimized for NVIDIA Blackwell</description>
+      <category>Local AI</category>
+      <pubDate>2026-12-30T02:26:45Z</pubDate>
+      <guid>https://github.com/jesdga95/basalt</guid>
     </item>
     <item>
       <title>tangency-labs/solidcraft</title>
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-29T22:05:45Z</pubDate>
+      <pubDate>2026-12-30T02:23:26Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
-    </item>
-    <item>
-      <title>anhao/ai-pose-gallery-zh</title>
-      <link>https://github.com/anhao/ai-pose-gallery-zh</link>
-      <description>Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Q</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-29T09:32:45Z</pubDate>
-      <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
     </item>
     <item>
       <title>wangzan101/Mika</title>
@@ -129,44 +137,36 @@
       <guid>https://github.com/wangzan101/Mika</guid>
     </item>
     <item>
-      <title>Gathin23/cleanyourtv</title>
-      <link>https://github.com/Gathin23/cleanyourtv</link>
-      <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</description>
+      <title>anhao/ai-pose-gallery-zh</title>
+      <link>https://github.com/anhao/ai-pose-gallery-zh</link>
+      <description>Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Q</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-29T14:22:15Z</pubDate>
-      <guid>https://github.com/Gathin23/cleanyourtv</guid>
+      <pubDate>2026-12-29T09:32:45Z</pubDate>
+      <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
     </item>
     <item>
-      <title>microsoft/FreeHand</title>
-      <link>https://github.com/microsoft/FreeHand</link>
-      <description>The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itsel</description>
-      <category>AI Coding Tools</category>
-      <pubDate>2026-12-29T20:22:52Z</pubDate>
-      <guid>https://github.com/microsoft/FreeHand</guid>
+      <title>51bodila/all-uncensored-ai</title>
+      <link>https://github.com/51bodila/all-uncensored-ai</link>
+      <description>Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.</description>
+      <category>Local AI</category>
+      <pubDate>2026-12-28T07:22:11Z</pubDate>
+      <guid>https://github.com/51bodila/all-uncensored-ai</guid>
     </item>
     <item>
-      <title>ccch1mneyyy/dsh-Go</title>
-      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <description>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</description>
+      <title>mmparko/dsh-purge</title>
+      <link>https://github.com/mmparko/dsh-purge</link>
+      <description>DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-29T21:12:45Z</pubDate>
-      <guid>https://github.com/ccch1mneyyy/dsh-Go</guid>
+      <pubDate>2026-10-13T05:50:46Z</pubDate>
+      <guid>https://github.com/mmparko/dsh-purge</guid>
     </item>
     <item>
-      <title>morluto/rea</title>
-      <link>https://github.com/morluto/rea</link>
-      <description>Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</description>
-      <category>Uncategorized</category>
-      <pubDate>2026-12-29T21:54:21Z</pubDate>
-      <guid>https://github.com/morluto/rea</guid>
-    </item>
-    <item>
-      <title>sgl-project/sglang</title>
-      <link>https://github.com/sgl-project/sglang</link>
-      <description>SGLang is a high-performance serving framework for large language models and multimodal models.</description>
-      <category>Multimodal AI</category>
-      <pubDate>2026-12-29T21:20:52Z</pubDate>
-      <guid>https://github.com/sgl-project/sglang</guid>
+      <title>Kuberwastaken/claurst</title>
+      <link>https://github.com/Kuberwastaken/claurst</link>
+      <description>Agentic Coding for Builders who Ship</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-14T12:59:51Z</pubDate>
+      <guid>https://github.com/Kuberwastaken/claurst</guid>
     </item>
   </channel>
 </rss>

@@ -2,21 +2,6 @@
   "category": "RAG",
   "history": [
     {
-      "id": 2527,
-      "category": "RAG",
-      "timestamp": "2026-12-15T16:04:17.177177+00:00",
-      "total_tracked": 500,
-      "new_this_period": 0,
-      "avg_stars": 3396.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 59.0,
-      "avg_health": 56.2,
-      "total_stars": 1697937,
-      "top_project": "langgenius/dify",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 2539,
       "category": "RAG",
       "timestamp": "2026-12-15T21:32:24.763228+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 60.1,
       "avg_health": 55.7,
       "total_stars": 1718000,
+      "top_project": "langgenius/dify",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 3609,
+      "category": "RAG",
+      "timestamp": "2026-12-30T02:31:50.017730+00:00",
+      "total_tracked": 532,
+      "new_this_period": 0,
+      "avg_stars": 3230.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 56.3,
+      "avg_health": 53.9,
+      "total_stars": 1718118,
       "top_project": "langgenius/dify",
       "trend": "declining",
       "momentum_score": 0.0
