@@ -2,21 +2,6 @@
   "category": "Evaluation & Benchmarks",
   "history": [
     {
-      "id": 2572,
-      "category": "Evaluation & Benchmarks",
-      "timestamp": "2026-12-16T07:01:02.716460+00:00",
-      "total_tracked": 42,
-      "new_this_period": 0,
-      "avg_stars": 2419.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 67.2,
-      "avg_health": 60.8,
-      "total_stars": 101618,
-      "top_project": "langfuse/langfuse",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 2585,
       "category": "Evaluation & Benchmarks",
       "timestamp": "2026-12-16T07:45:46.753278+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 65.5,
       "avg_health": 62.1,
       "total_stars": 105225,
+      "top_project": "langfuse/langfuse",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 3653,
+      "category": "Evaluation & Benchmarks",
+      "timestamp": "2026-12-30T21:52:46.509142+00:00",
+      "total_tracked": 47,
+      "new_this_period": 0,
+      "avg_stars": 2242.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 65.5,
+      "avg_health": 62.1,
+      "total_stars": 105361,
       "top_project": "langfuse/langfuse",
       "trend": "declining",
       "momentum_score": 0.0
