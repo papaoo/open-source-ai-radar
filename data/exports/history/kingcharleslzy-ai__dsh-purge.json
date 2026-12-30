@@ -2,13 +2,6 @@
   "full_name": "kingcharleslzy-ai/dsh-purge",
   "snapshots": [
     {
-      "timestamp": "2026-12-08T04:53:03.943123+00:00",
-      "stars": 16267,
-      "forks": 5477,
-      "open_issues": 53,
-      "contributors": 33
-    },
-    {
       "timestamp": "2026-12-08T07:28:32.776187+00:00",
       "stars": 16311,
       "forks": 5484,
@@ -630,6 +623,13 @@
       "forks": 6535,
       "open_issues": 55,
       "contributors": 55
+    },
+    {
+      "timestamp": "2026-12-30T11:44:45.774525+00:00",
+      "stars": 23255,
+      "forks": 6557,
+      "open_issues": 55,
+      "contributors": 57
     }
   ],
   "scores": [
@@ -1828,6 +1828,13 @@
       "radar_score": 79.81,
       "impact": 91.76,
       "velocity": 79.48,
+      "health": 61.15
+    },
+    {
+      "timestamp": "2026-12-30T11:48:53.186352+00:00",
+      "radar_score": 79.77,
+      "impact": 91.69,
+      "velocity": 79.45,
       "health": 61.15
     }
   ],
@@ -3369,6 +3376,15 @@
       "stars_90d": 6911,
       "star_growth_rate_7d": 316.42857142857144,
       "star_growth_rate_30d": 314.1363636363636,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T11:44:45.774525+00:00",
+      "stars_7d": 2181,
+      "stars_30d": 6988,
+      "stars_90d": 6988,
+      "star_growth_rate_7d": 311.57142857142856,
+      "star_growth_rate_30d": 317.6363636363636,
       "freshness_score": 1.0
     }
   ]
