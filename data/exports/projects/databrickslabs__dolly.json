@@ -4,8 +4,13 @@
   "description": "Databricks’ Dolly, a large language model trained on the Databricks Machine Learning Platform",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 10799,
+  "topics": [
+    "databricks",
+    "gpt",
+    "chatbot",
+    "dolly"
+  ],
+  "stars": 10800,
   "forks": 1123,
   "open_issues": 5,
   "watchers": 131,
@@ -13,8 +18,8 @@
   "pushed_at": "2023-06-30T18:36:16Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/databrickslabs.png",
-  "radar_score": 57.1,
-  "impact": 89.34,
+  "radar_score": 57.11,
+  "impact": 89.37,
   "velocity": 37.22,
   "health": 33.35,
   "global_percentile": 0.14,
@@ -26,11 +31,11 @@
   "stars_30d": -3,
   "stars_90d": -6,
   "star_growth_rate_7d": 0.0,
-  "star_growth_rate_30d": -0.10344827586206896,
+  "star_growth_rate_30d": -0.1,
   "star_growth_acceleration": 1.0,
   "forks_7d": -2,
   "forks_30d": -1,
   "days_since_last_push": 1279,
   "freshness_score": 2.7885187976675606e-06,
-  "snapshot_count": 47
+  "snapshot_count": 48
 }
