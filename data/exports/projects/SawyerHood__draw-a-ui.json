@@ -4,7 +4,13 @@
   "description": "Draw a mockup and generate html for it",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai",
+    "gpt",
+    "openai",
+    "react",
+    "typescript"
+  ],
   "stars": 13561,
   "forks": 1603,
   "open_issues": 37,
@@ -17,7 +23,7 @@
   "impact": 90.42,
   "velocity": 44.51,
   "health": 38.76,
-  "global_percentile": 1.71,
+  "global_percentile": 1.0,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Draw a mockup and generate html for it",
@@ -32,5 +38,5 @@
   "forks_30d": -4,
   "days_since_last_push": 523,
   "freshness_score": 0.005353525302659903,
-  "snapshot_count": 51
+  "snapshot_count": 52
 }

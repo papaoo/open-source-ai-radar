@@ -5,7 +5,7 @@
     <link>https://erbharatmalhotra.github.io/open-source-ai-radar/</link>
     <description>Trending open-source AI projects ranked by velocity</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:54:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:50:28 +0000</lastBuildDate>
     <atom:link href="https://erbharatmalhotra.github.io/open-source-ai-radar/api/feed.xml"
                rel="self" type="application/rss+xml"/>
     <item>
@@ -57,6 +57,14 @@
       <guid>https://github.com/NanmiCoder/cc-haha</guid>
     </item>
     <item>
+      <title>rocketride-org/rocketride-server</title>
+      <link>https://github.com/rocketride-org/rocketride-server</link>
+      <description>RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.</description>
+      <category>AI Agents</category>
+      <pubDate>2026-12-31T20:14:48Z</pubDate>
+      <guid>https://github.com/rocketride-org/rocketride-server</guid>
+    </item>
+    <item>
       <title>kingcharleslzy-ai/dsh-purge</title>
       <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
       <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
@@ -77,7 +85,7 @@
       <link>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</link>
       <description>A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表</description>
       <category>LLM Frameworks</category>
-      <pubDate>2026-12-31T19:53:17Z</pubDate>
+      <pubDate>2026-12-31T20:52:23Z</pubDate>
       <guid>https://github.com/awesome-dsh-plugin/awesome-dsh-plugin</guid>
     </item>
     <item>
@@ -97,19 +105,11 @@
       <guid>https://github.com/LibreSpark/LibreTV</guid>
     </item>
     <item>
-      <title>jesdga95/basalt</title>
-      <link>https://github.com/jesdga95/basalt</link>
-      <description>Local inference engine optimized for NVIDIA Blackwell</description>
-      <category>Local AI</category>
-      <pubDate>2026-12-31T20:35:24Z</pubDate>
-      <guid>https://github.com/jesdga95/basalt</guid>
-    </item>
-    <item>
       <title>tangency-labs/solidcraft</title>
       <link>https://github.com/tangency-labs/solidcraft</link>
       <description>SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.</description>
       <category>MCP</category>
-      <pubDate>2026-12-31T20:42:20Z</pubDate>
+      <pubDate>2026-12-31T21:44:54Z</pubDate>
       <guid>https://github.com/tangency-labs/solidcraft</guid>
     </item>
     <item>
@@ -119,14 +119,6 @@
       <category>Local AI</category>
       <pubDate>2026-12-31T18:09:47Z</pubDate>
       <guid>https://github.com/wangzan101/Mika</guid>
-    </item>
-    <item>
-      <title>Fei-Craft/DS-Bot</title>
-      <link>https://github.com/Fei-Craft/DS-Bot</link>
-      <description>A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.</description>
-      <category>LLM Frameworks</category>
-      <pubDate>2026-12-31T19:22:29Z</pubDate>
-      <guid>https://github.com/Fei-Craft/DS-Bot</guid>
     </item>
     <item>
       <title>anhao/ai-pose-gallery-zh</title>
@@ -161,12 +153,20 @@
       <guid>https://github.com/morluto/rea</guid>
     </item>
     <item>
-      <title>aden-hive/hive</title>
-      <link>https://github.com/aden-hive/hive</link>
-      <description>Multi-Agent Harness for Production AI</description>
+      <title>Gathin23/cleanyourtv</title>
+      <link>https://github.com/Gathin23/cleanyourtv</link>
+      <description>Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.</description>
       <category>Uncategorized</category>
-      <pubDate>2026-12-11T20:06:10Z</pubDate>
-      <guid>https://github.com/aden-hive/hive</guid>
+      <pubDate>2026-12-29T14:22:15Z</pubDate>
+      <guid>https://github.com/Gathin23/cleanyourtv</guid>
+    </item>
+    <item>
+      <title>decolua/9router</title>
+      <link>https://github.com/decolua/9router</link>
+      <description>Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.</description>
+      <category>AI Coding Tools</category>
+      <pubDate>2026-12-31T08:46:11Z</pubDate>
+      <guid>https://github.com/decolua/9router</guid>
     </item>
   </channel>
 </rss>

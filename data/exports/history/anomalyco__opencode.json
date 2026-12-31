@@ -2,13 +2,6 @@
   "full_name": "anomalyco/opencode",
   "snapshots": [
     {
-      "timestamp": "2026-12-09T17:43:27.733856+00:00",
-      "stars": 232022,
-      "forks": 31762,
-      "open_issues": 2992,
-      "contributors": 1120
-    },
-    {
       "timestamp": "2026-12-10T00:39:53.735964+00:00",
       "stars": 232069,
       "forks": 31779,
@@ -629,6 +622,13 @@
       "stars": 238271,
       "forks": 33085,
       "open_issues": 2322,
+      "contributors": 1131
+    },
+    {
+      "timestamp": "2026-12-31T21:39:03.272685+00:00",
+      "stars": 238330,
+      "forks": 33089,
+      "open_issues": 2328,
       "contributors": 1131
     }
   ],
@@ -2077,6 +2077,13 @@
     },
     {
       "timestamp": "2026-12-31T17:56:07.419652+00:00",
+      "radar_score": 79.74,
+      "impact": 99.77,
+      "velocity": 68.26,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-31T21:50:12.890509+00:00",
       "radar_score": 79.74,
       "impact": 99.77,
       "velocity": 68.26,
@@ -3945,6 +3952,15 @@
       "stars_90d": 6371,
       "star_growth_rate_7d": 376.7142857142857,
       "star_growth_rate_30d": 289.59090909090907,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T21:39:03.272685+00:00",
+      "stars_7d": 2630,
+      "stars_30d": 6308,
+      "stars_90d": 6308,
+      "star_growth_rate_7d": 375.7142857142857,
+      "star_growth_rate_30d": 286.72727272727275,
       "freshness_score": 1.0
     }
   ]
