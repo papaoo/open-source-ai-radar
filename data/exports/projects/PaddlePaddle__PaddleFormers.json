@@ -4,7 +4,9 @@
   "description": "PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "model"
+  ],
   "stars": 12957,
   "forks": 2163,
   "open_issues": 12,

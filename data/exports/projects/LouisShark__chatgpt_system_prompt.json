@@ -4,7 +4,11 @@
   "description": "A collection of GPT system prompts and various prompt injection/leaking knowledge.",
   "language": "HTML",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "gpt",
+    "prompt",
+    "prompt-engineering"
+  ],
   "stars": 10912,
   "forks": 1453,
   "open_issues": 1,
@@ -17,7 +21,7 @@
   "impact": 89.62,
   "velocity": 38.54,
   "health": 44.98,
-  "global_percentile": 1.43,
+  "global_percentile": 1.71,
   "category": "AI Safety & Alignment",
   "sub_category": "",
   "summary": "A collection of GPT system prompts and various prompt injection/leaking knowledge.",
@@ -32,5 +36,5 @@
   "forks_30d": 0,
   "days_since_last_push": 51,
   "freshness_score": 0.6004955788122659,
-  "snapshot_count": 82
+  "snapshot_count": 83
 }

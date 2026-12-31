@@ -2,20 +2,6 @@
   "full_name": "Comfy-Org/ComfyUI",
   "snapshots": [
     {
-      "timestamp": "2026-12-08T15:15:53.659411+00:00",
-      "stars": 150495,
-      "forks": 18029,
-      "open_issues": 4585,
-      "contributors": 367
-    },
-    {
-      "timestamp": "2026-12-08T21:49:25.598502+00:00",
-      "stars": 150522,
-      "forks": 18038,
-      "open_issues": 4586,
-      "contributors": 367
-    },
-    {
       "timestamp": "2026-12-09T01:31:51.487244+00:00",
       "stars": 150540,
       "forks": 18041,
@@ -629,6 +615,20 @@
       "stars": 153954,
       "forks": 18616,
       "open_issues": 4662,
+      "contributors": 369
+    },
+    {
+      "timestamp": "2026-12-30T21:44:27.863069+00:00",
+      "stars": 153976,
+      "forks": 18623,
+      "open_issues": 4664,
+      "contributors": 369
+    },
+    {
+      "timestamp": "2026-12-31T02:02:29.695304+00:00",
+      "stars": 154000,
+      "forks": 18628,
+      "open_issues": 4664,
       "contributors": 369
     }
   ],
@@ -2050,6 +2050,20 @@
     {
       "timestamp": "2026-12-30T17:42:44.965548+00:00",
       "radar_score": 79.46,
+      "impact": 99.54,
+      "velocity": 67.75,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-30T21:56:31.624635+00:00",
+      "radar_score": 79.47,
+      "impact": 99.54,
+      "velocity": 67.75,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-31T02:13:27.266683+00:00",
+      "radar_score": 79.47,
       "impact": 99.54,
       "velocity": 67.75,
       "health": 63.75
@@ -3881,6 +3895,24 @@
       "stars_90d": 3526,
       "star_growth_rate_7d": 201.28571428571428,
       "star_growth_rate_30d": 160.27272727272728,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T21:44:27.863069+00:00",
+      "stars_7d": 1410,
+      "stars_30d": 3481,
+      "stars_90d": 3481,
+      "star_growth_rate_7d": 201.42857142857142,
+      "star_growth_rate_30d": 158.22727272727272,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T02:02:29.695304+00:00",
+      "stars_7d": 1365,
+      "stars_30d": 3478,
+      "stars_90d": 3478,
+      "star_growth_rate_7d": 195.0,
+      "star_growth_rate_30d": 158.0909090909091,
       "freshness_score": 1.0
     }
   ]

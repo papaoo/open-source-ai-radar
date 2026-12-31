@@ -2,20 +2,6 @@
   "full_name": "wrong-nebula/sculta",
   "snapshots": [
     {
-      "timestamp": "2026-12-08T15:26:13.183046+00:00",
-      "stars": 13575,
-      "forks": 1109,
-      "open_issues": 37,
-      "contributors": 36
-    },
-    {
-      "timestamp": "2026-12-08T21:59:16.020788+00:00",
-      "stars": 13867,
-      "forks": 1138,
-      "open_issues": 41,
-      "contributors": 36
-    },
-    {
       "timestamp": "2026-12-09T01:41:32.741247+00:00",
       "stars": 14021,
       "forks": 1152,
@@ -629,6 +615,20 @@
       "stars": 42392,
       "forks": 3248,
       "open_issues": 98,
+      "contributors": 49
+    },
+    {
+      "timestamp": "2026-12-30T21:47:43.162423+00:00",
+      "stars": 42464,
+      "forks": 3260,
+      "open_issues": 99,
+      "contributors": 49
+    },
+    {
+      "timestamp": "2026-12-31T02:05:26.225963+00:00",
+      "stars": 42568,
+      "forks": 3270,
+      "open_issues": 101,
       "contributors": 49
     }
   ],
@@ -1282,6 +1282,20 @@
       "radar_score": 82.02,
       "impact": 95.44,
       "velocity": 80.01,
+      "health": 63.38
+    },
+    {
+      "timestamp": "2026-12-30T21:56:31.624635+00:00",
+      "radar_score": 82.04,
+      "impact": 95.47,
+      "velocity": 80.02,
+      "health": 63.38
+    },
+    {
+      "timestamp": "2026-12-31T02:13:27.266683+00:00",
+      "radar_score": 82.06,
+      "impact": 95.5,
+      "velocity": 80.04,
       "health": 63.38
     }
   ],
@@ -2121,6 +2135,24 @@
       "stars_90d": 29242,
       "star_growth_rate_7d": 911.0,
       "star_growth_rate_30d": 1329.1818181818182,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-30T21:47:43.162423+00:00",
+      "stars_7d": 6316,
+      "stars_30d": 28889,
+      "stars_90d": 28889,
+      "star_growth_rate_7d": 902.2857142857143,
+      "star_growth_rate_30d": 1313.1363636363637,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-31T02:05:26.225963+00:00",
+      "stars_7d": 6084,
+      "stars_30d": 28701,
+      "stars_90d": 28701,
+      "star_growth_rate_7d": 869.1428571428571,
+      "star_growth_rate_30d": 1304.590909090909,
       "freshness_score": 0.9900498337491681
     }
   ]

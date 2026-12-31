@@ -4,7 +4,14 @@
   "description": "This repository contains demos I made with the Transformers library by HuggingFace.",
   "language": "Jupyter Notebook",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "transformers",
+    "pytorch",
+    "bert",
+    "vision-transformer",
+    "layoutlm",
+    "gpt-2"
+  ],
   "stars": 11793,
   "forks": 1724,
   "open_issues": 304,
@@ -17,7 +24,7 @@
   "impact": 90.63,
   "velocity": 42.52,
   "health": 44.0,
-  "global_percentile": 2.29,
+  "global_percentile": 2.57,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "This repository contains demos I made with the Transformers library by HuggingFace.",
@@ -32,5 +39,5 @@
   "forks_30d": 0,
   "days_since_last_push": 104,
   "freshness_score": 0.35345468195878016,
-  "snapshot_count": 48
+  "snapshot_count": 49
 }

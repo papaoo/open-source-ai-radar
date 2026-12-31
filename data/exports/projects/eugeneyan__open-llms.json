@@ -4,7 +4,12 @@
   "description": "📋 A list of open LLMs available for commercial use.",
   "language": null,
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "commercial",
+    "large-language-models",
+    "llm",
+    "llms"
+  ],
   "stars": 12892,
   "forks": 987,
   "open_issues": 8,

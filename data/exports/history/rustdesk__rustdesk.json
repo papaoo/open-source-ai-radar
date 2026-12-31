@@ -2,20 +2,6 @@
   "full_name": "rustdesk/rustdesk",
   "snapshots": [
     {
-      "timestamp": "2026-12-08T15:16:01.872863+00:00",
-      "stars": 134011,
-      "forks": 21928,
-      "open_issues": 141,
-      "contributors": 496
-    },
-    {
-      "timestamp": "2026-12-08T21:49:34.867991+00:00",
-      "stars": 134060,
-      "forks": 21963,
-      "open_issues": 142,
-      "contributors": 496
-    },
-    {
       "timestamp": "2026-12-09T01:32:00.397185+00:00",
       "stars": 134100,
       "forks": 21966,
@@ -629,6 +615,20 @@
       "stars": 138654,
       "forks": 22923,
       "open_issues": 159,
+      "contributors": 510
+    },
+    {
+      "timestamp": "2026-12-30T21:44:38.703377+00:00",
+      "stars": 138682,
+      "forks": 22924,
+      "open_issues": 161,
+      "contributors": 510
+    },
+    {
+      "timestamp": "2026-12-31T02:02:39.665747+00:00",
+      "stars": 138713,
+      "forks": 22928,
+      "open_issues": 161,
       "contributors": 510
     }
   ],
@@ -2052,6 +2052,20 @@
       "radar_score": 79.43,
       "impact": 99.44,
       "velocity": 68.03,
+      "health": 63.38
+    },
+    {
+      "timestamp": "2026-12-30T21:56:31.624635+00:00",
+      "radar_score": 79.43,
+      "impact": 99.44,
+      "velocity": 68.04,
+      "health": 63.38
+    },
+    {
+      "timestamp": "2026-12-31T02:13:27.266683+00:00",
+      "radar_score": 79.43,
+      "impact": 99.44,
+      "velocity": 68.04,
       "health": 63.38
     }
   ],
@@ -3881,6 +3895,24 @@
       "stars_90d": 4731,
       "star_growth_rate_7d": 239.42857142857142,
       "star_growth_rate_30d": 215.04545454545453,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-30T21:44:38.703377+00:00",
+      "stars_7d": 1668,
+      "stars_30d": 4671,
+      "stars_90d": 4671,
+      "star_growth_rate_7d": 238.28571428571428,
+      "star_growth_rate_30d": 212.3181818181818,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-31T02:02:39.665747+00:00",
+      "stars_7d": 1594,
+      "stars_30d": 4653,
+      "stars_90d": 4653,
+      "star_growth_rate_7d": 227.71428571428572,
+      "star_growth_rate_30d": 211.5,
       "freshness_score": 0.9900498337491681
     }
   ]

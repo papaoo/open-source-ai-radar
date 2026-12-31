@@ -2,20 +2,6 @@
   "full_name": "78/xiaozhi-esp32",
   "snapshots": [
     {
-      "timestamp": "2026-12-08T04:48:24.216046+00:00",
-      "stars": 34327,
-      "forks": 8340,
-      "open_issues": 652,
-      "contributors": 191
-    },
-    {
-      "timestamp": "2026-12-08T07:25:16.849535+00:00",
-      "stars": 34338,
-      "forks": 8342,
-      "open_issues": 651,
-      "contributors": 194
-    },
-    {
       "timestamp": "2026-12-08T15:20:11.752959+00:00",
       "stars": 34362,
       "forks": 8347,
@@ -628,6 +614,20 @@
       "timestamp": "2026-12-30T17:35:14.538219+00:00",
       "stars": 35437,
       "forks": 8737,
+      "open_issues": 659,
+      "contributors": 206
+    },
+    {
+      "timestamp": "2026-12-30T21:48:39.314502+00:00",
+      "stars": 35441,
+      "forks": 8739,
+      "open_issues": 659,
+      "contributors": 206
+    },
+    {
+      "timestamp": "2026-12-31T02:06:09.573940+00:00",
+      "stars": 35460,
+      "forks": 8745,
       "open_issues": 659,
       "contributors": 206
     }
@@ -1974,6 +1974,20 @@
       "timestamp": "2026-12-30T17:42:44.965548+00:00",
       "radar_score": 79.6,
       "impact": 96.79,
+      "velocity": 71.28,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-30T21:56:31.624635+00:00",
+      "radar_score": 79.61,
+      "impact": 96.8,
+      "velocity": 71.28,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-31T02:13:27.266683+00:00",
+      "radar_score": 79.61,
+      "impact": 96.81,
       "velocity": 71.28,
       "health": 63.75
     }
@@ -3705,6 +3719,24 @@
       "stars_90d": 1125,
       "star_growth_rate_7d": 70.0,
       "star_growth_rate_30d": 51.13636363636363,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T21:48:39.314502+00:00",
+      "stars_7d": 488,
+      "stars_30d": 1114,
+      "stars_90d": 1114,
+      "star_growth_rate_7d": 69.71428571428571,
+      "star_growth_rate_30d": 50.63636363636363,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T02:06:09.573940+00:00",
+      "stars_7d": 486,
+      "stars_30d": 1122,
+      "stars_90d": 1122,
+      "star_growth_rate_7d": 69.42857142857143,
+      "star_growth_rate_30d": 51.0,
       "freshness_score": 1.0
     }
   ]

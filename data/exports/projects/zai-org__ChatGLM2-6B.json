@@ -4,7 +4,12 @@
   "description": "ChatGLM2-6B: An Open Bilingual Chat LLM | 开源双语对话语言模型",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "chatglm",
+    "chatglm-6b",
+    "large-language-models",
+    "llm"
+  ],
   "stars": 15453,
   "forks": 1774,
   "open_issues": 427,

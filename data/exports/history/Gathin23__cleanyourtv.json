@@ -2,20 +2,6 @@
   "full_name": "Gathin23/cleanyourtv",
   "snapshots": [
     {
-      "timestamp": "2026-12-08T15:17:41.464480+00:00",
-      "stars": 63861,
-      "forks": 8465,
-      "open_issues": 113,
-      "contributors": 1282
-    },
-    {
-      "timestamp": "2026-12-08T21:51:21.002054+00:00",
-      "stars": 63906,
-      "forks": 8475,
-      "open_issues": 53,
-      "contributors": 1282
-    },
-    {
       "timestamp": "2026-12-09T01:33:38.942298+00:00",
       "stars": 63930,
       "forks": 8483,
@@ -629,6 +615,20 @@
       "stars": 67706,
       "forks": 9070,
       "open_issues": 93,
+      "contributors": 1396
+    },
+    {
+      "timestamp": "2026-12-30T21:46:12.295043+00:00",
+      "stars": 67734,
+      "forks": 9077,
+      "open_issues": 94,
+      "contributors": 1396
+    },
+    {
+      "timestamp": "2026-12-31T02:04:05.262838+00:00",
+      "stars": 67769,
+      "forks": 9077,
+      "open_issues": 94,
       "contributors": 1396
     }
   ],
@@ -2052,6 +2052,20 @@
       "radar_score": 80.62,
       "impact": 97.59,
       "velocity": 75.67,
+      "health": 60.38
+    },
+    {
+      "timestamp": "2026-12-30T21:56:31.624635+00:00",
+      "radar_score": 80.62,
+      "impact": 97.59,
+      "velocity": 75.68,
+      "health": 60.38
+    },
+    {
+      "timestamp": "2026-12-31T02:13:27.266683+00:00",
+      "radar_score": 80.62,
+      "impact": 97.59,
+      "velocity": 75.68,
       "health": 60.38
     }
   ],
@@ -3881,6 +3895,24 @@
       "stars_90d": 3923,
       "star_growth_rate_7d": 233.71428571428572,
       "star_growth_rate_30d": 178.3181818181818,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-30T21:46:12.295043+00:00",
+      "stars_7d": 1628,
+      "stars_30d": 3873,
+      "stars_90d": 3873,
+      "star_growth_rate_7d": 232.57142857142858,
+      "star_growth_rate_30d": 176.04545454545453,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-31T02:04:05.262838+00:00",
+      "stars_7d": 1582,
+      "stars_30d": 3863,
+      "stars_90d": 3863,
+      "star_growth_rate_7d": 226.0,
+      "star_growth_rate_30d": 175.5909090909091,
       "freshness_score": 0.9900498337491681
     }
   ]

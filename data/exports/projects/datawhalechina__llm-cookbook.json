@@ -4,7 +4,10 @@
   "description": "面向开发者的 LLM 入门教程，吴恩达大模型系列课程中文版",
   "language": "Jupyter Notebook",
   "license": null,
-  "topics": [],
+  "topics": [
+    "cookbook",
+    "llm"
+  ],
   "stars": 25100,
   "forks": 3010,
   "open_issues": 5,

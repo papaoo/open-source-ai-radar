@@ -4,7 +4,17 @@
   "description": "free online AI resume editor，the only official website is  https://magicv.art",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "react",
+    "resume-website",
+    "ai",
+    "deepseek",
+    "doubao",
+    "motion",
+    "shadcn-ui",
+    "tanstack",
+    "tanstack-start"
+  ],
   "stars": 11824,
   "forks": 1219,
   "open_issues": 1,
@@ -14,10 +24,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/JOYCEQL.png",
   "radar_score": 65.69,
-  "impact": 86.83,
+  "impact": 86.82,
   "velocity": 49.45,
   "health": 54.61,
-  "global_percentile": 7.71,
+  "global_percentile": 7.43,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "free online AI resume editor，the only official website is  https://magicv.art",
@@ -32,5 +42,5 @@
   "forks_30d": 16,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 132
+  "snapshot_count": 133
 }

@@ -4,8 +4,11 @@
   "description": "本项目是一个面向小白开发者的大模型应用开发教程，在线阅读地址：https://datawhalechina.github.io/llm-universe/",
   "language": "Jupyter Notebook",
   "license": null,
-  "topics": [],
-  "stars": 14449,
+  "topics": [
+    "langchain",
+    "rag"
+  ],
+  "stars": 14448,
   "forks": 1466,
   "open_issues": 9,
   "watchers": 74,

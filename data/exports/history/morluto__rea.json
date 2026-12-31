@@ -2,20 +2,6 @@
   "full_name": "morluto/rea",
   "snapshots": [
     {
-      "timestamp": "2026-12-08T15:15:21.106713+00:00",
-      "stars": 493335,
-      "forks": 118910,
-      "open_issues": 650,
-      "contributors": 494
-    },
-    {
-      "timestamp": "2026-12-08T21:48:49.219577+00:00",
-      "stars": 493619,
-      "forks": 118949,
-      "open_issues": 649,
-      "contributors": 497
-    },
-    {
       "timestamp": "2026-12-09T01:31:17.957889+00:00",
       "stars": 493731,
       "forks": 118967,
@@ -629,6 +615,20 @@
       "stars": 516876,
       "forks": 122212,
       "open_issues": 484,
+      "contributors": 618
+    },
+    {
+      "timestamp": "2026-12-30T21:43:56.847270+00:00",
+      "stars": 517083,
+      "forks": 122240,
+      "open_issues": 485,
+      "contributors": 618
+    },
+    {
+      "timestamp": "2026-12-31T02:01:59.257332+00:00",
+      "stars": 517276,
+      "forks": 122274,
+      "open_issues": 486,
       "contributors": 618
     }
   ],
@@ -2049,6 +2049,20 @@
     },
     {
       "timestamp": "2026-12-30T17:42:44.965548+00:00",
+      "radar_score": 80.6,
+      "impact": 99.97,
+      "velocity": 74.36,
+      "health": 58.35
+    },
+    {
+      "timestamp": "2026-12-30T21:56:31.624635+00:00",
+      "radar_score": 80.6,
+      "impact": 99.97,
+      "velocity": 74.36,
+      "health": 58.35
+    },
+    {
+      "timestamp": "2026-12-31T02:13:27.266683+00:00",
       "radar_score": 80.6,
       "impact": 99.97,
       "velocity": 74.36,
@@ -3881,6 +3895,24 @@
       "stars_90d": 24010,
       "star_growth_rate_7d": 1297.5714285714287,
       "star_growth_rate_30d": 1091.3636363636363,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T21:43:56.847270+00:00",
+      "stars_7d": 9145,
+      "stars_30d": 23748,
+      "stars_90d": 23748,
+      "star_growth_rate_7d": 1306.4285714285713,
+      "star_growth_rate_30d": 1079.4545454545455,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T02:01:59.257332+00:00",
+      "stars_7d": 8876,
+      "stars_30d": 23657,
+      "stars_90d": 23657,
+      "star_growth_rate_7d": 1268.0,
+      "star_growth_rate_30d": 1075.3181818181818,
       "freshness_score": 1.0
     }
   ]

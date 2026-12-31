@@ -2,20 +2,6 @@
   "full_name": "bytedance/deer-flow",
   "snapshots": [
     {
-      "timestamp": "2026-12-07T23:41:05.011831+00:00",
-      "stars": 86232,
-      "forks": 12199,
-      "open_issues": 603,
-      "contributors": 714
-    },
-    {
-      "timestamp": "2026-12-08T04:45:01.252243+00:00",
-      "stars": 86245,
-      "forks": 12202,
-      "open_issues": 608,
-      "contributors": 714
-    },
-    {
       "timestamp": "2026-12-08T07:22:33.883255+00:00",
       "stars": 86249,
       "forks": 12200,
@@ -629,6 +615,20 @@
       "stars": 87750,
       "forks": 12575,
       "open_issues": 367,
+      "contributors": 825
+    },
+    {
+      "timestamp": "2026-12-30T21:45:28.239409+00:00",
+      "stars": 87800,
+      "forks": 12579,
+      "open_issues": 368,
+      "contributors": 825
+    },
+    {
+      "timestamp": "2026-12-31T02:03:25.283013+00:00",
+      "stars": 87852,
+      "forks": 12585,
+      "open_issues": 366,
       "contributors": 825
     }
   ],
@@ -2003,6 +2003,20 @@
       "radar_score": 79.17,
       "impact": 98.61,
       "velocity": 67.97,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-30T21:56:31.624635+00:00",
+      "radar_score": 79.17,
+      "impact": 98.62,
+      "velocity": 67.97,
+      "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-31T02:13:27.266683+00:00",
+      "radar_score": 79.17,
+      "impact": 98.62,
+      "velocity": 67.96,
       "health": 63.75
     }
   ],
@@ -3769,6 +3783,24 @@
       "stars_90d": 1530,
       "star_growth_rate_7d": 149.28571428571428,
       "star_growth_rate_30d": 66.52173913043478,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-30T21:45:28.239409+00:00",
+      "stars_7d": 1091,
+      "stars_30d": 1568,
+      "stars_90d": 1568,
+      "star_growth_rate_7d": 155.85714285714286,
+      "star_growth_rate_30d": 71.27272727272727,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T02:03:25.283013+00:00",
+      "stars_7d": 1118,
+      "stars_30d": 1607,
+      "stars_90d": 1607,
+      "star_growth_rate_7d": 159.71428571428572,
+      "star_growth_rate_30d": 73.04545454545455,
       "freshness_score": 1.0
     }
   ]

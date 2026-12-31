@@ -4,7 +4,22 @@
   "description": "LangGPT: Empowering everyone to become a prompt expert! 🚀  📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Prompt）发起者   📌 最流行的提示词落地范式 | Language of GPT  The pioneering framework for structured & meta-prompt design 10,000+ ⭐ | Battle-tested by thousands of users worldwide  Created by 云中江树",
   "language": "Jupyter Notebook",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "prompt-engineering",
+    "chatgpt",
+    "deeplearning",
+    "framework",
+    "gpt-4",
+    "gpt3-prompts",
+    "langgpt",
+    "claude",
+    "doubao",
+    "gemini",
+    "meta-prompting",
+    "prompt",
+    "qwen",
+    "structured-prompts"
+  ],
   "stars": 12821,
   "forks": 960,
   "open_issues": 0,
@@ -24,7 +39,7 @@
   "maturity": "Unknown",
   "stars_7d": 12,
   "stars_30d": 64,
-  "stars_90d": 123,
+  "stars_90d": 122,
   "star_growth_rate_7d": 1.7142857142857142,
   "star_growth_rate_30d": 2.1333333333333333,
   "star_growth_acceleration": 0.8035714285714285,
@@ -32,5 +47,5 @@
   "forks_30d": 6,
   "days_since_last_push": 110,
   "freshness_score": 0.33287108369807955,
-  "snapshot_count": 103
+  "snapshot_count": 104
 }
