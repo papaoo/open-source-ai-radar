@@ -2,20 +2,6 @@
   "full_name": "NanmiCoder/cc-haha",
   "snapshots": [
     {
-      "timestamp": "2026-12-03T17:50:45.299697+00:00",
-      "stars": 15712,
-      "forks": 8613,
-      "open_issues": 126,
-      "contributors": 48
-    },
-    {
-      "timestamp": "2026-12-03T21:24:26.931049+00:00",
-      "stars": 15711,
-      "forks": 8612,
-      "open_issues": 126,
-      "contributors": 48
-    },
-    {
       "timestamp": "2026-12-04T05:11:29.710142+00:00",
       "stars": 15714,
       "forks": 8611,
@@ -627,6 +613,20 @@
     {
       "timestamp": "2026-12-30T17:39:56.573881+00:00",
       "stars": 15952,
+      "forks": 8594,
+      "open_issues": 157,
+      "contributors": 60
+    },
+    {
+      "timestamp": "2026-12-30T21:53:08.539833+00:00",
+      "stars": 15952,
+      "forks": 8594,
+      "open_issues": 157,
+      "contributors": 60
+    },
+    {
+      "timestamp": "2026-12-31T12:08:26.496379+00:00",
+      "stars": 15961,
       "forks": 8594,
       "open_issues": 157,
       "contributors": 60
@@ -1801,6 +1801,20 @@
       "impact": 91.84,
       "velocity": 82.73,
       "health": 57.78
+    },
+    {
+      "timestamp": "2026-12-30T21:56:31.624635+00:00",
+      "radar_score": 80.14,
+      "impact": 91.84,
+      "velocity": 82.73,
+      "health": 57.78
+    },
+    {
+      "timestamp": "2026-12-31T12:10:18.508883+00:00",
+      "radar_score": 79.52,
+      "impact": 91.86,
+      "velocity": 81.21,
+      "health": 57.41
     }
   ],
   "growth": [
@@ -3306,6 +3320,24 @@
       "star_growth_rate_7d": 5.857142857142857,
       "star_growth_rate_30d": 8.925925925925926,
       "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-30T21:53:08.539833+00:00",
+      "stars_7d": 41,
+      "stars_30d": 240,
+      "stars_90d": 240,
+      "star_growth_rate_7d": 5.857142857142857,
+      "star_growth_rate_30d": 8.88888888888889,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-31T12:08:26.496379+00:00",
+      "stars_7d": 39,
+      "stars_30d": 250,
+      "stars_90d": 250,
+      "star_growth_rate_7d": 5.571428571428571,
+      "star_growth_rate_30d": 9.25925925925926,
+      "freshness_score": 0.9801986733067553
     }
   ]
 }

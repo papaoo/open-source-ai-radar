@@ -2,13 +2,6 @@
   "full_name": "morluto/rea",
   "snapshots": [
     {
-      "timestamp": "2026-12-09T01:31:17.957889+00:00",
-      "stars": 493731,
-      "forks": 118967,
-      "open_issues": 653,
-      "contributors": 497
-    },
-    {
       "timestamp": "2026-12-09T06:17:00.646335+00:00",
       "stars": 493931,
       "forks": 119009,
@@ -629,6 +622,13 @@
       "stars": 517276,
       "forks": 122274,
       "open_issues": 486,
+      "contributors": 618
+    },
+    {
+      "timestamp": "2026-12-31T11:58:59.904629+00:00",
+      "stars": 517877,
+      "forks": 122339,
+      "open_issues": 488,
       "contributors": 618
     }
   ],
@@ -2066,6 +2066,13 @@
       "radar_score": 80.6,
       "impact": 99.97,
       "velocity": 74.36,
+      "health": 58.35
+    },
+    {
+      "timestamp": "2026-12-31T12:10:18.508883+00:00",
+      "radar_score": 80.6,
+      "impact": 99.97,
+      "velocity": 74.35,
       "health": 58.35
     }
   ],
@@ -3913,6 +3920,15 @@
       "stars_90d": 23657,
       "star_growth_rate_7d": 1268.0,
       "star_growth_rate_30d": 1075.3181818181818,
+      "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T11:58:59.904629+00:00",
+      "stars_7d": 9172,
+      "stars_30d": 24146,
+      "stars_90d": 24146,
+      "star_growth_rate_7d": 1310.2857142857142,
+      "star_growth_rate_30d": 1097.5454545454545,
       "freshness_score": 1.0
     }
   ]
