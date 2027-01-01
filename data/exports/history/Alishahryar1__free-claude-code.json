@@ -2,20 +2,6 @@
   "full_name": "Alishahryar1/free-claude-code",
   "snapshots": [
     {
-      "timestamp": "2026-12-09T17:45:08.912812+00:00",
-      "stars": 78424,
-      "forks": 12219,
-      "open_issues": 366,
-      "contributors": 55
-    },
-    {
-      "timestamp": "2026-12-10T00:41:32.022665+00:00",
-      "stars": 78484,
-      "forks": 12231,
-      "open_issues": 367,
-      "contributors": 55
-    },
-    {
       "timestamp": "2026-12-10T06:02:04.094508+00:00",
       "stars": 78514,
       "forks": 12238,
@@ -628,6 +614,20 @@
       "timestamp": "2026-12-31T17:46:02.232540+00:00",
       "stars": 83074,
       "forks": 12844,
+      "open_issues": 446,
+      "contributors": 62
+    },
+    {
+      "timestamp": "2026-12-31T21:40:33.891977+00:00",
+      "stars": 83102,
+      "forks": 12848,
+      "open_issues": 446,
+      "contributors": 62
+    },
+    {
+      "timestamp": "2027-01-01T02:20:46.515625+00:00",
+      "stars": 83125,
+      "forks": 12853,
       "open_issues": 446,
       "contributors": 62
     }
@@ -2081,6 +2081,20 @@
       "impact": 98.8,
       "velocity": 71.88,
       "health": 60.38
+    },
+    {
+      "timestamp": "2026-12-31T21:50:12.890509+00:00",
+      "radar_score": 79.16,
+      "impact": 98.8,
+      "velocity": 70.38,
+      "health": 60.01
+    },
+    {
+      "timestamp": "2027-01-01T02:30:35.738556+00:00",
+      "radar_score": 79.16,
+      "impact": 98.8,
+      "velocity": 70.38,
+      "health": 60.01
     }
   ],
   "growth": [
@@ -3946,6 +3960,24 @@
       "star_growth_rate_7d": 191.0,
       "star_growth_rate_30d": 216.95454545454547,
       "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2026-12-31T21:40:33.891977+00:00",
+      "stars_7d": 1339,
+      "stars_30d": 4678,
+      "stars_90d": 4678,
+      "star_growth_rate_7d": 191.28571428571428,
+      "star_growth_rate_30d": 212.63636363636363,
+      "freshness_score": 0.9801986733067553
+    },
+    {
+      "timestamp": "2027-01-01T02:20:46.515625+00:00",
+      "stars_7d": 1305,
+      "stars_30d": 4641,
+      "stars_90d": 4641,
+      "star_growth_rate_7d": 186.42857142857142,
+      "star_growth_rate_30d": 210.95454545454547,
+      "freshness_score": 0.9801986733067553
     }
   ]
 }

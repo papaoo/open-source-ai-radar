@@ -2,20 +2,6 @@
   "full_name": "HKUDS/Vibe-Trading",
   "snapshots": [
     {
-      "timestamp": "2026-12-09T01:35:16.825957+00:00",
-      "stars": 39853,
-      "forks": 6488,
-      "open_issues": 23,
-      "contributors": 214
-    },
-    {
-      "timestamp": "2026-12-09T06:20:33.739337+00:00",
-      "stars": 39860,
-      "forks": 6488,
-      "open_issues": 23,
-      "contributors": 214
-    },
-    {
       "timestamp": "2026-12-09T17:47:25.774281+00:00",
       "stars": 39884,
       "forks": 6492,
@@ -629,6 +615,20 @@
       "stars": 45077,
       "forks": 7017,
       "open_issues": 53,
+      "contributors": 223
+    },
+    {
+      "timestamp": "2026-12-31T21:42:11.632961+00:00",
+      "stars": 45081,
+      "forks": 7016,
+      "open_issues": 54,
+      "contributors": 223
+    },
+    {
+      "timestamp": "2027-01-01T02:21:52.315020+00:00",
+      "stars": 45091,
+      "forks": 7017,
+      "open_issues": 54,
       "contributors": 223
     }
   ],
@@ -2039,6 +2039,20 @@
       "impact": 97.0,
       "velocity": 70.0,
       "health": 63.75
+    },
+    {
+      "timestamp": "2026-12-31T21:50:12.890509+00:00",
+      "radar_score": 79.15,
+      "impact": 97.0,
+      "velocity": 70.03,
+      "health": 63.38
+    },
+    {
+      "timestamp": "2027-01-01T02:30:35.738556+00:00",
+      "radar_score": 79.15,
+      "impact": 97.0,
+      "velocity": 70.03,
+      "health": 63.38
     }
   ],
   "growth": [
@@ -3850,6 +3864,24 @@
       "star_growth_rate_7d": 284.57142857142856,
       "star_growth_rate_30d": 237.86363636363637,
       "freshness_score": 1.0
+    },
+    {
+      "timestamp": "2026-12-31T21:42:11.632961+00:00",
+      "stars_7d": 1920,
+      "stars_30d": 5228,
+      "stars_90d": 5228,
+      "star_growth_rate_7d": 274.2857142857143,
+      "star_growth_rate_30d": 237.63636363636363,
+      "freshness_score": 0.9900498337491681
+    },
+    {
+      "timestamp": "2027-01-01T02:21:52.315020+00:00",
+      "stars_7d": 1806,
+      "stars_30d": 5231,
+      "stars_90d": 5231,
+      "star_growth_rate_7d": 258.0,
+      "star_growth_rate_30d": 237.77272727272728,
+      "freshness_score": 0.9900498337491681
     }
   ]
 }
