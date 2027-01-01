@@ -4,8 +4,15 @@
   "description": "Run Kubernetes locally",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 32319,
+  "topics": [
+    "minikube",
+    "kubernetes",
+    "cluster",
+    "containers",
+    "go",
+    "cncf"
+  ],
+  "stars": 32320,
   "forks": 5454,
   "open_issues": 403,
   "watchers": 466,
@@ -13,11 +20,11 @@
   "pushed_at": "2027-01-01T06:10:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/kubernetes.png",
-  "radar_score": 75.47,
-  "impact": 96.57,
+  "radar_score": 75.46,
+  "impact": 96.56,
   "velocity": 59.72,
   "health": 63.75,
-  "global_percentile": 60.14,
+  "global_percentile": 60.0,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Run Kubernetes locally",
@@ -29,8 +36,8 @@
   "star_growth_rate_30d": 1.2333333333333334,
   "star_growth_acceleration": 0.34749034749034746,
   "forks_7d": 15,
-  "forks_30d": 43,
+  "forks_30d": 44,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 150
+  "snapshot_count": 151
 }

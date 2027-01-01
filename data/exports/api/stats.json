@@ -1,9 +1,9 @@
 {
-  "repos": 7511,
-  "snapshots": 146293,
-  "scores": 146300,
-  "analyzed": 7511,
-  "total_stars": 43952296,
+  "repos": 7512,
+  "snapshots": 146993,
+  "scores": 147000,
+  "analyzed": 7512,
+  "total_stars": 43994896,
   "snapshot_dates": [
     "2027-01-01",
     "2026-12-31",
@@ -14,7 +14,7 @@
   "languages": {
     "Python": 2608,
     "TypeScript": 1227,
-    "Rust": 657,
+    "Rust": 658,
     "JavaScript": 539,
     "Go": 312,
     "Jupyter Notebook": 231,
@@ -23,10 +23,10 @@
     "Swift": 175,
     "Java": 114
   },
-  "total_repos": 7511,
+  "total_repos": 7512,
   "processed": 1231,
-  "unprocessed": 6280,
-  "last_run": "2027-01-01T02:30:36.308211+00:00",
+  "unprocessed": 6281,
+  "last_run": "2027-01-01T12:28:44.442884+00:00",
   "api_version": "1.0",
-  "generated_at": "2027-01-01T09:37:48.715681+00:00"
+  "generated_at": "2027-01-01T12:29:03.296194+00:00"
 }
