@@ -2,21 +2,6 @@
   "category": "Local AI",
   "history": [
     {
-      "id": 2718,
-      "category": "Local AI",
-      "timestamp": "2026-12-17T18:55:36.962552+00:00",
-      "total_tracked": 621,
-      "new_this_period": 0,
-      "avg_stars": 3876.0,
-      "avg_growth_rate": 0.0,
-      "avg_velocity": 60.9,
-      "avg_health": 59.4,
-      "total_stars": 2406978,
-      "top_project": "ollama/ollama",
-      "trend": "declining",
-      "momentum_score": 0.0
-    },
-    {
       "id": 2729,
       "category": "Local AI",
       "timestamp": "2026-12-17T20:21:16.004664+00:00",
@@ -1347,6 +1332,21 @@
       "avg_velocity": 61.8,
       "avg_health": 59.6,
       "total_stars": 2549379,
+      "top_project": "ollama/ollama",
+      "trend": "declining",
+      "momentum_score": 0.0
+    },
+    {
+      "id": 3796,
+      "category": "Local AI",
+      "timestamp": "2027-01-01T22:05:40.662504+00:00",
+      "total_tracked": 684,
+      "new_this_period": 0,
+      "avg_stars": 3727.0,
+      "avg_growth_rate": 0.0,
+      "avg_velocity": 61.3,
+      "avg_health": 59.9,
+      "total_stars": 2549472,
       "top_project": "ollama/ollama",
       "trend": "declining",
       "momentum_score": 0.0
