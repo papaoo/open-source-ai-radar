@@ -4,7 +4,16 @@
   "description": "Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls)",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "api",
+    "llm",
+    "api-documentation",
+    "chatgpt",
+    "gpt-4-api",
+    "claude-api",
+    "openai-api",
+    "openai-functions"
+  ],
   "stars": 13115,
   "forks": 1453,
   "open_issues": 183,
@@ -13,11 +22,11 @@
   "pushed_at": "2026-10-17T06:06:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ShishirPatil.png",
-  "radar_score": 64.33,
+  "radar_score": 64.3,
   "impact": 90.02,
   "velocity": 47.54,
-  "health": 46.75,
-  "global_percentile": 9.29,
+  "health": 46.63,
+  "global_percentile": 4.71,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls)",
@@ -30,7 +39,7 @@
   "star_growth_acceleration": 0.8571428571428571,
   "forks_7d": 8,
   "forks_30d": 19,
-  "days_since_last_push": 76,
-  "freshness_score": 0.46766642700990924,
-  "snapshot_count": 91
+  "days_since_last_push": 77,
+  "freshness_score": 0.46301306831122807,
+  "snapshot_count": 92
 }
