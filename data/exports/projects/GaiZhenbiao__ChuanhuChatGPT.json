@@ -35,7 +35,7 @@
   "impact": 91.12,
   "velocity": 47.02,
   "health": 43.77,
-  "global_percentile": 4.43,
+  "global_percentile": 7.86,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "GUI for ChatGPT API and many LLMs. Supports agents, file-based QA, GPT finetuning and query with web search. All with a neat UI.",
@@ -50,5 +50,5 @@
   "forks_30d": -6,
   "days_since_last_push": 107,
   "freshness_score": 0.34300851741870664,
-  "snapshot_count": 67
+  "snapshot_count": 68
 }
